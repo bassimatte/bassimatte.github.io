@@ -1,0 +1,28 @@
+export function OfficinaSection({ italian = false }: { italian?: boolean }) {
+  return (
+    <section className="officina-section" id="officina" aria-labelledby="officina-title">
+      <div className="section-heading officina-heading">
+        <p className="section-number">02 — MAX FOR LIVE</p>
+        <h2 id="officina-title">Officina</h2>
+        <p>{italian ? "Dispositivi Max for Live per creare e trasformare il suono in Ableton Live." : "Max for Live devices for making and transforming sound in Ableton Live."}</p>
+      </div>
+      <article className="officina-card" aria-labelledby="asteroidi-title">
+        <img className="officina-screenshot" src="/officina/asteroidi.png" width={989} height={231} loading="lazy" decoding="async" alt={italian ? "Asteroidi in Ableton Live con quattro pareti e gravità attiva" : "Asteroidi in Ableton Live with four-wall mode and gravity enabled"} />
+        <div className="officina-card-body">
+          <div>
+            <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
+            <h3 id="asteroidi-title">Asteroidi</h3>
+            <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie. Sposta i pianeti per deviare le traiettorie, scegli una scala e cattura una frase come clip MIDI." : "Turn bouncing particles into melodies. Move the planets to bend their paths, shape the notes with a scale, and capture a phrase as MIDI."}</p>
+          </div>
+          <div className="officina-downloads">
+            <p className="officina-requirements">Ableton Live 12 · Max 9</p>
+            <div className="officina-actions">
+              <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi.amxd">{italian ? "Scarica .amxd" : "Download .amxd"} <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l">{italian ? "Vedi su GitHub" : "View on GitHub"} <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  );
+}

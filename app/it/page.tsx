@@ -1,3 +1,4 @@
+import { OfficinaSection } from "../officina-section";
 import { AliseoHomeSection } from "../aliseo-components";
 
 const projects = [
@@ -212,6 +213,7 @@ export default function HomeItaliano() {
         </a>
         <nav aria-label="Navigazione principale">
           <a href="#instruments">Strumenti</a>
+          <a href="#officina">Max for Live</a>
           <a href="#aliseo">Aliseo</a>
           <a href="#sounds">Suoni</a>
           <a href="#about">Chi sono</a>
@@ -230,6 +232,7 @@ export default function HomeItaliano() {
             <div className="hero-actions">
               <a className="button button-primary" href="#instruments">Esplora gli strumenti <span aria-hidden="true">↓</span></a>
               <a className="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Ascolta su Freesound <span aria-hidden="true">↗</span></a>
+              <a className="button button-secondary officina-mobile-link" href="#officina">Max for Live <span aria-hidden="true">↓</span></a>
             </div>
           </div>
 
@@ -293,12 +296,14 @@ export default function HomeItaliano() {
           </div>
         </section>
 
+        <OfficinaSection italian />
+
         <AliseoHomeSection italian />
 
         <section className="sounds-section" id="sounds">
           <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
           <div className="sounds-copy">
-            <p className="section-number">03 — ARCHIVIO FREESOUND</p>
+            <p className="section-number">04 — ARCHIVIO FREESOUND</p>
             <h2>Un archivio aperto di texture sonore.</h2>
             <p>Registrazioni sul campo, suoni generati e frammenti del quotidiano trasformati — condivisi perché altri possano scoprirli, usarli e trasformarli ancora.</p>
             <div className="sound-topics" aria-label="Temi dell’archivio sonoro">
@@ -328,7 +333,7 @@ export default function HomeItaliano() {
         </section>
 
         <section className="about-section" id="about">
-          <p className="section-number">04 — CHI SONO</p>
+          <p className="section-number">05 — CHI SONO</p>
           <div className="about-grid">
             <h2>La curiosità è lo<span>strumento.</span></h2>
             <div className="about-copy">
@@ -345,7 +350,7 @@ export default function HomeItaliano() {
         </section>
 
         <section className="contact-section" id="contact">
-          <p className="section-number">05 — CONTATTI</p>
+          <p className="section-number">06 — CONTATTI</p>
           <div className="contact-grid">
             <div className="contact-copy">
               <h2>Scrivimi.</h2>

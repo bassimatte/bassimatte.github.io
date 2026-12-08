@@ -24,7 +24,7 @@ export function AliseoHomeSection({ italian = false }: { italian?: boolean }) {
       <link rel="stylesheet" href="/aliseo-home.css" />
       <section className="aliseo-home-section" id="aliseo">
         <div className="aliseo-home-heading">
-          <p className="section-number">02 — {italian ? "FLUSSO DI LAVORO" : "SOUND WORKFLOW"}</p>
+          <p className="section-number">03 — {italian ? "FLUSSO DI LAVORO" : "SOUND WORKFLOW"}</p>
           <div>
             <p className="aliseo-home-status"><span />{italian ? "APP NATIVA PER IPAD · BETA PUBBLICA" : "NATIVE IPAD APP · PUBLIC BETA"}</p>
             <h2>Aliseo<small>{italian ? "Porta con te i tuoi suoni." : "Carry your sounds across."}</small></h2>
