@@ -23,6 +23,23 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           </div>
         </div>
       </article>
+      <article className="officina-card" id="genesi" aria-labelledby="genesi-title">
+        <img className="officina-screenshot" src="/officina/genesi.png" width={850} height={230} loading="lazy" decoding="async" alt={italian ? "Scheda Grid di Genesi in Ableton Live" : "Genesi’s Grid tab in Ableton Live"} />
+        <div className="officina-card-body">
+          <div>
+            <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
+            <h3 id="genesi-title">Genesi</h3>
+            <p className="officina-description">{italian ? "Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain." : "Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule."}</p>
+          </div>
+          <div className="officina-downloads">
+            <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
+            <div className="officina-actions">
+              <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi.amxd">{italian ? "Scarica .amxd" : "Download .amxd"} <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
     </section>
   );
 }

@@ -579,6 +579,8 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 }
 .officina-heading { margin-bottom: clamp(28px, 5vw, 58px); }
 .officina-card { border: 1px solid var(--line); background: rgba(15, 15, 14, 0.86); }
+.officina-card + .officina-card { margin-top: clamp(24px, 4vw, 52px); }
+.officina-card[id] { scroll-margin-top: 85px; }
 .officina-screenshot {
   display: block;
   width: 100%;
