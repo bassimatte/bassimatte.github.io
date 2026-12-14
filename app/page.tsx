@@ -101,6 +101,24 @@ const archiveSounds = [
     duration: "43:57",
     preview: "https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3",
   },
+  {
+    id: "861250",
+    title: "Organic Bouncing Glitches with Shimmering Tones and Background Drone",
+    duration: "06:12",
+    preview: "https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3",
+  },
+  {
+    id: "884991",
+    title: "Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb",
+    duration: "02:02",
+    preview: "https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3",
+  },
+  {
+    id: "880227",
+    title: "Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys",
+    duration: "03:30",
+    preview: "https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3",
+  },
 ];
 
 function HeroConstellation() {
@@ -340,7 +358,7 @@ export default function Home() {
                     aria-label={`Play ${sound.title}`}
                     aria-pressed="false"
                   ><span className="sample-icon" aria-hidden="true">▶</span></button>
-                  <strong>{sound.title}</strong>
+                  <strong>{sound.title}{sound.id === "880227" && <><br /><small>Adapted from a recording by <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></>}</strong>
                   <span className="archive-duration">{sound.duration}</span>
                   <a href={`https://freesound.org/people/bassimat/sounds/${sound.id}/`} target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a>
                 </div>

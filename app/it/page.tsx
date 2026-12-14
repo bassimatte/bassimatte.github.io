@@ -101,6 +101,24 @@ const archiveSounds = [
     duration: "43:57",
     preview: "https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3",
   },
+  {
+    id: "861250",
+    title: "Glitch organici rimbalzanti con toni scintillanti e un drone di fondo",
+    duration: "06:12",
+    preview: "https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3",
+  },
+  {
+    id: "884991",
+    title: "Texture di pianoforte etereo con riverbero scintillante sulle alte frequenze",
+    duration: "02:02",
+    preview: "https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3",
+  },
+  {
+    id: "880227",
+    title: "Paesaggio ambient sognante al Santuario delle Acque, nelle valli del Guaratuba",
+    duration: "03:30",
+    preview: "https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3",
+  },
 ];
 
 function HeroConstellation() {
@@ -322,7 +340,7 @@ export default function HomeItaliano() {
                     aria-label={`Ascolta ${sound.title}`}
                     aria-pressed="false"
                   ><span className="sample-icon" aria-hidden="true">▶</span></button>
-                  <strong>{sound.title}</strong>
+                  <strong>{sound.title}{sound.id === "880227" && <><br /><small>Elaborazione da una registrazione di <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></>}</strong>
                   <span className="archive-duration">{sound.duration}</span>
                   <a href={`https://freesound.org/people/bassimat/sounds/${sound.id}/`} target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a>
                 </div>
