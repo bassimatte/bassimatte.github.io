@@ -7,11 +7,12 @@ const projects = [
     name: "Mantice",
     kicker: "Il respiro dentro il drone",
     description:
-      "Uno strumento ambient profondo per costruire droni in lenta evoluzione con sintesi FM, sottrattiva, granulare e wavetable.",
+      "Uno strumento ambient profondo per costruire droni in lenta evoluzione con sintesi FM, sottrattiva, granulare e wavetable. Disponibile anche come plug-in VST3 per Mac con chip Apple Silicon e macOS 14 o successivo.",
     tags: ["Ambient", "Spaziale", "In evoluzione"],
     accent: "orange",
     live: "https://bassimatte.github.io/mantice/",
     code: "https://github.com/bassimatte/mantice",
+    vst3Release: "https://github.com/bassimatte/mantice-vst3/releases/latest",
     samples: ["https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3"],
     sampleNames: ["expanding_drone"],
     sampleGainsDb: [0],
@@ -306,6 +307,9 @@ export default function HomeItaliano() {
                       aria-pressed="false"
                     ><span className="sample-icon" aria-hidden="true">▶</span> Ascolta</button>
                     <a href={project.live} target="_blank" rel="noreferrer">Suona online <span aria-hidden="true">↗</span></a>
+                    {project.vst3Release && (
+                      <a href={project.vst3Release} target="_blank" rel="noreferrer">Scarica VST3 <span aria-hidden="true">↗</span></a>
+                    )}
                     <a href={project.code} target="_blank" rel="noreferrer">Codice sorgente <span aria-hidden="true">↗</span></a>
                   </div>
                 </div>
