@@ -40,6 +40,22 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           </div>
         </div>
       </article>
+      <article className="officina-card" id="anello" aria-labelledby="anello-title">
+        <div className="officina-card-body">
+          <div>
+            <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
+            <h3 id="anello-title">Anello</h3>
+            <p className="officina-description">{italian ? "Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset." : "A stereo Shepard–Risset oscillator for tones that seem to rise or fall forever. Play it from MIDI or let it run as a drone. Includes six presets."}</p>
+          </div>
+          <div className="officina-downloads">
+            <p className="officina-requirements">Ableton Live 12 · Max 9</p>
+            <div className="officina-actions">
+              <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">{italian ? "Guida e sorgente" : "Guide and source"} <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
     </section>
   );
 }
