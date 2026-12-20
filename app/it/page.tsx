@@ -1,5 +1,6 @@
 import { OfficinaSection } from "../officina-section";
 import { AliseoHomeSection } from "../aliseo-components";
+import { ManticeVst3Demo } from "../mantice-vst3-demo";
 
 const projects = [
   {
@@ -307,11 +308,9 @@ export default function HomeItaliano() {
                       aria-pressed="false"
                     ><span className="sample-icon" aria-hidden="true">▶</span> Ascolta</button>
                     <a href={project.live} target="_blank" rel="noreferrer">Suona online <span aria-hidden="true">↗</span></a>
-                    {project.vst3Release && (
-                      <a href={project.vst3Release} target="_blank" rel="noreferrer">Scarica VST3 <span aria-hidden="true">↗</span></a>
-                    )}
                     <a href={project.code} target="_blank" rel="noreferrer">Codice sorgente <span aria-hidden="true">↗</span></a>
                   </div>
+                  {project.vst3Release && <ManticeVst3Demo releaseUrl={project.vst3Release} locale="it" />}
                 </div>
               </article>
             ))}
