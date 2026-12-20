@@ -59,6 +59,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
         </div>
       </article>
       <article className="officina-card" id="anello" aria-labelledby="anello-title">
+        <img className="officina-screenshot" src="/officina/anello.png" width={1422} height={454} loading="lazy" decoding="async" alt={italian ? "Anello in Ableton Live con spettro e forma d’onda in modalità Drone" : "Anello in Ableton Live showing the spectrum and waveform in Drone mode"} />
         <div className="officina-card-body">
           <div>
             <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
