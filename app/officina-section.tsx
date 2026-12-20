@@ -41,7 +41,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
         </div>
       </article>
       <article className="officina-card" id="emberfield" aria-labelledby="emberfield-title">
-        <img className="officina-screenshot" src="/officina/emberfield.png" width={682} height={171} loading="lazy" decoding="async" alt={italian ? "Mappa termica delle frequenze e controlli del delay spettrale stereo di Emberfield" : "Emberfield’s frequency heat map and stereo spectral delay controls"} />
+        <img className="officina-screenshot" src="/officina/emberfield.png?panel=2" width={2728} height={684} loading="lazy" decoding="async" alt={italian ? "Mappa termica delle frequenze e controlli del delay spettrale stereo di Emberfield" : "Emberfield’s frequency heat map and stereo spectral delay controls"} />
         <div className="officina-card-body">
           <div>
             <p className="project-kicker">{italian ? "Effetto audio" : "Audio Effect"}</p>
