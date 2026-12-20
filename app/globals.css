@@ -329,14 +329,6 @@ h1 > span {
 .project-cyan .project-links a:hover, .project-cyan .sample-link:hover, .project-cyan .sample-link[aria-pressed="true"] { color: var(--cyan); }
 .project-gold .project-links a:hover, .project-gold .sample-link:hover, .project-gold .sample-link[aria-pressed="true"] { color: var(--gold); }
 .project-teal .project-links a:hover, .project-teal .sample-link:hover, .project-teal .sample-link[aria-pressed="true"] { color: var(--teal); }
-.project-vst3 { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; margin: 20px 0 0 60px; }
-.project-vst3-download, .project-vst3-demo a { font: 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
-.project-vst3-download { display: inline-flex; gap: 8px; align-items: center; padding: 12px 14px; border: 1px solid var(--orange); color: var(--orange); }
-.project-vst3-download:hover, .project-vst3-download:focus-visible { background: var(--orange); color: #080605; }
-.project-vst3-demo { flex: 1 1 280px; min-width: 0; }
-.project-vst3-demo iframe { display: block; width: 100%; min-height: 200px; aspect-ratio: 16 / 9; border: 1px solid var(--line); background: #050505; }
-.project-vst3-demo a { display: inline-block; margin-top: 10px; color: var(--muted); }
-.project-vst3-demo a:hover, .project-vst3-demo a:focus-visible { color: var(--orange); }
 
 .sounds-section { position: relative; display: grid; grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.1fr); align-items: center; min-height: 760px; padding: clamp(90px, 12vw, 170px) clamp(22px, 6vw, 110px); overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #0b0b0a; }
 .sounds-orbit { position: relative; width: min(42vw, 540px); aspect-ratio: 1; margin: auto; border: 1px solid rgba(0, 200, 240, 0.25); border-radius: 50%; }
@@ -532,7 +524,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
   .project-featured .project-media { min-height: 0; aspect-ratio: 1.45 / 1; border-right: 0; border-bottom: 1px solid var(--line); }
   .project-featured .project-body { display: block; padding: 30px 24px; }
   .project-media { aspect-ratio: 1.45 / 1; }
-  .project-description, .tag-list, .project-links, .project-vst3 { margin-left: 0; }
+  .project-description, .tag-list, .project-links { margin-left: 0; }
   .sounds-section { display: flex; flex-direction: column; min-height: 0; }
   .sounds-orbit { width: min(78vw, 390px); margin-bottom: 70px; }
   .sounds-copy { padding-left: 0; }
