@@ -605,6 +605,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
   line-height: 1;
 }
 .officina-description { max-width: 540px; margin: 0; color: var(--muted); line-height: 1.65; }
+.officina-byline,
 .officina-requirements {
   margin: 0 0 12px;
   color: var(--muted);

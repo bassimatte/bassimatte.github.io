@@ -46,6 +46,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           <div>
             <p className="project-kicker">{italian ? "Effetto audio" : "Audio Effect"}</p>
             <h3 id="emberfield-title">Emberfield</h3>
+            <p className="officina-byline">by bassimat</p>
             <p className="officina-description">{italian ? "Osserva le ripetizioni stereo propagarsi tra le frequenze. Modella la coda con Diffusion e Tilt, oppure premi Freeze per trattenere il suono mentre continua a evolversi. Include otto preset per Live." : "Watch stereo repeats spread across frequencies. Shape the tail with Diffusion and Tilt, or press Freeze to hold the sound as it keeps moving. Includes eight Live presets."}</p>
           </div>
           <div className="officina-downloads">
