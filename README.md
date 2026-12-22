@@ -102,3 +102,5 @@ actions tied to the current ChatGPT user. Leave public content anonymous.
 ## Copyright and rights
 
 For the portfolio's copyright and scope of separately licensed content and software, see [COPYRIGHT.md](COPYRIGHT.md). Existing template, dependencies and linked projects retain their respective license terms.
+
+For new instrument repositories and release preparation, see the [Bassimat software licensing standard](SOFTWARE-LICENSING.md). This guide does not license the portfolio itself.
