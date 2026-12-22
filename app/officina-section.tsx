@@ -7,7 +7,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
         <p>{italian ? "Dispositivi Max for Live per creare e trasformare il suono in Ableton Live." : "Max for Live devices for making and transforming sound in Ableton Live."}</p>
       </div>
       <article className="officina-card" aria-labelledby="asteroidi-title">
-        <img className="officina-screenshot" src="/officina/asteroidi.png" width={989} height={231} loading="lazy" decoding="async" alt={italian ? "Asteroidi in Ableton Live con quattro pareti e gravità attiva" : "Asteroidi in Ableton Live with four-wall mode and gravity enabled"} />
+        <img className="officina-screenshot" src="/officina/asteroidi.png?rev=70cbe08" width={989} height={231} loading="lazy" decoding="async" alt={italian ? "Asteroidi in Ableton Live con quattro pareti e gravità attiva" : "Asteroidi in Ableton Live with four-wall mode and gravity enabled"} />
         <div className="officina-card-body">
           <div>
             <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
