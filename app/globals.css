@@ -583,10 +583,11 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 .officina-card[id] { scroll-margin-top: 85px; }
 .officina-screenshot {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
-  max-width: 1180px;
-  margin-inline: auto;
+  max-width: min(800px, calc(100% - 2 * clamp(14px, 3vw, 36px)));
+  max-height: 220px;
+  margin: clamp(16px, 2.5vw, 28px) auto;
 }
 .officina-card-body {
   display: grid;
