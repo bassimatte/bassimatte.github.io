@@ -583,12 +583,11 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 .officina-card[id] { scroll-margin-top: 85px; }
 .officina-screenshot {
   display: block;
-  width: auto;
+  width: min(var(--officina-image-width, 800px), calc(100% - 2 * clamp(14px, 3vw, 36px)));
   height: auto;
-  max-width: min(800px, calc(100% - 2 * clamp(14px, 3vw, 36px)));
-  max-height: 220px;
   margin: clamp(16px, 2.5vw, 28px) auto;
 }
+#anello { --officina-image-width: 689px; }
 .officina-card-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
