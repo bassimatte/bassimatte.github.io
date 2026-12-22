@@ -24,7 +24,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
         </div>
       </article>
       <article className="officina-card" id="genesi" aria-labelledby="genesi-title">
-        <img className="officina-screenshot" src="/officina/genesi.png" width={850} height={230} loading="lazy" decoding="async" alt={italian ? "Scheda Grid di Genesi in Ableton Live" : "Genesi’s Grid tab in Ableton Live"} />
+        <img className="officina-screenshot" src="/officina/genesi.png?rev=1700x460" width=1700 height=460 loading="lazy" decoding="async" alt={italian ? "Scheda Grid di Genesi in Ableton Live" : "Genesi’s Grid tab in Ableton Live"} />
         <div className="officina-card-body">
           <div>
             <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
