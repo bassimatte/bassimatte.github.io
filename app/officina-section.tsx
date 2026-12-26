@@ -107,10 +107,21 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-description">{italian ? "Un riverbero stereo a piastra con cinque algoritmi e 62 preset. Il grafico mostra quanto a lungo risuonano i bassi e gli acuti. Aggiungi lo shimmer o usa Capture per trattenere la coda. Basato su Plateau di Valley Audio." : "Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau."}</p>
             </div>
             <div className="officina-downloads">
-              <p className="officina-requirements">{italian ? "macOS · Apple silicon · Host VST3" : "macOS · Apple silicon · VST3 host"}</p>
+              <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
-                <a className="button button-secondary" href="/officina/plateau-vst3-light.png">{italian ? "Vedi tema chiaro" : "View Light theme"} <span aria-hidden="true">↗</span></a>
+                <a className="button button-primary" href="/officina/Plateau-1.3.0-macOS-arm64.zip" download>{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <details className="officina-guide">
+                  <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>{italian ? "Chiudi il programma audio ed estrai il file ZIP. Nel Finder scegli Vai → Vai alla cartella e apri" : "Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open"} <code>~/Library/Audio/Plug-Ins/VST3/</code>. {italian ? "Copia qui Plateau.vst3, riavvia il programma audio e ripeti la scansione dei plug-in VST3." : "Copy Plateau.vst3 there, then reopen your host and rescan VST3 plug-ins."}</p>
+                    <p>{italian ? "Inizia con Classic / M4L su una traccia audio. Regola il livello del riverbero con Wet e la durata della coda con Decay. Scegli Silk e apri Tone per regolare separatamente il decadimento dei bassi e degli acuti." : "Start with Classic / M4L on an audio track. Set Wet for the reverb level and Decay for the tail length. Choose Silk and open Tone to adjust bass and treble decay separately."}</p>
+                    <p>{italian ? "Uso gratuito anche per attività creative professionali." : "Free to use, including for professional creative work."}</p>
+                    <p><a href="/officina/plateau-vst3-light.png">{italian ? "Vedi tema chiaro" : "View Light theme"} ↗</a></p>
+                  </div>
+                </details>
               </div>
+              <p className="officina-note">1.3.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
+              <p className="officina-note"><a href="/officina/Plateau-1.3.0-source.zip" download>{italian ? "Codice sorgente e licenze" : "Source and licenses"} ↓</a> · <a href="/officina/Plateau-1.3.0-SHA256.txt">SHA-256</a></p>
             </div>
           </div>
         </article>

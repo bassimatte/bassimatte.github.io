@@ -656,7 +656,8 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 .officina-guide summary span::after { content: "+"; }
 .officina-guide[open] summary span::after { content: "−"; }
 .officina-guide > div { font-size: 15px; color: #c7c2b9; line-height: 1.65; overflow-wrap: anywhere; }
-.officina-guide a { color: var(--paper); text-decoration: underline; text-underline-offset: 4px; }
+.officina-note a:hover { color: #a9c2ac; }
+.officina-guide a, .officina-note a { color: var(--paper); text-decoration: underline; text-underline-offset: 4px; }
 #vst3 .officina-card-body { align-items: start; }
 #vst3 .officina-downloads { width: 470px; margin-top: 8px; }
 #vst3 .officina-actions { align-items: start; }
