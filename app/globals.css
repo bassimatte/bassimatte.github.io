@@ -596,7 +596,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
   padding: clamp(22px, 4vw, 50px);
   border-top: 1px solid var(--line);
 }
-.officina-card h3 {
+.officina-card h3, .officina-card h4 {
   margin: 8px 0 12px;
   color: #a9c2ac;
   font-size: clamp(36px, 5vw, 72px);
@@ -620,4 +620,25 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 }
 @media (max-width: 760px) {
   .officina-card-body { grid-template-columns: 1fr; }
+}
+
+/* Officina: keep the original device cards and group them by plug-in format. */
+.officina-format-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 clamp(38px, 6vw, 82px); }
+.officina-group { scroll-margin-top: 85px; }
+.officina-group + .officina-group { margin-top: clamp(56px, 8vw, 112px); padding-top: clamp(32px, 5vw, 64px); border-top: 1px solid var(--line); }
+.officina-group-heading { display: grid; grid-template-columns: minmax(0, .6fr) minmax(0, 1fr) minmax(0, .85fr); gap: 20px; align-items: baseline; margin: 0 0 clamp(20px, 3vw, 40px); }
+.officina-group-heading .section-number { margin: 0; }
+.officina-group-heading h3 { margin: 0; font-size: clamp(32px, 4vw, 56px); font-weight: 500; letter-spacing: -.05em; line-height: 1.05; }
+.officina-group-heading > p:last-child { margin: 0; color: var(--muted); font-size: 15px; }
+.officina-vst-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+.officina-vst-grid .officina-card + .officina-card { margin-top: 0; }
+.officina-vst-card { display: flex; flex-direction: column; }
+.officina-vst-card .officina-card-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 0; border-top: 0; }
+.officina-vst-card .officina-screenshot + .officina-card-body { border-top: 1px solid var(--line); }
+.officina-vst-card h4 { font-size: clamp(36px, 4vw, 58px); }
+.officina-vst-card .officina-downloads { width: 100%; }
+@media (max-width: 760px) {
+  .officina-format-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .officina-group-heading { display: flex; flex-direction: column; gap: 12px; }
+  .officina-vst-grid { grid-template-columns: 1fr; }
 }
