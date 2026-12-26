@@ -22,8 +22,9 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
               <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-for-Max-for-Live.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
                 <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">{italian ? "Licenza" : "License"}</a>
               </div>
             </div>
           </div>
@@ -39,8 +40,9 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
               <div className="officina-actions">
-                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi.amxd">{italian ? "Scarica .amxd" : "Download .amxd"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
                 <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">{italian ? "Licenza" : "License"}</a>
               </div>
             </div>
           </div>

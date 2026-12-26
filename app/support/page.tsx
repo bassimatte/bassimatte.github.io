@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Support Bassimat — Keep Independent Sound Tools Online",
-  description: "Help cover the hosting costs of Mantice and other free, open-source sound tools by Matteo Bassi.",
+  description: "Help cover the hosting costs of Mantice and other free sound tools by Matteo Bassi.",
   alternates: {
     canonical: "/support/",
     languages: { en: "/support/", it: "/it/support/", "x-default": "/support/" },
@@ -50,9 +50,9 @@ export default function SupportPage() {
 
       <main className="support-page" id="main">
         <section className="support-hero">
-          <p className="eyebrow"><span className="signal-dot" aria-hidden="true" />Independent · free · open source</p>
+          <p className="eyebrow"><span className="signal-dot" aria-hidden="true" />Independent · free · ad-free</p>
           <h1>Help keep the sound<span>alive and online.</span></h1>
-          <p className="support-lead">All instruments are free to use, open source and made without advertising. Their online audio engines still have real hosting costs. If you enjoy using them, please consider supporting their hosting costs.</p>
+          <p className="support-lead">All instruments are free to use and made without advertising. Their online audio engines still have real hosting costs. If you enjoy using them, please consider supporting their hosting costs.</p>
           <div className="support-payment" aria-labelledby="support-amount-title">
             <p className="support-payment-label" id="support-amount-title">Choose a one-time amount</p>
             <div className="support-amounts">

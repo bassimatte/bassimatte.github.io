@@ -329,6 +329,7 @@ export default function Home() {
                       <a href={project.vst3Release} target="_blank" rel="noreferrer">Download VST3 <span aria-hidden="true">↗</span></a>
                     )}
                     <a href={project.code} target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+                    <a href="/licenses.html#en">Licenses</a>
                   </div>
                 </div>
               </article>
@@ -421,8 +422,8 @@ export default function Home() {
       </main>
 
       <footer>
-        <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Generative instruments · sound transformation · open tools</p></div>
-        <div className="footer-links"><a href="/support/">Support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+        <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Generative instruments · sound transformation · license terms vary by project</p></div>
+        <div className="footer-links"><a href="/licenses.html#en">Licenses</a><a href="/support/">Support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
       </footer>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
