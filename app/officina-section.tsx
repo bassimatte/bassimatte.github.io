@@ -45,23 +45,6 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             </div>
           </div>
         </article>
-        <article className="officina-card" id="plateau" aria-labelledby="plateau-title">
-          <img className="officina-screenshot" src="/officina/plateau.png" width={1936} height={390} loading="lazy" decoding="async" alt={italian ? "Dispositivo Plateau in Ableton Live con i controlli del riverbero" : "Plateau Max for Live device in Ableton Live, showing the reverb controls"} />
-          <div className="officina-card-body">
-            <div>
-              <p className="project-kicker">{italian ? "Effetto audio" : "Audio Effect"}</p>
-              <h4 id="plateau-title">Plateau</h4>
-              <p className="officina-description">{italian ? "Modella un riverbero stereo ampio con dimensione, diffusione, decadimento e tono. Aggiungi movimento con la modulazione, accorda le risonanze o mantieni la coda con Hold. Basato sull’algoritmo Plateau di Valley Audio." : "Shape a spacious stereo reverb with size, diffusion, decay and tone. Add movement with modulation, tune the resonances, or hold the tail. Based on Valley Audio’s Plateau algorithm."}</p>
-            </div>
-            <div className="officina-downloads">
-              <p className="officina-requirements">Ableton Live 12 · Max 9 · macOS Apple Silicon</p>
-              <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Plateau-for-Max-for-Live.zip">{italian ? "Scarica il pacchetto " : "Download package "}<span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">{italian ? "Installazione e controlli (EN) " : "Install & controls "}<span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
-        </article>
         <article className="officina-card" id="anello" aria-labelledby="anello-title">
           <img className="officina-screenshot" src="/officina/anello.png" width={1422} height={454} loading="lazy" decoding="async" alt={italian ? "Anello in Ableton Live con spettro e forma d’onda in modalità Drone" : "Anello in Ableton Live showing the spectrum and waveform in Drone mode"} />
           <div className="officina-card-body">
@@ -109,6 +92,25 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
                 </details>
               </div>
               <p className="officina-note">1.0.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
+            </div>
+          </div>
+        </article>
+        <article className="officina-card" id="plateau" aria-labelledby="plateau-vst3-title">
+          <a className="officina-preview" href="/officina/plateau-vst3-dark.png">
+            <img className="officina-screenshot" src="/officina/plateau-vst3-dark.png" width={2176} height={776} loading="lazy" decoding="async" alt={italian ? "Plateau VST3 in tema Graphite con il grafico dei tempi di decadimento per frequenza" : "Plateau VST3 in Graphite showing estimated decay times by frequency"} />
+          </a>
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Effetto audio · VST3" : "Audio Effect · VST3"}</p>
+              <h4 id="plateau-vst3-title">Plateau</h4>
+              <p className="officina-byline">by bassimat</p>
+              <p className="officina-description">{italian ? "Un riverbero stereo a piastra con cinque algoritmi e 62 preset. Il grafico mostra quanto a lungo risuonano i bassi e gli acuti. Aggiungi lo shimmer o usa Capture per trattenere la coda. Basato su Plateau di Valley Audio." : "Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">{italian ? "macOS · Apple silicon · Host VST3" : "macOS · Apple silicon · VST3 host"}</p>
+              <div className="officina-actions">
+                <a className="button button-secondary" href="/officina/plateau-vst3-light.png">{italian ? "Vedi tema chiaro" : "View Light theme"} <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
         </article>
