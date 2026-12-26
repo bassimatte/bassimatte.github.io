@@ -596,7 +596,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
   padding: clamp(22px, 4vw, 50px);
   border-top: 1px solid var(--line);
 }
-.officina-card h3 {
+.officina-card h4 {
   margin: 8px 0 12px;
   color: #a9c2ac;
   font-size: clamp(36px, 5vw, 72px);
@@ -618,6 +618,58 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 @media (max-width: 980px) {
   .officina-mobile-link { display: inline-flex; }
 }
+
+.officina-formats {
+  display: grid;
+  gap: 0;
+  font: 12px var(--mono);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.officina-formats a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.officina-formats span { color: #a9c2ac; font-size: 16px; }
+.officina-formats a:hover, .officina-guide a:hover { color: #a9c2ac; }
+.officina-format { scroll-margin-top: 85px; }
+.officina-format + .officina-format { margin-top: clamp(64px, 8vw, 112px); }
+.officina-format > h3 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 26px;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+.officina-format > h3::after { content: ""; height: 1px; flex: 1; background: var(--line-strong); }
+.officina-preview { display: block; cursor: zoom-in; }
+.officina-preview img { max-width: 1080px; }
+.officina-note { margin: 12px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.officina-guide summary { cursor: pointer; list-style: none; }
+.officina-guide summary::-webkit-details-marker { display: none; }
+.officina-guide summary span::after { content: "+"; }
+.officina-guide[open] summary span::after { content: "−"; }
+.officina-guide > div { font-size: 15px; color: #c7c2b9; line-height: 1.65; overflow-wrap: anywhere; }
+.officina-guide a { color: var(--paper); text-decoration: underline; text-underline-offset: 4px; }
+#vst3 .officina-card-body { align-items: start; }
+#vst3 .officina-downloads { width: 470px; margin-top: 8px; }
+#vst3 .officina-actions { align-items: start; }
+.officina-guide { flex: 1; min-width: 0; }
+.officina-guide > div { margin-left: -240px; }
+@media (max-width: 980px) {
+  .officina-formats { grid-column: 2; }
+  .officina-card-body { grid-template-columns: minmax(0, 1fr); }
+  #vst3 .officina-downloads { max-width: 100%; }
+}
 @media (max-width: 760px) {
-  .officina-card-body { grid-template-columns: 1fr; }
+  .officina-formats { margin-top: 24px; }
+  .officina-actions > .button, .officina-guide, .officina-guide summary { width: 100%; min-width: 0; }
+  .officina-guide > div { margin-left: 0; }
+  #vst3 .officina-downloads { width: 100%; }
 }

@@ -14,7 +14,7 @@
   <link rel="alternate" hreflang="it" href="https://bassimatte.github.io/it/">
   <link rel="alternate" hreflang="x-default" href="https://bassimatte.github.io/">
   <link rel="icon" type="image/png" href="/public/favicon-open-orbit.png">
-  <link rel="stylesheet" href="/app/globals.css">
+  <link rel="stylesheet" href="/app/globals.css?v=officina-vst3">
   <link rel="stylesheet" href="/public/aliseo-home.css">
   <script src="/public/analytics.js" defer></script>
   <script src="/public/samples.js" defer></script>
@@ -112,7 +112,7 @@
       <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
     </a>
     <nav aria-label="Navigazione principale">
-      <a href="#instruments">Strumenti</a><a href="#officina">Max for Live</a><a href="#aliseo">Aliseo</a><a href="#sounds">Suoni</a><a href="#about">Chi sono</a><a href="/it/support/">Sostieni</a><a href="#contact">Contatti</a>
+      <a href="#instruments">Strumenti</a><a href="#officina">Officina</a><a href="#aliseo">Aliseo</a><a href="#sounds">Suoni</a><a href="#about">Chi sono</a><a href="/it/support/">Sostieni</a><a href="#contact">Contatti</a>
     </nav>
     <div class="language-switcher" aria-label="Selezione lingua"><a href="/" lang="en">EN</a><i aria-hidden="true">/</i><a class="active" href="/it/" lang="it" aria-current="page">IT</a></div>
   </header>
@@ -126,7 +126,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#instruments">Esplora gli strumenti <span aria-hidden="true">↓</span></a>
           <a class="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Ascolta su Freesound <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary officina-mobile-link" href="#officina">Max for Live <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary officina-mobile-link" href="#officina">Officina <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero-signal" aria-hidden="true">
@@ -235,97 +235,135 @@
 
     <section class="officina-section" id="officina" aria-labelledby="officina-title">
       <div class="section-heading officina-heading">
-        <p class="section-number">02 — MAX FOR LIVE</p>
+        <p class="section-number">02 — AUDIO &amp; MIDI</p>
         <h2 id="officina-title">Officina</h2>
-        <p>Dispositivi Max for Live per creare e trasformare il suono in Ableton Live.</p>
+        <nav class="officina-formats" aria-label="Formati di Officina">
+          <a href="#max-for-live">Max for Live <span aria-hidden="true">↓</span></a>
+          <a href="#vst3">VST3 <span aria-hidden="true">↓</span></a>
+        </nav>
       </div>
-      <article class="officina-card" aria-labelledby="asteroidi-title">
-        <img class="officina-screenshot" src="/public/officina/asteroidi.png?rev=70cbe08?rev=70cbe08" width="989" height="231" loading="lazy" decoding="async" alt="Asteroidi in Ableton Live con quattro pareti e gravità attiva" >
-        <div class="officina-card-body">
-          <div>
-            <p class="project-kicker">Effetto MIDI</p>
-            <h3 id="asteroidi-title">Asteroidi</h3>
-            <p class="officina-description">Trasforma i rimbalzi delle particelle in melodie. Sposta i pianeti per deviare le traiettorie, scegli una scala e cattura una frase come clip MIDI.</p>
-          </div>
-          <div class="officina-downloads">
-            <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-            <div class="officina-actions">
-              <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi.amxd">Scarica .amxd <span aria-hidden="true">↓</span></a>
-              <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l">Vedi su GitHub <span aria-hidden="true">↗</span></a>
+      <section class="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
+        <h3 id="max-for-live-title">Max for Live</h3>
+        <article class="officina-card" aria-labelledby="asteroidi-title">
+          <img class="officina-screenshot" src="/public/officina/asteroidi.png?rev=70cbe08?rev=70cbe08" width="989" height="231" loading="lazy" decoding="async" alt="Asteroidi in Ableton Live con quattro pareti e gravità attiva" >
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Effetto MIDI</p>
+              <h4 id="asteroidi-title">Asteroidi</h4>
+              <p class="officina-description">Trasforma i rimbalzi delle particelle in melodie. Sposta i pianeti per deviare le traiettorie, scegli una scala e cattura una frase come clip MIDI.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">Ableton Live 12 · Max 9</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi.amxd">Scarica .amxd <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l">Vedi su GitHub <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
-      </article>
-      <article class="officina-card" id="genesi" aria-labelledby="genesi-title">
-        <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="lazy" decoding="async" alt="Scheda Grid di Genesi in Ableton Live" >
-        <div class="officina-card-body">
-          <div>
-            <p class="project-kicker">Effetto MIDI</p>
-            <h3 id="genesi-title">Genesi</h3>
-            <p class="officina-description">Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain.</p>
-          </div>
-          <div class="officina-downloads">
-            <p class="officina-requirements">Ableton Live 12 · Max for Live</p>
-            <div class="officina-actions">
-              <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi.amxd">Scarica .amxd <span aria-hidden="true">↓</span></a>
-              <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Leggi la guida (EN) <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="officina-card" id="genesi" aria-labelledby="genesi-title">
+          <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="lazy" decoding="async" alt="Scheda Grid di Genesi in Ableton Live" >
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Effetto MIDI</p>
+              <h4 id="genesi-title">Genesi</h4>
+              <p class="officina-description">Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">Ableton Live 12 · Max for Live</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi.amxd">Scarica .amxd <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Leggi la guida (EN) <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
-      </article>
-      <article class="officina-card" id="plateau" aria-labelledby="plateau-title">
-        <img class="officina-screenshot" src="/public/officina/plateau.png" width="1936" height="390" loading="lazy" decoding="async" alt="Dispositivo Plateau in Ableton Live con i controlli del riverbero">
-        <div class="officina-card-body">
-          <div>
-            <p class="project-kicker">Effetto audio</p>
-            <h3 id="plateau-title">Plateau</h3>
-            <p class="officina-description">Modella un riverbero stereo ampio con dimensione, diffusione, decadimento e tono. Aggiungi movimento con la modulazione, accorda le risonanze o mantieni la coda con Hold. Basato sull’algoritmo Plateau di Valley Audio.</p>
-          </div>
-          <div class="officina-downloads">
-            <p class="officina-requirements">Ableton Live 12 · Max 9 · macOS Apple Silicon</p>
-            <div class="officina-actions">
-              <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Plateau-for-Max-for-Live.zip">Scarica il pacchetto <span aria-hidden="true">↓</span></a>
-              <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Installazione e controlli (EN) <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="officina-card" id="plateau" aria-labelledby="plateau-title">
+          <img class="officina-screenshot" src="/public/officina/plateau.png" width="1936" height="390" loading="lazy" decoding="async" alt="Dispositivo Plateau in Ableton Live con i controlli del riverbero">
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Effetto audio</p>
+              <h4 id="plateau-title">Plateau</h4>
+              <p class="officina-description">Modella un riverbero stereo ampio con dimensione, diffusione, decadimento e tono. Aggiungi movimento con la modulazione, accorda le risonanze o mantieni la coda con Hold. Basato sull’algoritmo Plateau di Valley Audio.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">Ableton Live 12 · Max 9 · macOS Apple Silicon</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Plateau-for-Max-for-Live.zip">Scarica il pacchetto <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Installazione e controlli (EN) <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
-      </article>
-      <article class="officina-card" id="emberfield" aria-labelledby="emberfield-title">
-        <img class="officina-screenshot" src="/public/officina/emberfield.png?panel=2" width="2728" height="684" loading="lazy" decoding="async" alt="Mappa termica delle frequenze e controlli del delay spettrale stereo di Emberfield">
-        <div class="officina-card-body">
-          <div>
-            <p class="project-kicker">Effetto audio</p>
-            <h3 id="emberfield-title">Emberfield</h3>
-            <p class="officina-byline">by bassimat</p>
-            <p class="officina-description">Osserva le ripetizioni stereo propagarsi tra le frequenze. Modella la coda con Diffusion e Tilt, oppure premi Freeze per trattenere il suono mentre continua a evolversi. Include otto preset per Live.</p>
-          </div>
-          <div class="officina-downloads">
-            <p class="officina-requirements">Ableton Live 12 · Max 9 · macOS</p>
-            <div class="officina-actions">
-              <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Emberfield-for-Max-for-Live.zip">Scarica dispositivo e preset <span aria-hidden="true">↓</span></a>
-              <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Installazione e controlli (EN) <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="officina-card" id="emberfield" aria-labelledby="emberfield-title">
+          <img class="officina-screenshot" src="/public/officina/emberfield.png?panel=2" width="2728" height="684" loading="lazy" decoding="async" alt="Mappa termica delle frequenze e controlli del delay spettrale stereo di Emberfield">
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Effetto audio</p>
+              <h4 id="emberfield-title">Emberfield</h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Osserva le ripetizioni stereo propagarsi tra le frequenze. Modella la coda con Diffusion e Tilt, oppure premi Freeze per trattenere il suono mentre continua a evolversi. Include otto preset per Live.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">Ableton Live 12 · Max 9 · macOS</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Emberfield-for-Max-for-Live.zip">Scarica dispositivo e preset <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Installazione e controlli (EN) <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
-      </article>
-      <article class="officina-card" id="anello" aria-labelledby="anello-title">
-        <img class="officina-screenshot" src="/public/officina/anello.png" width="1422" height="454" loading="lazy" decoding="async" alt="Anello in Ableton Live con spettro e forma d’onda in modalità Drone">
-        <div class="officina-card-body">
-          <div>
-            <p class="project-kicker">Strumento</p>
-            <h3 id="anello-title">Anello</h3>
-            <p class="officina-byline">by bassimat</p>
-            <p class="officina-description">Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset.</p>
-          </div>
-          <div class="officina-downloads">
-            <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-            <div class="officina-actions">
-              <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
-              <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">Guida e sorgente <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="officina-card" id="anello" aria-labelledby="anello-title">
+          <img class="officina-screenshot" src="/public/officina/anello.png" width="1422" height="454" loading="lazy" decoding="async" alt="Anello in Ableton Live con spettro e forma d’onda in modalità Drone">
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Strumento</p>
+              <h4 id="anello-title">Anello</h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">Ableton Live 12 · Max 9</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">Guida e sorgente <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
-      </article>
+        </article>
+      </section>
+      <section class="officina-format" id="vst3" aria-labelledby="vst3-title">
+        <h3 id="vst3-title">VST3</h3>
+        <article class="officina-card" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
+          <a class="officina-preview" href="/public/officina/emberfield-vst3-dark.png">
+            <img class="officina-screenshot" src="/public/officina/emberfield-vst3-dark.png" width="2160" height="1328" loading="lazy" decoding="async" alt="Emberfield VST3 in modalità scura con spettrogramma e curva di ritardo" />
+          </a>
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Effetto audio · VST3</p>
+              <h4 id="emberfield-vst3-title">Emberfield</h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Disegna una curva di ritardo per far risuonare gli acuti di un accordo prima delle note basse. Regola il feedback per frequenza, segui le ripetizioni nello spettrogramma e premi Freeze per trattenere la coda. Include 16 preset e 10 suoni della raccolta Originals.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">macOS 13+ · Apple silicon · Host VST3</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="/public/officina/Emberfield-1.0.0-macOS-arm64.zip" download="">Scarica VST3 <span aria-hidden="true">↓</span></a>
+                <details class="officina-guide">
+                  <summary class="button button-secondary">Installazione e controlli <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>Chiudi il programma audio ed estrai il file ZIP. Nel Finder scegli Vai → Vai alla cartella e apri <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copia qui Emberfield.vst3, riavvia il programma audio e ripeti la scansione dei plug-in VST3.</p>
+                    <p>Carica Copper Trails su una traccia di pianoforte. Disegna su Delay o Feedback e trascina con il tasto destro per cancellare. Fai clic sul sole o sulla luna per cambiare tema.</p>
+                    <p>Uso gratuito anche per attività creative professionali.</p>
+                    <p><a href="/public/officina/emberfield-vst3-light.png">Vedi tema chiaro ↗</a> · <a href="/public/officina/emberfield-license.txt">Licenza ↗</a></p>
+                  </div>
+                </details>
+              </div>
+              <p class="officina-note">1.0.0 · ZIP · Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple.</p>
+            </div>
+          </div>
+        </article>
+      </section>
     </section>
 
     <section class="aliseo-home-section" id="aliseo">
