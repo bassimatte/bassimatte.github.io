@@ -10,6 +10,7 @@
 
   if (window.location.hostname !== PORTFOLIO_ANALYTICS_HOST) return;
 
+  const language = /^\/it(?:\/|$)/.test(window.location.pathname) ? 'it' : 'en';
   const pendingEvents = [];
 
   function sendAnalyticsEvent(eventName, properties) {
@@ -30,7 +31,57 @@
     return 'footer';
   }
 
-  document.addEventListener('click', function (event) {
+  function isPageAnchor(url) {
+    return url.hash.length > 0 && url.origin === window.location.origin && url.pathname === window.location.pathname;
+  }
+
+  function projectFor(element, url) {
+    const selector = '.project-card, .officina-card';
+    const card = element.closest(selector) ||
+      (isPageAnchor(url) ? document.getElementById(url.hash.slice(1))?.closest(selector) : null);
+    const identifier = card?.id || card?.getAttribute('aria-labelledby');
+    if (identifier) return identifier.replace(/-title$/, '').replace(/-vst3$/, '');
+
+    const segments = url.pathname.split('/');
+    return PORTFOLIO_PROJECTS.find(name => segments.includes(name) || segments.includes(`${name}-vst3`));
+  }
+
+  function filenameFor(url) {
+    const filename = url.pathname.split('/').pop();
+    try {
+      return decodeURIComponent(filename);
+    } catch {
+      return filename;
+    }
+  }
+
+  function trackProjectLink(element, url, project, placement) {
+    const properties = { project, placement, language };
+    const file = filenameFor(url);
+    if (file && (element.hasAttribute('download') || /\.(zip|amxd)$/i.test(file))) {
+      track('download_clicked', { ...properties, file });
+      return;
+    }
+
+    const isGitHub = url.hostname === 'github.com';
+    const release = isGitHub && url.pathname.match(/^\/[^/]+\/([^/]+)\/releases(?:\/(?:latest|tag\/[^/]+))?\/?$/);
+    if (release) {
+      track('release_opened', { ...properties, package: release[1] });
+      return;
+    }
+
+    if (isPageAnchor(url)) {
+      track('project_opened', { ...properties, destination: 'card' });
+    } else if (/\.(png|jpe?g|webp|svg)$/i.test(file)) {
+      track('project_opened', { ...properties, destination: 'preview', file });
+    } else if (/\.(md|txt)$/i.test(file)) {
+      track('project_opened', { ...properties, destination: 'documentation', file });
+    } else {
+      track('project_opened', { ...properties, destination: isGitHub ? 'source' : 'play' });
+    }
+  }
+
+  function handleClick(event) {
     if (!(event.target instanceof Element)) return;
     const element = event.target.closest('a[href], button[data-email-link]');
     if (!element) return;
@@ -61,16 +112,9 @@
       return;
     }
 
-    const project = PORTFOLIO_PROJECTS.find(function (name) {
-      return url.pathname.includes(`/${name}`);
-    });
-
+    const project = projectFor(element, url);
     if (project) {
-      track('project_opened', {
-        project,
-        destination: url.hostname === 'github.com' ? 'source' : 'play',
-        placement,
-      });
+      trackProjectLink(element, url, project, placement);
       return;
     }
 
@@ -88,6 +132,11 @@
     } else if (url.hostname === 'wa.me' || url.hostname === 'api.whatsapp.com') {
       track('contact_opened', { channel: 'whatsapp', placement });
     }
+  }
+
+  document.addEventListener('click', handleClick);
+  document.addEventListener('auxclick', function (event) {
+    if (event.button === 1 && event.target instanceof Element && event.target.closest('a[href]')) handleClick(event);
   });
 
   document.addEventListener('portfolio:sample-started', function (event) {
@@ -97,7 +146,7 @@
       return;
     }
     if (!PORTFOLIO_PROJECTS.includes(detail.project)) return;
-    track('sample_started', { project: detail.project, sample: detail.sample });
+    track('sample_started', { project: detail.project, sample: detail.sample, language });
   });
 
   if ('IntersectionObserver' in window) {
