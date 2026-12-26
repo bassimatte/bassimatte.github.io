@@ -12,18 +12,18 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
       <section className="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
         <h3 id="max-for-live-title">Max for Live</h3>
         <article className="officina-card" aria-labelledby="asteroidi-title">
-          <img className="officina-screenshot" src="/officina/asteroidi.png?rev=70cbe08" width={989} height={231} loading="lazy" decoding="async" alt={italian ? "Asteroidi in Ableton Live con quattro pareti e gravità attiva" : "Asteroidi in Ableton Live with four-wall mode and gravity enabled"} />
+          <img className="officina-screenshot" src="/officina/asteroidi-2.png" width={2976} height={501} loading="lazy" decoding="async" alt={italian ? "Asteroidi 2.0, scheda Play con il preset Tidal Choir" : "Asteroidi 2.0 Play tab with the Tidal Choir preset"} />
           <div className="officina-card-body">
             <div>
               <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
-              <h4 id="asteroidi-title">Asteroidi</h4>
-              <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie. Sposta i pianeti per deviare le traiettorie, scegli una scala e cattura una frase come clip MIDI." : "Turn bouncing particles into melodies. Move the planets to bend their paths, shape the notes with a scale, and capture a phrase as MIDI."}</p>
+              <h4 id="asteroidi-title">Asteroidi 2.0</h4>
+              <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie e accordi. Parti da uno degli 86 preset, sposta i pianeti per deviare le traiettorie e cattura fino a 16 battute in una clip MIDI." : "Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
               <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi.amxd">{italian ? "Scarica .amxd" : "Download .amxd"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l">{italian ? "Vedi su GitHub" : "View on GitHub"} <span aria-hidden="true">↗</span></a>
+                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-for-Max-for-Live.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </div>
