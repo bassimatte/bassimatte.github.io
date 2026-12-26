@@ -66,6 +66,35 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
       </section>
       <section className="officina-format" id="vst3" aria-labelledby="vst3-title">
         <h3 id="vst3-title">VST3</h3>
+        <article className="officina-card" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
+          <a className="officina-preview" href="/officina/dirama-vst3-dark.png">
+            <img className="officina-screenshot" src="/officina/dirama-vst3-dark.png" width={1600} height={1160} loading="lazy" decoding="async" alt={italian ? "Dirama in tema Graphite con quattro campioni sovrapposti e il violoncello nel motore Granular" : "Dirama in Graphite with four layered samples and a cello in the Granular engine"} />
+          </a>
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Strumento · VST3" : "Instrument · VST3"}</p>
+              <h4 id="dirama-vst3-title">Dirama</h4>
+              <p className="officina-byline">by bassimat</p>
+              <p className="officina-description">{italian ? "Sovrapponi fino a quattro registrazioni e scegli un motore diverso per ciascuna. Trasforma un violoncello in una nuvola di grani o lascia che Generate crei un ritmo con i suoni di oggetti e strumenti. Include cinque motori e 25 registrazioni acustiche." : "Layer up to four recordings and choose a different engine for each. Turn a cello into a cloud of grains, or let Generate build a rhythm from everyday objects and instruments. Includes five engines and 25 acoustic recordings."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
+              <div className="officina-actions">
+                <a className="button button-primary" href="/officina/Dirama-0.9.85-macOS-arm64.zip" download>{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <details className="officina-guide">
+                  <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>{italian ? "Chiudi il programma audio ed estrai lo ZIP. Nel Finder premi ⇧⌘G e apri" : "Quit your host and unzip the download. In Finder press ⇧⌘G and open"} <code>~/Library/Audio/Plug-Ins/VST3/</code>. {italian ? "Crea la cartella se manca e copia al suo interno Dirama.vst3." : "Create the folder if needed and copy Dirama.vst3 into it."}</p>
+                    <p>{italian ? "Riapri il programma e ripeti la scansione dei plug-in VST3. In Ableton Live trascina Dirama su una traccia MIDI, scegli un preset e suona una nota. Per cambiare tema apri Menu → Appearance." : "Reopen your host and rescan VST3 plug-ins. In Ableton Live, drag Dirama onto a MIDI track, choose a preset and play a note. Switch themes under Menu → Appearance."}</p>
+                    <p>{italian ? "Uso gratuito anche per attività creative professionali." : "Free to use, including for professional creative work."}</p>
+                    <p><a href="/officina/dirama-vst3-light.png">{italian ? "Vedi tema chiaro" : "View Light theme"} ↗</a> · <a href="/officina/dirama-license.txt">{italian ? "Licenza" : "License"} ↗</a></p>
+                  </div>
+                </details>
+              </div>
+              <p className="officina-note">0.9.85 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
+            </div>
+          </div>
+        </article>
         <article className="officina-card" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
           <a className="officina-preview" href="/officina/emberfield-vst3-dark.png">
             <img className="officina-screenshot" src="/officina/emberfield-vst3-dark.png" width={2160} height={1328} loading="lazy" decoding="async" alt={italian ? "Emberfield VST3 in modalità scura con spettrogramma e curva di ritardo" : "Emberfield VST3 in Dark with a live spectrogram and a hand-drawn delay curve"} />
