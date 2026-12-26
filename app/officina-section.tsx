@@ -62,24 +62,6 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             </div>
           </div>
         </article>
-        <article className="officina-card" id="emberfield" aria-labelledby="emberfield-title">
-          <img className="officina-screenshot" src="/officina/emberfield.png?panel=2" width={2728} height={684} loading="lazy" decoding="async" alt={italian ? "Mappa termica delle frequenze e controlli del delay spettrale stereo di Emberfield" : "Emberfield’s frequency heat map and stereo spectral delay controls"} />
-          <div className="officina-card-body">
-            <div>
-              <p className="project-kicker">{italian ? "Effetto audio" : "Audio Effect"}</p>
-              <h4 id="emberfield-title">Emberfield</h4>
-              <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Osserva le ripetizioni stereo propagarsi tra le frequenze. Modella la coda con Diffusion e Tilt, oppure premi Freeze per trattenere il suono mentre continua a evolversi. Include otto preset per Live." : "Watch stereo repeats spread across frequencies. Shape the tail with Diffusion and Tilt, or press Freeze to hold the sound as it keeps moving. Includes eight Live presets."}</p>
-            </div>
-            <div className="officina-downloads">
-              <p className="officina-requirements">Ableton Live 12 · Max 9 · macOS</p>
-              <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Emberfield-for-Max-for-Live.zip">{italian ? "Scarica dispositivo e preset" : "Download device + presets"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">{italian ? "Installazione e controlli (EN)" : "Install & controls"} <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
-        </article>
         <article className="officina-card" id="anello" aria-labelledby="anello-title">
           <img className="officina-screenshot" src="/officina/anello.png" width={1422} height={454} loading="lazy" decoding="async" alt={italian ? "Anello in Ableton Live con spettro e forma d’onda in modalità Drone" : "Anello in Ableton Live showing the spectrum and waveform in Drone mode"} />
           <div className="officina-card-body">
