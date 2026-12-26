@@ -632,7 +632,9 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 .officina-group-heading > p:last-child { margin: 0; color: var(--muted); font-size: 15px; }
 .officina-vst-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
 .officina-vst-grid .officina-card + .officina-card { margin-top: 0; }
-.officina-vst-card .officina-card-body { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 100%; border-top: 0; }
+.officina-vst-card { display: flex; flex-direction: column; }
+.officina-vst-card .officina-card-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 0; border-top: 0; }
+.officina-vst-card .officina-screenshot + .officina-card-body { border-top: 1px solid var(--line); }
 .officina-vst-card h4 { font-size: clamp(36px, 4vw, 58px); }
 .officina-vst-card .officina-downloads { width: 100%; }
 @media (max-width: 760px) {
