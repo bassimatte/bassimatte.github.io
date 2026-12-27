@@ -63,10 +63,6 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             </div>
           </div>
         </article>
-        <div className="officina-actions">
-          <a className="button button-secondary officina-note" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Asteroidi-classic-bsl-1.1.zip">{italian ? "Scarica" : "Download"} Asteroidi Classic (ZIP) <span aria-hidden="true">↓</span></a>
-          <a className="button button-secondary officina-note" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Emberfield-bsl-1.1.zip">{italian ? "Scarica" : "Download"} Emberfield M4L (ZIP) <span aria-hidden="true">↓</span></a>
-        </div>
       </section>
       <section className="officina-format" id="vst3" aria-labelledby="vst3-title">
         <h3 id="vst3-title">VST3</h3>
