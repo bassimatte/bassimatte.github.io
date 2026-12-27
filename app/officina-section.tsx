@@ -67,8 +67,8 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
       <section className="officina-format" id="vst3" aria-labelledby="vst3-title">
         <h3 id="vst3-title">VST3</h3>
         <article className="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
-          <a className="officina-preview" href="/officina/mantice-vst3.png">
-            <img className="officina-screenshot" src="/officina/mantice-vst3.png" width={2100} height={1220} loading="lazy" decoding="async" alt={italian ? "Vista Play di MANTICE VST3 con il preset Harmonic Lantern e la libreria My Presets" : "MANTICE VST3 Play view showing the Harmonic Lantern preset and My Presets library"} />
+          <a className="officina-preview" href="/officina/mantice-vst3.png?rev=playing">
+            <img className="officina-screenshot" src="/officina/mantice-vst3.png?rev=playing" width={2400} height={1440} loading="lazy" decoding="async" alt={italian ? "MANTICE VST3 riproduce il preset Harmonic Lantern con il visualizzatore Aurora attivo" : "MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active"} />
           </a>
           <div className="officina-card-body">
             <div>
