@@ -66,6 +66,34 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
       </section>
       <section className="officina-format" id="vst3" aria-labelledby="vst3-title">
         <h3 id="vst3-title">VST3</h3>
+        <article className="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
+          <a className="officina-preview" href="/officina/mantice-vst3.png">
+            <img className="officina-screenshot" src="/officina/mantice-vst3.png" width={2100} height={1220} loading="lazy" decoding="async" alt={italian ? "Vista Play di MANTICE VST3 con il preset Harmonic Lantern e la libreria My Presets" : "MANTICE VST3 Play view showing the Harmonic Lantern preset and My Presets library"} />
+          </a>
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Strumento · VST3" : "Instrument · VST3"}</p>
+              <h4 id="mantice-vst3-title">MANTICE</h4>
+              <p className="officina-byline">by bassimat</p>
+              <p className="officina-description">{italian ? "Crea droni e texture in lenta evoluzione con livelli di sintesi FM, sottrattiva, granulare e wavetable. Parti da un preset o costruisci il suono nella tua DAW. Salva le tue patch in My Presets per ritrovarle anche negli altri progetti." : "Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Start with a preset or build a patch in your DAW. Save your sounds to My Presets for use across projects."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">{italian ? "macOS 14+ · Apple silicon · Host VST3" : "macOS 14+ · Apple silicon · VST3 host"}</p>
+              <div className="officina-actions">
+                <a className="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.4.0/MANTICE-VST3-1.4.0-macOS-arm64.zip">{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <details className="officina-guide">
+                  <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>{italian ? "Chiudi la DAW, estrai lo ZIP e copia MANTICE.vst3 in" : "Quit your DAW, unzip the download, and copy MANTICE.vst3 to"} <code>~/Library/Audio/Plug-Ins/VST3/</code>.</p>
+                    <p>{italian ? "Riapri la DAW, ripeti la scansione dei plug-in VST3 e aggiungi MANTICE a una traccia MIDI. Scegli un preset e usa la modalità MIDI per suonarlo con una nota oppure Transport per avviarlo con la riproduzione della DAW." : "Reopen your DAW, rescan VST3 plug-ins, and add MANTICE to a MIDI track. Choose a preset and use MIDI mode to play it with a note, or Transport mode to start it with your DAW’s playback."}</p>
+                  </div>
+                </details>
+              </div>
+              <p className="officina-note">1.4.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
+              <p className="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.4.0">{italian ? "Note di rilascio, licenze e SHA-256" : "Release notes, licenses, and SHA-256"} ↗</a></p>
+            </div>
+          </div>
+        </article>
         <article className="officina-card" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
           <a className="officina-preview" href="/officina/dirama-radura-dark.png">
             <img className="officina-screenshot" src="/officina/dirama-radura-dark.png" width={1600} height={1160} loading="lazy" decoding="async" alt={italian ? "Dirama in tema Graphite con i quattro livelli di Radura e la forma d’onda della kalimba" : "Dirama in Graphite showing Radura’s four layers and the kalimba waveform"} />
