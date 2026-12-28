@@ -1,0 +1,187 @@
+.mantice-product {
+  --mantice-accent: #a1d6c3;
+  --mantice-gutter: clamp(22px, 5vw, 88px);
+  --mantice-copy: #c7c2b9;
+}
+
+.mantice-product a:focus-visible {
+  outline: 2px solid var(--mantice-accent);
+  outline-offset: 4px;
+}
+
+.mantice-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr);
+  gap: clamp(36px, 4vw, 72px);
+  align-items: center;
+  padding: clamp(54px, 8vw, 122px) var(--mantice-gutter);
+  background: radial-gradient(ellipse at 87% 35%, rgba(52, 100, 88, 0.2), transparent 66%);
+  border-bottom: 1px solid var(--line);
+}
+
+.mantice-byline {
+  margin: 0 0 21px;
+  color: var(--mantice-accent);
+  font: 11px/1.6 var(--mono);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.mantice-intro h1 {
+  font-size: clamp(50px, 6vw, 105px);
+  letter-spacing: -0.07em;
+  line-height: 0.95;
+  text-wrap: initial;
+}
+
+.mantice-lead {
+  max-width: 44ch;
+  margin: 26px 0 0;
+  color: var(--mantice-copy);
+  font-size: clamp(17px, 1.45vw, 23px);
+  line-height: 1.5;
+}
+
+.mantice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 21px;
+  align-items: center;
+  margin: 28px 0 20px;
+}
+
+.mantice-actions .button-primary {
+  min-width: 174px;
+  gap: 14px;
+  background: var(--mantice-accent);
+  border-color: var(--mantice-accent);
+}
+
+.mantice-actions .button-primary:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+}
+
+.mantice-link {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--line-strong);
+}
+
+.mantice-link > span { font-family: var(--mono); }
+
+.mantice-link:hover {
+  color: var(--mantice-accent);
+  text-decoration-color: currentColor;
+}
+
+.mantice-spec {
+  margin: 7px 0 0;
+  color: var(--mantice-copy);
+  font: 12px/1.6 var(--mono);
+}
+
+.mantice-preview {
+  min-width: 0;
+  margin: 0;
+}
+
+.mantice-preview a {
+  display: block;
+  overflow: hidden;
+  cursor: zoom-in;
+  border: 1px solid rgba(161, 214, 195, 0.35);
+  border-radius: 5px;
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.36);
+}
+
+.mantice-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mantice-preview figcaption {
+  margin-top: 12px;
+  color: var(--mantice-copy);
+  font: 12px/1.6 var(--mono);
+}
+
+.mantice-section {
+  padding: clamp(45px, 6vw, 94px) var(--mantice-gutter);
+  border-bottom: 1px solid var(--line);
+}
+
+.mantice-section h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 62px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+.mantice-features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(21px, 3vw, 44px);
+  margin-top: 33px;
+}
+
+.mantice-features article {
+  padding-top: 17px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.mantice-features h3 {
+  margin: 0 0 10px;
+  color: var(--mantice-accent);
+  font-size: clamp(20px, 2.2vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.mantice-section p,
+.mantice-section ol {
+  margin: 0 0 15px;
+  max-width: 66ch;
+  color: var(--mantice-copy);
+  line-height: 1.65;
+}
+
+.mantice-features p { margin-bottom: 0; }
+
+.mantice-install {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 24px clamp(36px, 6vw, 90px);
+}
+
+.mantice-install ol { padding-left: 1.4em; }
+.mantice-install ol li + li { margin-top: 0.5em; }
+
+.mantice-install code {
+  color: var(--mantice-accent);
+  overflow-wrap: anywhere;
+}
+
+.mantice-install .mantice-note { font-size: 0.875rem; }
+
+.mantice-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 900px) {
+  .mantice-hero, .mantice-install { grid-template-columns: 1fr; }
+  .mantice-intro h1 { font-size: clamp(47px, 10vw, 85px); }
+}
+
+@media (max-width: 650px) {
+  .mantice-features { grid-template-columns: 1fr; }
+  .mantice-hero { padding-top: 36px; }
+}
