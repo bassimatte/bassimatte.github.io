@@ -7,6 +7,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
         <nav className="officina-formats" aria-label={italian ? "Formati di Officina" : "Officina formats"}>
           <a href="#max-for-live">Max for Live <span aria-hidden="true">↓</span></a>
           <a href="#vst3">VST3 <span aria-hidden="true">↓</span></a>
+          <a href={italian ? "/it/officina/" : "/officina/"}>{italian ? "Esplora il catalogo VST3" : "Browse VST3 catalog"} <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
       <section className="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">

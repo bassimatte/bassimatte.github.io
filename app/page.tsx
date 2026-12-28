@@ -253,7 +253,7 @@ export default function Home() {
           <a href="#instruments">Instruments</a>
           <a href="#officina">Officina</a>
           <a href="#aliseo">Aliseo</a>
-          <a href="#sounds">Sounds</a>
+          <a href="#sound-studies">Sounds</a>
           <a href="#about">About</a>
           <a href="/support/">Support</a>
           <a href="#contact">Contact</a>

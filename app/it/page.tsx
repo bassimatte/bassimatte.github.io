@@ -235,7 +235,7 @@ export default function HomeItaliano() {
           <a href="#instruments">Strumenti</a>
           <a href="#officina">Officina</a>
           <a href="#aliseo">Aliseo</a>
-          <a href="#sounds">Suoni</a>
+          <a href="#sound-studies">Suoni</a>
           <a href="#about">Chi sono</a>
           <a href="/it/support/">Sostieni</a>
           <a href="#contact">Contatti</a>

@@ -5,7 +5,9 @@ export function SoundStudiesSection({ italian = false }: { italian?: boolean }) 
   <div className="section-heading">
     <p className="section-number">04 — SOUND STUDIES</p>
     <h2 id="sound-studies-title">Esperimenti d’ascolto.</h2>
-    <p>Piccoli esperimenti tra strumenti, materia e immaginazione. Un taccuino del processo creativo, dai segnali alla musica.</p>
+    <p>Piccoli esperimenti tra strumenti, materia e immaginazione. Un taccuino del processo creativo, dai segnali alla musica.
+      <a className="text-link sound-studies-archive" href="#sounds">Archivio Freesound <span aria-hidden="true">↓</span></a>
+    </p>
   </div>
   <div className="sound-studies-grid">
     <article className="sound-study-card sound-study-campana" id="study-campana">
@@ -67,7 +69,9 @@ export function SoundStudiesSection({ italian = false }: { italian?: boolean }) 
   <div className="section-heading">
     <p className="section-number">04 — SOUND STUDIES</p>
     <h2 id="sound-studies-title">Experiments in listening.</h2>
-    <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.</p>
+    <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.
+      <a className="text-link sound-studies-archive" href="#sounds">Freesound archive <span aria-hidden="true">↓</span></a>
+    </p>
   </div>
   <div className="sound-studies-grid">
     <article className="sound-study-card sound-study-campana" id="study-campana">

@@ -678,6 +678,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 /* Sound Studies: listening journal, between instruments and the sound archive. */
 .sound-studies-section { padding: clamp(72px, 10vw, 150px) clamp(22px, 4vw, 68px); border-top: 1px solid var(--line); scroll-margin-top: 70px; }
 .sound-studies-section .section-heading { margin-bottom: clamp(28px, 5vw, 58px); }
+.sound-studies-archive { display: flex; width: fit-content; min-height: 44px; gap: 12px; margin-top: 8px; padding-bottom: 0; color: var(--paper); }
 .sound-studies-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .sound-study-card { --study-accent: var(--gold); display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); background: rgba(15, 15, 14, 0.86); }
 .sound-study-card:hover { border-color: var(--line-strong); }
