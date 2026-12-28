@@ -1,4 +1,8 @@
+import { mantice } from "./mantice-vst3-page";
+
 export function OfficinaSection({ italian = false }: { italian?: boolean }) {
+  const manticeGuide = (italian ? mantice.it : mantice.en).guide;
+
   return (
     <section className="officina-section" id="officina" aria-labelledby="officina-title">
       <div className="section-heading officina-heading">
@@ -90,6 +94,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
                   </div>
                 </details>
               </div>
+              {manticeGuide && <p className="officina-note"><a href={manticeGuide.href}>{manticeGuide.label} <span aria-hidden="true">↗</span></a></p>}
               <p className="officina-note">1.4.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
               <p className="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.4.0">{italian ? "Note di rilascio, licenze e SHA-256" : "Release notes, licenses, and SHA-256"} ↗</a></p>
             </div>

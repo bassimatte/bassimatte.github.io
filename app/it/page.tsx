@@ -233,7 +233,7 @@ export default function HomeItaliano() {
         </a>
         <nav aria-label="Navigazione principale">
           <a href="#instruments">Strumenti</a>
-          <a href="#officina">Officina</a>
+          <a href="#officina">Officina · Scarica i plug-in</a>
           <a href="#aliseo">Aliseo</a>
           <a href="#sound-studies">Suoni</a>
           <a href="#about">Chi sono</a>
@@ -252,7 +252,7 @@ export default function HomeItaliano() {
             <div className="hero-actions">
               <a className="button button-primary" href="#instruments">Esplora gli strumenti <span aria-hidden="true">↓</span></a>
               <a className="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Ascolta su Freesound <span aria-hidden="true">↗</span></a>
-              <a className="button button-secondary officina-mobile-link" href="#officina">Officina <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary officina-mobile-link" href="#officina">Officina · Scarica i plug-in <span aria-hidden="true">↓</span></a>
             </div>
           </div>
 

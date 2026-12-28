@@ -251,7 +251,7 @@ export default function Home() {
         </a>
         <nav aria-label="Primary navigation">
           <a href="#instruments">Instruments</a>
-          <a href="#officina">Officina</a>
+          <a href="#officina">Officina · Plug-in downloads</a>
           <a href="#aliseo">Aliseo</a>
           <a href="#sound-studies">Sounds</a>
           <a href="#about">About</a>
@@ -270,7 +270,7 @@ export default function Home() {
             <div className="hero-actions">
               <a className="button button-primary" href="#instruments">Explore the instruments <span aria-hidden="true">↓</span></a>
               <a className="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Listen on Freesound <span aria-hidden="true">↗</span></a>
-              <a className="button button-secondary officina-mobile-link" href="#officina">Officina <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary officina-mobile-link" href="#officina">Officina · Plug-in downloads <span aria-hidden="true">↓</span></a>
             </div>
           </div>
 
