@@ -6,7 +6,7 @@ Drizzle support.
 
 ## Related project
 
-[Digitakt Mod Index](https://digitakt-mod-index.bassi-matteo.chatgpt.site/) — an independent directory of Elektron Digitakt and Digitakt II firmware mods, stock OS compatibility, hardware test evidence and original project links.
+[Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) — an independent directory of Elektron Digitakt and Digitakt II firmware mods, stock OS compatibility, hardware test evidence and original project links.
 
 ## Prerequisites
 
