@@ -86,7 +86,7 @@
   margin: 0;
 }
 
-.mantice-preview a {
+.mantice-preview > a {
   display: block;
   overflow: hidden;
   cursor: zoom-in;

@@ -9,6 +9,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://bassimatte.github.io/it/support/", lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: "https://bassimatte.github.io/officina/mantice-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/it/officina/mantice-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/officina/dirama-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/it/officina/dirama-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/officina/emberfield-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/it/officina/emberfield-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/officina/plateau-vst3/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/it/officina/plateau-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/filigrana/", lastModified: new Date("2026-10-25"), changeFrequency: "monthly", priority: 0.8 },
   ];
 }

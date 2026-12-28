@@ -42,6 +42,9 @@
     const identifier = card?.id || card?.getAttribute('aria-labelledby');
     if (identifier) return identifier.replace(/-title$/, '').replace(/-vst3$/, '');
 
+    const pageProject = element.closest('[data-portfolio-project]')?.getAttribute('data-portfolio-project');
+    if (pageProject) return pageProject;
+
     const segments = url.pathname.split('/');
     return PORTFOLIO_PROJECTS.find(name => segments.includes(name) || segments.includes(`${name}-vst3`));
   }

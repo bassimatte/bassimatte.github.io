@@ -4,6 +4,12 @@ https://bassimatte.github.io/support/
 https://bassimatte.github.io/it/support/
 https://bassimatte.github.io/officina/mantice-vst3/
 https://bassimatte.github.io/it/officina/mantice-vst3/
+https://bassimatte.github.io/officina/dirama-vst3/
+https://bassimatte.github.io/it/officina/dirama-vst3/
+https://bassimatte.github.io/officina/emberfield-vst3/
+https://bassimatte.github.io/it/officina/emberfield-vst3/
+https://bassimatte.github.io/officina/plateau-vst3/
+https://bassimatte.github.io/it/officina/plateau-vst3/
 https://bassimatte.github.io/mantice/
 https://bassimatte.github.io/glorb/
 https://bassimatte.github.io/campana/
