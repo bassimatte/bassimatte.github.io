@@ -53,8 +53,10 @@ const labels = {
   },
 };
 
-function routes(slug: string) {
-  return { en: `/officina/${slug}-vst3/`, it: `/it/officina/${slug}-vst3/` };
+export const officinaPaths = { en: "/officina/", it: "/it/officina/" };
+
+export function vst3Paths(slug: string) {
+  return { en: `${officinaPaths.en}${slug}-vst3/`, it: `${officinaPaths.it}${slug}-vst3/` };
 }
 
 function publicUrl(href: string) {
@@ -63,7 +65,7 @@ function publicUrl(href: string) {
 
 export function vst3Metadata(product: Vst3Product, italian = false): Metadata {
   const lang = italian ? "it" : "en";
-  const pages = routes(product.slug);
+  const pages = vst3Paths(product.slug);
   const { title, description, alt } = product[lang];
   const { src, width, height } = product.screenshot;
   const images = [{ url: publicUrl(src), width, height, alt }];
@@ -85,7 +87,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
   const lang = italian ? "it" : "en";
   const copy = product[lang];
   const ui = labels[lang];
-  const pages = routes(product.slug);
+  const pages = vst3Paths(product.slug);
   const name = `${product.name} VST3`;
   const productUrl = site + pages.en;
   const pageUrl = site + pages[lang];
@@ -124,7 +126,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
         <nav aria-label={italian ? `${ui.navigation} ${name}` : `${name} ${ui.navigation}`}>
           <a href="#features">{ui.features}</a>
           <a href="#installation">{ui.install}</a>
-          <a href={`${ui.home}#vst3`}>Officina</a>
+          <a href={officinaPaths[lang]}>Officina</a>
         </nav>
         <div className="language-switcher" aria-label={ui.languages}>
           <a href={pages.en} hrefLang="en" lang="en" className={italian ? undefined : "active"} aria-current={italian ? undefined : "page"}>EN</a>
@@ -187,7 +189,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
         <p className="footer-name">Matteo Bassi <span>/ bassimat</span></p>
         <div className="footer-links">
           {copy.related && <a href={copy.related.href}>{copy.related.label} <span aria-hidden="true">↗</span></a>}
-          <a href={`${ui.home}#vst3`}>{ui.back} <span aria-hidden="true">↗</span></a>
+          <a href={officinaPaths[lang]}>{ui.back} <span aria-hidden="true">↗</span></a>
         </div>
       </footer>
     </div>

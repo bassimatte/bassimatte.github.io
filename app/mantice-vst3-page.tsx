@@ -60,7 +60,7 @@ const italianCopy: Vst3Product["it"] = {
   related: { href: "/mantice/", label: "Suona MANTICE nel browser" },
 };
 
-const mantice: Vst3Product = {
+export const mantice: Vst3Product = {
   slug: "mantice",
   name: "MANTICE",
   bundle: "MANTICE.vst3",

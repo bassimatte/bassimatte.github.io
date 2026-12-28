@@ -7,6 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://bassimatte.github.io/it/", lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: "https://bassimatte.github.io/support/", lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: "https://bassimatte.github.io/it/support/", lastModified, changeFrequency: "monthly", priority: 0.6 },
+    { url: "https://bassimatte.github.io/officina/", lastModified: "2026-12-28" },
+    { url: "https://bassimatte.github.io/it/officina/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/officina/mantice-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/it/officina/mantice-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/officina/dirama-vst3/", lastModified: "2026-12-28" },
