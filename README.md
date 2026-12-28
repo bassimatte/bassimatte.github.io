@@ -4,6 +4,10 @@ A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
 Drizzle support.
 
+## Related project
+
+[Digitakt Mod Index](https://digitakt-mod-index.bassi-matteo.chatgpt.site/) — an independent directory of Elektron Digitakt and Digitakt II firmware mods, stock OS compatibility, hardware test evidence and original project links.
+
 ## Prerequisites
 
 - Node.js `>=22.13.0`
