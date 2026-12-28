@@ -1,3 +1,4 @@
+import { SoundStudiesSection } from "./sound-studies-section";
 import { OfficinaSection } from "./officina-section";
 import { AliseoHomeSection } from "./aliseo-components";
 
@@ -340,10 +341,12 @@ export default function Home() {
 
         <AliseoHomeSection />
 
+        <SoundStudiesSection />
+
         <section className="sounds-section" id="sounds">
           <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
           <div className="sounds-copy">
-            <p className="section-number">04 — FREESOUND ARCHIVE</p>
+            <p className="section-number">05 — FREESOUND ARCHIVE</p>
             <h2>A public archive of texture.</h2>
             <p>Field recordings, generated sounds and transformed everyday moments—shared for other people to discover, use and reshape.</p>
             <div className="sound-topics" aria-label="Sound archive topics">
@@ -373,7 +376,7 @@ export default function Home() {
         </section>
 
         <section className="about-section" id="about">
-          <p className="section-number">05 — ABOUT</p>
+          <p className="section-number">06 — ABOUT</p>
           <div className="about-grid">
             <h2>Curiosity is the<span>instrument.</span></h2>
             <div className="about-copy">
@@ -390,7 +393,7 @@ export default function Home() {
         </section>
 
         <section className="contact-section" id="contact">
-          <p className="section-number">06 — CONTACT</p>
+          <p className="section-number">07 — CONTACT</p>
           <div className="contact-grid">
             <div className="contact-copy">
               <h2>Say hello.</h2>

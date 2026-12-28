@@ -674,3 +674,43 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
   .officina-guide > div { margin-left: 0; }
   #vst3 .officina-downloads { width: 100%; }
 }
+
+/* Sound Studies: listening journal, between instruments and the sound archive. */
+.sound-studies-section { padding: clamp(72px, 10vw, 150px) clamp(22px, 4vw, 68px); border-top: 1px solid var(--line); scroll-margin-top: 70px; }
+.sound-studies-section .section-heading { margin-bottom: clamp(28px, 5vw, 58px); }
+.sound-studies-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.sound-study-card { --study-accent: var(--gold); display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); background: rgba(15, 15, 14, 0.86); }
+.sound-study-card:hover { border-color: var(--line-strong); }
+.sound-study-campana { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); }
+.sound-study-glorb { --study-accent: var(--cyan); }
+.sound-study-filigrana { --study-accent: #a9c2ac; }
+.sound-study-art { min-height: 220px; position: relative; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 40% 55%, #d9a62e24, transparent 70%), #090806; }
+.sound-study-campana .sound-study-art { border-right: 1px solid var(--line); border-bottom: 0; min-height: 100%; }
+.sound-study-glorb .sound-study-art { background: radial-gradient(ellipse at 30% 50%, #00c8f024, transparent 60%), radial-gradient(ellipse at 72% 60%, #ff663326, transparent 65%), #08090a; }
+.sound-study-filigrana .sound-study-art { background: radial-gradient(ellipse at 55% 52%, #a9c2ac22, transparent 70%), #080e0c; }
+.sound-study-art svg { width: 92%; max-width: 500px; height: auto; }
+.sound-study-art > span { position: absolute; bottom: 14px; left: 18px; color: var(--muted); font: 11px var(--mono); letter-spacing: 0.07em; }
+.sound-study-body { display: flex; flex-direction: column; flex: 1; padding: clamp(24px, 3.7vw, 52px); gap: 16px; }
+.sound-study-meta { margin: 0; color: var(--muted); font: 12px var(--mono); letter-spacing: 0.08em; }
+.sound-study-body h3 { margin: 0; font-size: clamp(33px, 4.5vw, 62px); font-weight: 500; letter-spacing: -0.06em; line-height: 1.03; }
+.sound-study-question { margin: 0; color: var(--study-accent); font-size: clamp(17px, 1.8vw, 22px); line-height: 1.45; }
+.sound-study-description { max-width: 650px; margin: 0 0 8px; color: #c7c2b9; font-size: 16px; line-height: 1.7; }
+.sound-study-list { margin-top: auto; border-top: 1px solid var(--line-strong); }
+.sound-study-listen { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid var(--line); padding: 14px 0; }
+.sound-study-listen > div { min-width: 0; }
+.sound-study-listen strong { display: block; font-size: 17px; font-weight: 500; overflow-wrap: anywhere; }
+.sound-study-listen small { display: inline-block; margin: 4px 12px 0 0; color: var(--muted); font: 12px var(--mono); overflow-wrap: anywhere; }
+.sound-study-listen a { flex-shrink: 0; display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--line-strong); min-height: 44px; padding: 10px 14px; font: 13px var(--mono); }
+.sound-study-listen a:hover, .sound-study-listen a:focus-visible { color: var(--study-accent); border-color: var(--study-accent); }
+.sound-study-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; color: var(--muted); font: 12px var(--mono); }
+.sound-study-tools a { color: var(--paper); border-bottom: 1px solid var(--line-strong); padding: 3px 0; }
+.sound-study-tools a:hover, .sound-study-tools a:focus-visible { color: var(--study-accent); }
+@media (max-width: 760px) {
+  .sound-studies-grid { grid-template-columns: minmax(0, 1fr); }
+  .sound-study-campana { grid-column: auto; display: flex; }
+  .sound-study-campana .sound-study-art { min-height: 190px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .sound-study-art { min-height: 180px; }
+  .sound-study-body { padding: 24px; }
+  .sound-study-listen a { padding-inline: 10px; }
+  .sound-study-listen { gap: 10px; }
+}
