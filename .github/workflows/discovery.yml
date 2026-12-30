@@ -1,0 +1,18 @@
+name: Check search discovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_discovery.py
+      - if: github.event_name != 'push'
+        run: python3 scripts/check_discovery.py --live

@@ -1,0 +1,26 @@
+# Matteo Bassi / bassimat
+
+> Independent instruments, audio effects and tools for sound design. Use the individual pages for downloads, platform requirements and licensing.
+
+## Browser instruments
+
+- [Mantice — ambient drone synthesizer](https://bassimatte.github.io/mantice/)
+- [GLORB — procedural sound effects](https://bassimatte.github.io/glorb/)
+- [Campana — generative bells](https://bassimatte.github.io/campana/)
+- [Maresono — ocean wave synthesizer](https://bassimatte.github.io/maresono/)
+- [Filigrana — drawing to music](https://bassimatte.github.io/filigrana/)
+
+## Officina
+
+- [MANTICE VST3 — Free Ambient Drone Synth for macOS](https://bassimatte.github.io/officina/mantice-vst3/)
+- [Dirama VST3 — Free Layered Sample Instrument for macOS](https://bassimatte.github.io/officina/dirama-vst3/)
+- [Emberfield VST3 — Free Stereo Spectral Delay for macOS](https://bassimatte.github.io/officina/emberfield-vst3/)
+- [Plateau VST3 — Free Stereo Plate Reverb for macOS](https://bassimatte.github.io/officina/plateau-vst3/)
+- [Asteroidi 2.0 — Particle MIDI sequencer for Max for Live](https://bassimatte.github.io/officina/asteroidi/)
+- [Genesi — Cellular automata MIDI generator for Max for Live](https://bassimatte.github.io/officina/genesi/)
+- [Anello — Shepard–Risset oscillator for Max for Live](https://bassimatte.github.io/officina/anello/)
+
+## Digitakt
+
+- [ALISEO for iPad and Digitakt II](https://bassimatte.github.io/aliseo/)
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/)

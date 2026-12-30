@@ -7,3 +7,5 @@ Sitemap: https://bassimatte.github.io/digitakt-mod-index/sitemap.xml
 Sitemap: https://bassimatte.github.io/glorb/sitemap.xml
 Sitemap: https://bassimatte.github.io/maresono/sitemap.xml
 Sitemap: https://bassimatte.github.io/filigrana/sitemap.xml
+Sitemap: https://bassimatte.github.io/mantice/sitemap.xml
+Sitemap: https://bassimatte.github.io/campana/sitemap.xml

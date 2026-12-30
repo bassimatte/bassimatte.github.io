@@ -2,6 +2,8 @@ https://bassimatte.github.io/
 https://bassimatte.github.io/it/
 https://bassimatte.github.io/support/
 https://bassimatte.github.io/it/support/
+https://bassimatte.github.io/aliseo/
+https://bassimatte.github.io/it/aliseo/
 https://bassimatte.github.io/officina/
 https://bassimatte.github.io/it/officina/
 https://bassimatte.github.io/officina/mantice-vst3/
@@ -22,3 +24,18 @@ https://bassimatte.github.io/maresono/
 https://bassimatte.github.io/maresono/download-ocean-sounds/
 https://bassimatte.github.io/maresono/ocean-sounds-for-sleep/
 https://bassimatte.github.io/filigrana/
+https://bassimatte.github.io/glorb/getting-started/
+https://bassimatte.github.io/glorb/presets/
+https://bassimatte.github.io/glorb/technical/
+https://bassimatte.github.io/glorb/faq/
+https://bassimatte.github.io/glorb/licensing/
+https://bassimatte.github.io/glorb/game-sound-generator/
+https://bassimatte.github.io/glorb/8-bit-sound-generator/
+https://bassimatte.github.io/glorb/ambient-sound-generator/
+https://bassimatte.github.io/glorb/sci-fi-sound-generator/
+https://bassimatte.github.io/glorb/ui-sound-generator/
+https://bassimatte.github.io/filigrana/documentation.html
+https://bassimatte.github.io/filigrana/licenses.html
+https://bassimatte.github.io/officina/asteroidi/
+https://bassimatte.github.io/officina/genesi/
+https://bassimatte.github.io/officina/anello/
