@@ -24,3 +24,21 @@
 
 - [ALISEO for iPad and Digitakt II](https://bassimatte.github.io/aliseo/)
 - [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/)
+
+## Instrument guides
+
+- [Mantice · Browser](https://bassimatte.github.io/guides/mantice/): Layer slow changes in pitch, brightness and space to make a sustained sound that keeps moving.
+- [Campana · Browser](https://bassimatte.github.io/guides/campana/): Set the distance between strikes so the last bell can become the harmony of the next.
+- [Maresono · Browser](https://bassimatte.github.io/guides/maresono/): Create a changing shoreline from the spectral character of hand-played ocean drums.
+- [Filigrana · Browser](https://bassimatte.github.io/guides/filigrana/): Turn the paths in a drawing into a score for three independent voices.
+- [GLORB · Browser](https://bassimatte.github.io/guides/glorb/): Build short effects or continuous environments from 28 synthesized sound sources.
+- [Mantice VST3 · VST3](https://bassimatte.github.io/guides/mantice-vst3/): Build evolving drones inside a DAW and recall the patch with the arrangement.
+- [Dirama · VST3](https://bassimatte.github.io/guides/dirama-vst3/): Play up to four acoustic recordings together and give each layer its own playback engine.
+- [Emberfield · VST3](https://bassimatte.github.io/guides/emberfield-vst3/): Make the bright edge of a chord return at a different time from its body.
+- [Plateau · VST3](https://bassimatte.github.io/guides/plateau-vst3/): Shape a room around a sound, from short wooden reflections to sustained pitched clouds.
+- [Asteroidi 2.0 · Max for Live](https://bassimatte.github.io/guides/asteroidi/): Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI.
+- [Genesi · Max for Live](https://bassimatte.github.io/guides/genesi/): Draw a pattern on a grid and let four voices read different rhythms from its evolution.
+- [Anello · Max for Live](https://bassimatte.github.io/guides/anello/): Create the impression of a tone that rises or falls continuously without leaving its register.
+- [Aliseo · iPad](https://bassimatte.github.io/guides/aliseo/): Prepare a sample, move it over USB and protect the project that uses it.
+- [Plateau for Live · Max for Live](https://bassimatte.github.io/guides/plateau-live/): Move a drum from a small room into a long plate using six Live presets.
+- [Emberfield for Live · Max for Live](https://bassimatte.github.io/guides/emberfield-live/): Spread the energy of an echo into nearby frequencies and trace its path on a heat map.

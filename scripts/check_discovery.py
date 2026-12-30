@@ -30,7 +30,7 @@ def check(read):
 pages, maps = check(lambda p: (ROOT / p).read_text(encoding='utf-8'))
 for url in pages:
     path = url[len(BASE):]
-    if path.startswith(('it/', 'officina/', 'aliseo/')):
+    if path.startswith(('it/', 'officina/', 'aliseo/', 'guides/')):
         assert (ROOT / path / 'index.html').is_file(), path
 print(len(pages), 'portfolio URLs')
 if '--live' in sys.argv:

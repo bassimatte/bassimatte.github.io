@@ -1,0 +1,878 @@
+{
+  "mantice": {
+    "name": "Mantice",
+    "format": "Browser",
+    "subject": "Ambient drone synthesizer",
+    "description": "Layer slow changes in pitch, brightness and space to make a sustained sound that keeps moving.",
+    "start": "Select Amber Horizon. Press Play and listen through one swell. Lower one layer, then bring it back until you can just hear it.",
+    "mechanism": "FM adds sidebands, subtractive filtering shapes a spectrum, granular playback rearranges fragments and wavetable motion changes the waveform. Keep one layer steady to hear the others move.",
+    "save": "Export a WAV for editing. FLAC, MP3 and OGG availability depends on the build. Keep the patch as well as the render.",
+    "trouble": "Check the browser tab and device output, press Play again and try a fresh factory preset.",
+    "related": [
+      "mantice-vst3",
+      "campana"
+    ],
+    "rights": "https://github.com/bassimatte/mantice/blob/main/AUDIO-CREDITS.md",
+    "lessons": [
+      [
+        "Ambient drone generator",
+        "Build one continuous note around Amber Horizon.",
+        "Mute all but one pitched layer. Bring a second layer in very quietly. Compare the sound with and without that layer over a long breath.",
+        "If you hear two separate melodies, reduce the moving layer until the sustained note feels stable."
+      ],
+      [
+        "Meditation drone",
+        "Make a bed with no obvious downbeat.",
+        "Start with a slow patch. Reduce rhythmic modulation and delay. Let the sound run for a minute and mark the moments that draw attention.",
+        "Tame the single brightest event first. A lower master level alone leaves the contrast in place."
+      ],
+      [
+        "Cinematic drone",
+        "Score a cut without adding a percussion hit.",
+        "Choose a low drone. Record a bright second layer on a separate pass. Fade it in before a picture cut and remove it exactly on the cut in your editor.",
+        "Watch once with your eyes on the picture. The change should register even when the bass stays constant."
+      ],
+      [
+        "Evolving ambient textures",
+        "Morph between two related timbres.",
+        "Save two variations of one patch with different brightness. Use a slow preset journey. Compare the middle of the transition with its endpoints.",
+        "If the middle loses weight, keep a pitched layer similar in both patches."
+      ],
+      [
+        "Dark ambient generator",
+        "Introduce tension with a quiet rough edge.",
+        "Start from a low, simple layer. Add a little FM and reduce the high end. Print a short passage and compare on small speakers.",
+        "Retain enough upper harmonics to hear the note without relying on deep bass."
+      ]
+    ],
+    "answers": [
+      [
+        "Can a patch change on its own",
+        "Use automation or a preset journey for gradual movement."
+      ],
+      [
+        "How do I start without designing a patch",
+        "Pick a mood and press Generate. Keep a render before trying another variation."
+      ],
+      [
+        "Which layer should carry the pitch",
+        "Try a quiet subtractive layer as a reference and add granular movement above it."
+      ],
+      [
+        "Can I work in a DAW",
+        "Use Mantice VST3 on a compatible Mac or drag an exported WAV into an audio track."
+      ]
+    ],
+    "url": "/mantice/",
+    "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
+    "manual": "https://github.com/bassimatte/mantice#readme",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "audio": "https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3",
+    "caption": "Expanding drone · follow the slow change in brightness",
+    "further": []
+  },
+  "campana": {
+    "name": "Campana",
+    "format": "Browser",
+    "subject": "Generative bell synthesizer",
+    "description": "Set the distance between strikes so the last bell can become the harmony of the next.",
+    "start": "Select Tempio, press Play and lower density under Rhythm. Compare the first two attacks with Cristallo at the same volume.",
+    "mechanism": "Each strike combines partials whose frequencies need not be whole multiples of one note. Tone changes the bell itself. Space extends the tail beyond it.",
+    "save": "Export 30 seconds to four minutes of stereo WAV, FLAC or MP3 at 48 kHz. Keep the seed and settings for a repeatable browser take.",
+    "trouble": "Check Play and the output level. Raise density briefly to distinguish a long rest from a muted tab.",
+    "related": [
+      "mantice",
+      "filigrana"
+    ],
+    "rights": "https://github.com/bassimatte/campana/blob/master/LICENSE",
+    "lessons": [
+      [
+        "Meditation bells",
+        "Leave a moment of near silence after each bowl.",
+        "Select Tempio. Lower density and listen for the point where a strike disappears. Shorten the ambience if the next strike arrives before that point.",
+        "Count the silent gaps in a 30-second export. Increase spacing until at least one feels deliberate."
+      ],
+      [
+        "Temple bell soundscape",
+        "Place a distant response behind a bronze strike.",
+        "Choose a bronze texture. Keep the attack clear and add delay in Space. Reduce the delayed sound until it feels farther away than the source.",
+        "Compare with delay bypassed. The apparent distance should change without hiding the original pitch."
+      ],
+      [
+        "Generative bell ensemble",
+        "Arrange a duet from two separate performances.",
+        "Set a key and scale, lock a seed and render a sparse pass. Choose Cristallo and a different seed for a second pass. Offset the second file in your editor.",
+        "If too many strikes coincide, move one recording by half the average gap."
+      ]
+    ],
+    "answers": [
+      [
+        "Can I repeat a pattern",
+        "Lock the seed and keep the same settings in the same browser build."
+      ],
+      [
+        "How do I match a piece",
+        "Set key and scale first, then compare the ringing overtones against the chord."
+      ],
+      [
+        "How many starting sounds are there",
+        "Eight worlds draw on six bell textures including bowls, glass and bronze."
+      ],
+      [
+        "Which control changes the distance between strikes",
+        "Adjust density and timing under Rhythm before adjusting the reverb."
+      ]
+    ],
+    "url": "/campana/",
+    "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
+    "manual": "https://github.com/bassimatte/campana#readme",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "audio": "/campana/recipes/tempio.mp3",
+    "caption": "Tempio · listen to the space between strikes",
+    "further": [
+      "church-bell-generator",
+      "carillon-generator",
+      "singing-bowl-generator"
+    ]
+  },
+  "maresono": {
+    "name": "Maresono",
+    "format": "Browser",
+    "subject": "Ocean wave synthesizer",
+    "description": "Create a changing shoreline from the spectral character of hand-played ocean drums.",
+    "start": "Choose Onda Lunga, press Play and bring intensity up slowly. Switch to Calma after a complete swell.",
+    "mechanism": "The engine learns how energy is distributed across frequencies in a recording, then synthesizes fresh waves. The long-term contour changes without replaying a fixed loop.",
+    "save": "Export a new 44.1 kHz, 16-bit stereo WAV from five minutes to two hours. Check free space first.",
+    "trouble": "Try a five-minute render before a long export. Keep the tab active and make sure the device can save the file.",
+    "related": [
+      "mantice",
+      "glorb"
+    ],
+    "rights": "https://github.com/bassimatte/maresono/blob/master/MODEL-RIGHTS.md",
+    "lessons": [
+      [
+        "Ocean sounds for focus",
+        "Set a steady background for reading.",
+        "Start with Calma at a low level. Read a paragraph while a wave passes. Reduce intensity if a crest repeatedly interrupts your attention.",
+        "Compare a quiet passage with a crest at the same playback volume before exporting."
+      ],
+      [
+        "Ocean drum synthesis",
+        "Hear the difference between texture and rhythm.",
+        "Alternate Calma and Profondo at matched loudness. Listen first to the grain at the edge of each swell, then to the space between swells.",
+        "Change intensity within one world. Notice which part of the sound still identifies that world."
+      ],
+      [
+        "Procedural water for film",
+        "Make a distant shoreline follow a scene change.",
+        "Export the same duration of Onda Lunga and Tempesta. Align a crest from Tempesta with the scene change. Crossfade the two in an editor.",
+        "Check that the foreground dialogue survives the transition, especially at the loudest crest."
+      ]
+    ],
+    "answers": [
+      [
+        "Which world has the least surge",
+        "Start with Calma for gentle lapping. Onda Lunga has a longer rise and fall."
+      ],
+      [
+        "How do I get deeper water",
+        "Try Profondo for low rumble or Tempesta for storm surf."
+      ],
+      [
+        "Does export capture the exact last wave",
+        "Export generates a new performance. Keep the resulting file if timing matters."
+      ],
+      [
+        "How big is a long WAV",
+        "At 44.1 kHz and 16-bit stereo, allow about 635 MB per hour plus working space."
+      ]
+    ],
+    "url": "/maresono/",
+    "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
+    "manual": "https://github.com/bassimatte/maresono#readme",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "audio": "/public/audio/maresono-onda-lunga-sample.mp3",
+    "caption": "Onda Lunga · listen through a full swell",
+    "further": [
+      "download-ocean-sounds",
+      "ocean-sounds-for-sleep"
+    ]
+  },
+  "filigrana": {
+    "name": "Filigrana",
+    "format": "Browser",
+    "subject": "Drawing to music instrument",
+    "description": "Turn the paths in a drawing into a score for three independent voices.",
+    "start": "Select Floating and a starter drawing. Press Listen. Move the starting point of one voice and replay the opening.",
+    "mechanism": "Three travellers trace the ink. Geometry guides pitch and resonance while movement and tuning shape the musical result. A new start point changes which part of the line sounds first.",
+    "save": "Save the composition for editing. Render WAV or MP3 for audio, or use Video for an MP4 with sound.",
+    "trouble": "Test a starter drawing first. If it plays, try a high-contrast version of your artwork with fewer disconnected marks.",
+    "related": [
+      "genesi",
+      "asteroidi"
+    ],
+    "rights": "/filigrana/licenses.html",
+    "lessons": [
+      [
+        "Turn drawings into music",
+        "Hear the contour of one continuous line.",
+        "Draw a broad arch on white paper, photograph it straight on and upload it. Choose Floating. Start one traveller near the left end and listen across the curve.",
+        "Reverse the starting end and compare the opening phrase. Keep tuning unchanged for the comparison."
+      ],
+      [
+        "Image sonification",
+        "Compare two visual scores with the same sound.",
+        "Make two copies of a drawing. Add a tight zigzag to one. Keep the sound preset and starting region consistent and render each version.",
+        "Note when the traveller reaches the altered line. This is a musical interpretation of paths, not a calibrated measurement of pixel values."
+      ],
+      [
+        "Generative music in the classroom",
+        "Let students predict a sound before hearing it.",
+        "Draw a circle and a staircase. Ask the group to predict which will repeat a gesture sooner. Play the two drawings with the same settings and watch the travellers.",
+        "Have one student change only a starting point. Ask the others what stayed recognizable."
+      ]
+    ],
+    "answers": [
+      [
+        "Can I use my own drawing",
+        "Upload artwork you have permission to use. Begin with a single dark line on a light background."
+      ],
+      [
+        "Where do I change movement",
+        "Open Journey. Use Sound to change the instrument while leaving the paths intact."
+      ],
+      [
+        "Can the same picture produce different music",
+        "Change the start points or tuning and compare the two openings."
+      ],
+      [
+        "Can I share the animation",
+        "Export MP4 and check your rights in the picture as well as the soundtrack."
+      ]
+    ],
+    "url": "/filigrana/",
+    "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
+    "manual": "/filigrana/documentation.html",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "audio": "/public/audio/filigrana-sample.mp3",
+    "caption": "Calm Trio · follow one voice at a time",
+    "further": []
+  },
+  "glorb": {
+    "name": "GLORB",
+    "format": "Browser",
+    "subject": "Procedural sound generator",
+    "description": "Build short effects or continuous environments from 28 synthesized sound sources.",
+    "start": "Choose Retro and Groove. Press Generate. Switch to Underwater and Continuous for an unmetered contrast.",
+    "mechanism": "A source determines the sound of each event. Continuous, Arp and Groove determine how events unfold in time.",
+    "save": "Save the WAV when you hear a take you like. A new generation can change the performance.",
+    "trouble": "Press Generate after changing duration or quality. Check the browser output and try Retro with Groove.",
+    "related": [
+      "maresono",
+      "emberfield-vst3"
+    ],
+    "rights": "/glorb/licensing/",
+    "lessons": [
+      [
+        "Procedural Foley",
+        "Build a set of small impacts for animation.",
+        "Choose Foley and Continuous. Generate several takes, save the clearest and isolate three different attacks in an editor. Leave a short lead-in on each.",
+        "Alternate the three under repeated movements. Avoid a mechanical stamp by matching each attack to the weight of the gesture."
+      ],
+      [
+        "Insect sound generator",
+        "Create a dusk chorus in two distances.",
+        "Generate Insects in Continuous mode twice. Keep one recording close and lower the other. Offset their starts so the calls do not line up.",
+        "Mute the quiet recording. Bring it back until you notice depth without hearing a second foreground chorus."
+      ],
+      [
+        "Weather sound design",
+        "Build a storm around one lightning cue.",
+        "Generate Weather and save a take with a clear burst. Generate Nature separately for a quieter bed. Place the burst after a visual flash in your editor.",
+        "Listen through the transition with the picture hidden. The rain bed should stay continuous."
+      ],
+      [
+        "Glitch generator",
+        "Turn digital stutters into a short drum fill.",
+        "Choose Glitch and Groove. Match the project tempo, generate a take and save the WAV. Cut the last beat into a short fill before a downbeat.",
+        "Leave the first beat of the next bar clean. Compare against an unbroken loop."
+      ]
+    ],
+    "answers": [],
+    "url": "/glorb/",
+    "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
+    "manual": "/glorb/getting-started/",
+    "faq": "/glorb/faq/",
+    "license": "The original code uses the MIT license. Keep its notice with distributed copies. Check the terms of recordings and other inputs separately.",
+    "audio": "/glorb/examples/game-sound-generator.mp3",
+    "caption": "Game sound example · compare the attacks",
+    "further": [
+      "game-sound-generator",
+      "sci-fi-sound-generator",
+      "8-bit-sound-generator",
+      "ambient-sound-generator",
+      "ui-sound-generator",
+      "presets",
+      "technical"
+    ]
+  },
+  "mantice-vst3": {
+    "name": "Mantice VST3",
+    "format": "VST3",
+    "subject": "Ambient drone synth for Mac",
+    "description": "Build evolving drones inside a DAW and recall the patch with the arrangement.",
+    "start": "Load Mantice on an instrument track, choose a factory patch and select MIDI. Hold note 60 to hear the preset at its original pitch.",
+    "mechanism": "FM, subtractive, granular and wavetable layers can move independently. In MIDI mode the most recent held note controls pitch and velocity. Transport starts the drone and automation with the host.",
+    "save": "Save a patch in My Presets to use it across projects. Save the DAW session for recall and bounce the track to keep the actual performance.",
+    "trouble": "Match playback mode to the trigger. Start the host for Transport or hold a note for MIDI. Check that the host is processing the track.",
+    "related": [
+      "mantice",
+      "dirama-vst3"
+    ],
+    "rights": "https://github.com/bassimatte/mantice-vst3/blob/main/LICENSE",
+    "lessons": [
+      [
+        "Drone synth in Ableton Live",
+        "Hold one note for eight bars.",
+        "Set Live to 80 BPM in 4/4. Put Mantice on a MIDI track in MIDI mode. Draw C3 from 1.1.1 to 9.1.1 and start playback.",
+        "The note lasts 24 seconds. Leave space after bar eight so you can hear the release before bouncing."
+      ],
+      [
+        "Ambient sound design in a DAW",
+        "Separate the drone from the rhythm of the project.",
+        "Choose Transport and begin at bar one. Set up a slow preset journey. Bounce two passes with different starting patches to separate tracks.",
+        "Crossfade the passes and listen for a sudden pitch change near the middle. Move the fade if necessary."
+      ],
+      [
+        "Cinematic pads",
+        "Keep a harmonic anchor beneath a moving top line.",
+        "Start with a sustained preset. Record a single long note on one instance. On a second track, leave only a quieter upper texture and change notes at scene boundaries.",
+        "Solo the upper track to check timing, then lower it until the bass still carries the harmony."
+      ]
+    ],
+    "answers": [
+      [
+        "Which note preserves the preset tuning",
+        "MIDI note 60, labeled C3 in Ableton Live."
+      ],
+      [
+        "Can the drone play without MIDI",
+        "Use Transport for timeline playback or Free Run while the host processes the track."
+      ],
+      [
+        "Will an incoming note interrupt a journey",
+        "During a journey an incoming pitch applies to the next transition. Try a static patch to hear note changes directly."
+      ],
+      [
+        "Where is the preset library",
+        "My Presets is local to the Mac. Save a separate project archive when moving between machines."
+      ]
+    ],
+    "url": "/officina/mantice-vst3/",
+    "requirements": "Apple silicon, macOS 14 or later and a VST3 host.",
+    "manual": "https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Hear sustained tones slowly beat against one another"
+  },
+  "dirama-vst3": {
+    "name": "Dirama",
+    "format": "VST3",
+    "subject": "Layered acoustic sample instrument",
+    "description": "Play up to four acoustic recordings together and give each layer its own playback engine.",
+    "start": "Load Radura from the Signature presets. Play isolated notes and listen for the kalimba, wooden attacks and forest stream.",
+    "mechanism": "Layer plays mapped slots together. Follow Global shares engine settings. Independent gives a selected slot its own processing so a clean attack can sit above a granular tail.",
+    "save": "Save your host session, archive any recordings you imported and bounce a reference pass before moving the project.",
+    "trouble": "Check the slot map, gain and keyboard range. Test a known factory patch before troubleshooting an imported recording.",
+    "related": [
+      "mantice-vst3",
+      "emberfield-vst3"
+    ],
+    "rights": "/public/officina/dirama-license-v1.1.txt",
+    "lessons": [
+      [
+        "Organic sample layering",
+        "Make a kalimba sound larger without doubling the attack.",
+        "Open Radura. Compare the wooden layers one at a time with the kalimba. Lower the most prominent transient and restore the stream last.",
+        "Try a quiet three-note chord. Each strike should stay distinct even as the stream joins the texture."
+      ],
+      [
+        "Experimental sample synthesis",
+        "Use one recording as both source and response.",
+        "Put a short recording you own in two mapped slots and choose Layer. Make the first One Shot and the second Independent with Granular. Start the second slot low.",
+        "Raise the granular slot between notes. Stop when the tail becomes audible without softening the first attack."
+      ],
+      [
+        "Acoustic textures",
+        "Turn a field recording into a playable backdrop.",
+        "Load a steady recording into one slot. Choose Independent and try Macro Windows. Add a short pitched sound in a second slot and trim its silence.",
+        "Hold a chord. Reduce the backdrop if the noise grows disproportionately as more notes are held."
+      ]
+    ],
+    "answers": [
+      [
+        "How many sounds can play together",
+        "Layer combines up to four mapped recordings."
+      ],
+      [
+        "Can one layer stay natural",
+        "Choose Independent on that slot and use One Shot while another slot uses Granular."
+      ],
+      [
+        "Can I return to shared settings",
+        "Select Follow Global. Switch back to Independent to recover local edits unless you replaced them."
+      ],
+      [
+        "Where do I balance the layers",
+        "Use Edit → Map for slot gain, pan, trim and mapping before increasing master volume."
+      ]
+    ],
+    "url": "/officina/dirama-vst3/",
+    "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
+    "manual": null,
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Compare a dry pluck with a second pluck over a cloud of grains"
+  },
+  "emberfield-vst3": {
+    "name": "Emberfield",
+    "format": "VST3",
+    "subject": "Stereo spectral delay",
+    "description": "Make the bright edge of a chord return at a different time from its body.",
+    "start": "Insert Emberfield after a piano or guitar. Load Copper Trails, play one short chord and leave a full bar of silence.",
+    "mechanism": "The delay separates frequency bands. The time curve places their echoes and the feedback curve controls which bands survive later repeats. The spectrogram shows the result.",
+    "save": "Save a user preset for the curves and bounce a wet return if you need to preserve an exact frozen moment.",
+    "trouble": "Check for an input signal and audible Wet level. Release Freeze before testing a new phrase and reduce feedback if the previous chord masks it.",
+    "related": [
+      "plateau-vst3",
+      "emberfield-live"
+    ],
+    "rights": "/public/officina/emberfield-license.txt",
+    "lessons": [
+      [
+        "Spectral delay for piano",
+        "Split the attack from the body of a chord.",
+        "Play a clipped piano chord through Copper Trails. Draw a shorter time for the high bands than the bass. Reduce feedback so you can hear the first answer.",
+        "Reverse the slope. The second version should put the weight of the chord ahead of its sparkle."
+      ],
+      [
+        "Frequency dependent delay",
+        "Give a rimshot a long midrange shadow.",
+        "Start with Dub Lantern on a sparse beat. Lower feedback at both extremes while leaving a narrow middle region higher. Watch the spectrogram after the last hit.",
+        "The middle band should outlast the low thump and high click. Reduce feedback if the next bar gets crowded."
+      ],
+      [
+        "Experimental echoes",
+        "Freeze a gap between notes.",
+        "Play bells through Prism Rain and stop the input. Press Freeze as the first repeats cross. Record the wet signal and release Freeze before the next phrase.",
+        "Compare a capture just after the strike with one a beat later. Choose the one that leaves more space for the next note."
+      ]
+    ],
+    "answers": [
+      [
+        "Which preset suits a bell",
+        "Try Prism Rain. Its high harmonics arrive early and fall through the registers."
+      ],
+      [
+        "Can I use a return track",
+        "Choose a Returns preset and check that dry audio is coming only from the source track."
+      ],
+      [
+        "Why did a saved preset lose Freeze",
+        "User presets start with Freeze off. Record the held texture as audio if you need it again."
+      ],
+      [
+        "Where are the earlier sounds",
+        "Find the ten earlier patches in Originals with a v1 suffix."
+      ]
+    ],
+    "url": "/officina/emberfield-vst3/",
+    "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
+    "manual": null,
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Listen for high echoes arriving before the bass"
+  },
+  "plateau-vst3": {
+    "name": "Plateau",
+    "format": "VST3",
+    "subject": "Stereo plate reverb",
+    "description": "Shape a room around a sound, from short wooden reflections to sustained pitched clouds.",
+    "start": "Insert Plateau on a stereo track. Start with Chamber / Wood Room on percussion or Hall / Silk on keys. Play one note and wait for silence.",
+    "mechanism": "Five reverb algorithms shape the return. Classic uses a Valley-derived tank. The decay graph helps compare the persistence of bass and treble.",
+    "save": "Save the host session. Print a separate return with enough time for the tail to decay, especially when using Capture.",
+    "trouble": "Start with Output low. Check input, Wet and Capture. Older sessions can recall Legacy balance, so compare a duplicate before changing levels.",
+    "related": [
+      "plateau-live",
+      "emberfield-vst3"
+    ],
+    "rights": "/public/officina/Plateau-1.3.0-source.zip",
+    "lessons": [
+      [
+        "Plate reverb on drums",
+        "Find a tail that ends before the next backbeat.",
+        "Load Wood Room on a snare. Increase Wet to hear the room, then shorten decay until the space clears before the next hit. Restore a quieter mix.",
+        "Bypass every other bar at matched loudness. The snare should gain depth without losing its edge."
+      ],
+      [
+        "Shimmer reverb",
+        "Add a pitched halo to a sparse chord.",
+        "Begin with Prism / Fifth Light. Play a single interval before a full chord. Raise the return gently and watch the high end of the decay graph.",
+        "Listen against the next chord. If the upper notes clash, shorten the tail or lower the pitched return."
+      ],
+      [
+        "Infinite ambient reverb",
+        "Turn the end of a pad into a sustained layer.",
+        "Choose Cloud / Slow Tide. Play a chord, wait for the attack to fade and turn on Capture. Compare Hold with Evolve on separate passes.",
+        "Record a few bars before releasing Capture. Listen for an obvious repeating seam and try a later capture point if necessary."
+      ]
+    ],
+    "answers": [
+      [
+        "Is this the Max for Live device",
+        "This edition runs as a VST3. Classic is related to the Max tank but does not import its presets."
+      ],
+      [
+        "How can I change the engine without losing my settings",
+        "Use the Algorithm selector instead of loading another complete preset."
+      ],
+      [
+        "How can I keep the dry attack clear",
+        "Reduce Wet or use a separate return and try ducking."
+      ],
+      [
+        "What does Capture hold",
+        "It uses the chosen Freeze mode. Hold repeats a short crossfaded section while Evolve changes its spectrum."
+      ]
+    ],
+    "url": "/officina/plateau-vst3/",
+    "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
+    "manual": null,
+    "license": "GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.",
+    "further": [],
+    "illustration": "Compare a short tone with a wash of reflections"
+  },
+  "asteroidi": {
+    "name": "Asteroidi 2.0",
+    "format": "Max for Live",
+    "subject": "Particle MIDI sequencer",
+    "description": "Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI.",
+    "start": "Place Asteroidi before a piano. Choose Classic Sparse → Moonlit Keys. Start Live, then press Play in the device if needed.",
+    "mechanism": "Wall contacts trigger notes using the pitch and rhythm of each wall. Moving a planet bends trajectories, changing which wall is struck next.",
+    "save": "Capture up to 16 bars as a Session clip. Export .mid when you need separate wall channels.",
+    "trouble": "Check the downstream instrument, Live transport, Density and Hit Chance. Choose Ignore under MIDI Input to play without a controller.",
+    "related": [
+      "genesi",
+      "anello"
+    ],
+    "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
+    "lessons": [
+      [
+        "Physics based MIDI sequencing",
+        "Hear one planet alter the rhythm.",
+        "Select Moonlit Keys and listen for four bars. Drag one planet toward a busy trajectory. Record another four bars without changing Pitch or Spread.",
+        "Compare the spacing of notes in the two clips. Keep the second take if the new accents work against your beat."
+      ],
+      [
+        "Generative melodies in Ableton",
+        "Make a short playable answer to a chord.",
+        "Choose C minor pentatonic and a narrow Spread. Set different pitches on opposing walls. Capture four bars and move them to a piano track.",
+        "Mute Asteroidi before playback. Delete the final note of one phrase to leave room for a reply."
+      ]
+    ],
+    "answers": [
+      [
+        "Does Asteroidi produce audio",
+        "It sends MIDI to the instrument after it."
+      ],
+      [
+        "How do I keep notes close to C3",
+        "Set Pitch to C3 and Spread to seven semitones either side. Choose C and Minor Pent."
+      ],
+      [
+        "Why does it wait for a note",
+        "Hold to Play expects a held key. Ignore removes that dependency."
+      ],
+      [
+        "How do I edit a phrase",
+        "Copy the captured clip to another MIDI track with an instrument and stop the generator."
+      ]
+    ],
+    "url": "/officina/asteroidi/",
+    "requirements": "Ableton Live 12 with Max for Live and Max 9.",
+    "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Uneven note spacing played with a simple sine voice"
+  },
+  "genesi": {
+    "name": "Genesi",
+    "format": "Max for Live",
+    "subject": "Cellular automata MIDI generator",
+    "description": "Draw a pattern on a grid and let four voices read different rhythms from its evolution.",
+    "start": "Place Genesi before a synth. Start Live and load Glider from Starting Pattern. Begin with Voice A only.",
+    "mechanism": "The rule updates the cells while each voice reads the grid at its own rate. Evolve Every controls how fast the pattern changes independently of note timing.",
+    "save": "Record MIDI from the generating track to another MIDI track in Live. Save the Live Set to keep the device settings.",
+    "trouble": "Check that Live is running, at least one voice is enabled and the destination has an instrument. Load Blinker to restore activity.",
+    "related": [
+      "asteroidi",
+      "filigrana"
+    ],
+    "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
+    "lessons": [
+      [
+        "Cellular automata music",
+        "Separate the rate of evolution from the beat.",
+        "Load Blinker. Leave Voice A on quarter notes and slow Evolve Every. Change only the generation interval and watch the grid between notes.",
+        "Count how many notes pass before the grid changes. Listen for repeated pitches as the interval lengthens."
+      ],
+      [
+        "Algorithmic MIDI generation",
+        "Make a four-step phrase with a hole in it.",
+        "Open Voice A. Set Rate to 1/8 and Loop Length to 4. Shift-click step three and keep the grid moving. Add Voice B at a slower rate.",
+        "Solo A again. The third step should stay silent even when the pitches around it change."
+      ]
+    ],
+    "answers": [
+      [
+        "What does a new instance play",
+        "Voice A starts with quarter notes in C major pentatonic using Brian’s Brain."
+      ],
+      [
+        "How many voices can I run",
+        "Four. Enable them separately to hear how their rates interact."
+      ],
+      [
+        "Can voices play different instruments",
+        "Choose a Bus in Settings. On each target track put a Voice Receiver before the instrument and match Source bus and Voice."
+      ],
+      [
+        "How do I draw my own pattern",
+        "Click or drag across the grid to paint cells and watch them evolve."
+      ]
+    ],
+    "url": "/officina/genesi/",
+    "requirements": "Ableton Live 12 with Max for Live.",
+    "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Hear a rest on step three of each group of four with a sine voice"
+  },
+  "anello": {
+    "name": "Anello",
+    "format": "Max for Live",
+    "subject": "Shepard–Risset oscillator",
+    "description": "Create the impression of a tone that rises or falls continuously without leaving its register.",
+    "start": "Load Open Circle on a MIDI track and hold one note. Switch to Slow Aperture to hear a free-running drone.",
+    "mechanism": "Octave-spaced tones move through a window of changing amplitude. As one tone fades, another emerges an octave away. Rate controls motion and Span controls the width of the window.",
+    "save": "Save the Live Set and record the output to audio to keep a particular sweep.",
+    "trouble": "Keep the Anello folder together in User Library → Max for Live. In MIDI mode hold a key. For hands-free sound choose Drone.",
+    "related": [
+      "mantice-vst3",
+      "asteroidi"
+    ],
+    "rights": "https://github.com/bassimatte/officina-m4l/blob/main/Anello/LICENSE",
+    "lessons": [
+      [
+        "Shepard tone generator",
+        "Compare continuous ascent with a fixed reference.",
+        "Play Open Circle over a quiet held note from a second instrument. Set Rate to zero, then choose a low positive rate and widen Span.",
+        "Listen for the same pitch relationships returning while the sweep still appears to rise."
+      ],
+      [
+        "Infinite falling tone",
+        "Build a descent that does not hit the floor.",
+        "Start with Redshift. Reduce the magnitude of the negative Rate and record eight bars. Fade the recording beneath a stationary drone.",
+        "If an individual octave suddenly stands out, compare a wider Span and a gentler Color setting."
+      ]
+    ],
+    "answers": [
+      [
+        "What makes the pitch descend",
+        "Set Rate below zero or load Redshift."
+      ],
+      [
+        "How can I stop the movement without silence",
+        "Set Rate to zero. The current pitch stack remains audible."
+      ],
+      [
+        "How is Rate measured",
+        "Semitones per second. A larger absolute value makes the sweep faster."
+      ],
+      [
+        "Where is the centre of Drone mode",
+        "Register zero centres the oscillator bank on A at 220 Hz."
+      ]
+    ],
+    "url": "/officina/anello/",
+    "requirements": "Ableton Live 12 with Max for Live and Max 9.",
+    "manual": "https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md",
+    "license": "The original code uses the MIT license. Keep its notice with distributed copies. Check the terms of recordings and other inputs separately.",
+    "further": [],
+    "illustration": "Follow a rising stack of octave-spaced tones"
+  },
+  "aliseo": {
+    "name": "Aliseo",
+    "format": "iPad",
+    "subject": "Digitakt II sample manager",
+    "description": "Prepare a sample, move it over USB and protect the project that uses it.",
+    "start": "Connect Digitakt II with a USB data cable. Choose USB Audio/MIDI under Settings → System → USB Config. Tap Refresh in Aliseo and preview one user sample.",
+    "mechanism": "Sample transfers move files. Recording captures the stereo signal from the Digitakt USB output. A project backup gathers project data and referenced samples together.",
+    "save": "Save to a writable folder and verify the resulting file before disconnecting. Keep an independent backup before testing a restore.",
+    "trouble": "Try a direct USB data connection without the hub and tap Refresh. Let any cloud download finish before retrying.",
+    "related": [
+      "filigrana",
+      "maresono"
+    ],
+    "rights": "/aliseo/privacy/",
+    "lessons": [
+      [
+        "Digitakt II sample transfer",
+        "Test the connection with one short sound.",
+        "Choose a user sample that you own. Save a local copy, trim it on the iPad and give the edit a distinct filename. Send it to a new destination.",
+        "Refresh the listing and audition the new file on Digitakt II. Check both ends of the sample before moving a larger batch."
+      ],
+      [
+        "Digitakt II project backup",
+        "Check that a project can travel with its sounds.",
+        "Choose a small test project with a recognizable user sample. Back it up with its referenced samples and make a second copy of the package. Check the contents before considering a restore.",
+        "Keep the original intact. Only test recovery to an unused destination after confirming it will not overwrite a working project."
+      ],
+      [
+        "Record Digitakt II on iPad",
+        "Capture a pattern with its first transient intact.",
+        "Route USB OUT to MAIN. Choose a writable folder, open Capture Setup and watch a full pass. Set the trigger and pre-roll, then record a short take.",
+        "Play the saved take with monitoring off. Check for a clipped opening, a missing first hit or a doubled signal."
+      ]
+    ],
+    "answers": [
+      [
+        "Why is a Factory sample unavailable",
+        "Digitakt II restricts downloads of Factory samples. Audition those on the device."
+      ],
+      [
+        "What should I check if recording is silent",
+        "Set Audio Routing → USB OUT to MAIN, allow microphone access and check the Capture Setup meters."
+      ],
+      [
+        "Can I trim a sound before sending it",
+        "Preview the waveform, trim the range and apply a short fade before transfer."
+      ],
+      [
+        "Does a backup cover the entire drive",
+        "It gathers a project and its referenced samples. Keep unrelated recordings backed up separately."
+      ]
+    ],
+    "url": "/aliseo/",
+    "requirements": "iPadOS 17 or later, a Digitakt II and a USB data connection for hardware functions.",
+    "manual": "/aliseo/support/",
+    "license": "Transferring a file does not grant rights to publish it. Check the original sample terms and the app’s privacy information.",
+    "further": []
+  },
+  "plateau-live": {
+    "name": "Plateau for Live",
+    "format": "Max for Live",
+    "subject": "Stereo tank reverb for Live",
+    "description": "Move a drum from a small room into a long plate using six Live presets.",
+    "start": "Install the external following the linked manual and restart Live and Max. Put Plateau.amxd on a stereo audio track. Try Small Room on a dry drum loop.",
+    "mechanism": "The Valley-derived Dattorro tank recirculates the sound. Diffusion blends individual reflections while Decay sets the persistence of the tail.",
+    "save": "Save the Live Set with the external installed and record the wet return as audio for transfer to another system.",
+    "trouble": "Confirm that plateau~.mxo is installed in the Max 9 package externals folder. Restart Live and Max after installing it.",
+    "related": [
+      "plateau-vst3",
+      "emberfield-live"
+    ],
+    "rights": "https://github.com/bassimatte/officina-m4l/tree/main/Plateau",
+    "lessons": [
+      [
+        "Drum reverb in Live",
+        "Let the snare attack arrive before the room.",
+        "Load Drum Bloom on a stereo loop. Increase PreD slowly, then shorten Decay until the next hit has space. Compare with Small Room.",
+        "Listen for one attack followed by a bloom. If it feels like a second drum hit, shorten PreD."
+      ],
+      [
+        "Ambient reverb return",
+        "Send two tracks into one shared space.",
+        "Load Ambient Wash on a return and set Dry to zero. Send a little piano, then a smaller amount of percussion. Darken Tank High gradually.",
+        "Mute both sends and listen to the remaining tail. Shorten it if it covers the next phrase."
+      ]
+    ],
+    "answers": [
+      [
+        "Is the amxd enough",
+        "No. Install the Apple silicon external from the full package as well."
+      ],
+      [
+        "Which preset suits a snare",
+        "Start with Drum Bloom and compare it with Bright Plate."
+      ],
+      [
+        "How do I avoid doubling the dry signal",
+        "Set Dry to zero on a dedicated return."
+      ],
+      [
+        "How do I empty the reverb",
+        "Clear fades and empties the tank."
+      ]
+    ],
+    "url": "https://github.com/bassimatte/officina-m4l#plateau",
+    "requirements": "Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac.",
+    "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md",
+    "license": "GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.",
+    "further": [],
+    "illustration": "Compare a dry strike with a diffuse tail"
+  },
+  "emberfield-live": {
+    "name": "Emberfield for Live",
+    "format": "Max for Live",
+    "subject": "Spectral delay for Live",
+    "description": "Spread the energy of an echo into nearby frequencies and trace its path on a heat map.",
+    "start": "Copy the Emberfield folder to Max for Live in the User Library. Load the device on an audio track and play a single piano note.",
+    "mechanism": "The first repeat keeps the input shape. Diffusion moves energy into adjacent frequencies on successive passes. New energy enters from the right of the heat map.",
+    "save": "Save the Live Set or record the return to a separate audio track. Keep the device folder together so presets find it.",
+    "trouble": "Check that audio reaches the effect. Release Freeze before sending another note and start with modest Feedback.",
+    "related": [
+      "emberfield-vst3",
+      "plateau-live"
+    ],
+    "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
+    "lessons": [
+      [
+        "Diffusing echoes in Live",
+        "Turn a pitched repeat into a soft cloud.",
+        "Use one short bell strike with a gap after it. Start with low Diffusion. Raise it gradually while leaving Feedback constant and watch the heat map.",
+        "Compare the narrow first repeat with the final smear. Reduce Feedback if the next strike arrives too soon."
+      ],
+      [
+        "Stereo delay movement",
+        "Pass a quiet echo between the speakers.",
+        "Place the device after a centred pluck. Increase Crossfeed a little at a time and let each phrase finish before changing it. Compare in mono.",
+        "Keep the setting where the repeat moves without making the original attack difficult to locate."
+      ]
+    ],
+    "answers": [
+      [
+        "How many presets are included",
+        "The complete Max for Live download contains eight Live presets."
+      ],
+      [
+        "What does the heat map show",
+        "Approximately two seconds of the wet spectrum, with low frequencies at the bottom."
+      ],
+      [
+        "What moves echoes across the stereo field",
+        "Crossfeed rotates the returning signal between channels."
+      ],
+      [
+        "Can I use the device without the preset folder",
+        "The frozen amxd includes the DSP and display. Use the complete folder for preset recall."
+      ]
+    ],
+    "url": "https://github.com/bassimatte/officina-m4l#emberfield",
+    "requirements": "Ableton Live 12 with Max for Live and Max 9.",
+    "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md",
+    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "further": [],
+    "illustration": "Listen to upper and lower echoes separating"
+  }
+}
