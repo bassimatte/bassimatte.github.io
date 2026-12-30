@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://bassimatte.github.io/sitemap.xml
 Sitemap: https://bassimatte.github.io/sitemap.txt
 Sitemap: https://bassimatte.github.io/digitakt-mod-index/sitemap.xml
+Sitemap: https://bassimatte.github.io/glorb/sitemap.xml
