@@ -54,7 +54,7 @@ const projects = [
     name: "Maresono",
     kicker: "The sound of the sea",
     description:
-      "A generative sound engine for ocean waves that learns the spectral character of real ocean drums and resynthesizes infinite, never-repeating wave soundscapes.",
+      "A free browser instrument that turns the sound of handcrafted ocean drums into ever-changing waves. Listen without a loop or export up to two hours of stereo WAV audio.",
     tags: ["Ocean", "Spectral", "Infinite"],
     accent: "teal",
     live: "https://bassimatte.github.io/maresono/",

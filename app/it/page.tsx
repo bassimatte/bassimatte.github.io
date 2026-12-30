@@ -54,7 +54,7 @@ const projects = [
     name: "Maresono",
     kicker: "Il suono del mare",
     description:
-      "Un motore sonoro generativo per le onde del mare: apprende il carattere spettrale di veri ocean drum e risintetizza paesaggi sonori di onde, infiniti e mai uguali.",
+      "Uno strumento gratuito che ricrea nel browser il suono del mare a partire da ocean drum artigianali. Ascolta onde sempre diverse o esporta fino a due ore di audio WAV stereo.",
     tags: ["Oceano", "Spettrale", "Infinito"],
     accent: "teal",
     live: "https://bassimatte.github.io/maresono/",

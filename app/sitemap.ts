@@ -18,5 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://bassimatte.github.io/officina/plateau-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/it/officina/plateau-vst3/", lastModified: "2026-12-28" },
     { url: "https://bassimatte.github.io/filigrana/", lastModified: new Date("2026-10-25"), changeFrequency: "monthly", priority: 0.8 },
+    { url: "https://bassimatte.github.io/maresono/", lastModified: "2026-12-30" },
+    { url: "https://bassimatte.github.io/maresono/download-ocean-sounds/", lastModified: "2026-12-30" },
+    { url: "https://bassimatte.github.io/maresono/ocean-sounds-for-sleep/", lastModified: "2026-12-30" },
   ];
 }
