@@ -12,10 +12,13 @@ function loadTracker(pagePath) {
   const events = [];
   const handlers = {};
   const cards = new Map();
+  const observed = new Set();
+  let notify;
   const location = new URL(pagePath, "https://bassimatte.github.io");
 
   class Link {
-    constructor(href, { card, placement = "instruments", download = false } = {}) {
+    constructor(href, { card, placement = "instruments", download = false, checkout = false } = {}) {
+      this.checkout = checkout;
       this.href = new URL(href, location).href;
       this.card = card;
       this.section = { id: placement };
@@ -29,16 +32,22 @@ function loadTracker(pagePath) {
       if (selector === "section[id]") return this.section;
     }
 
-    matches() { return false; }
+    matches(selector) { return selector === '[data-support-checkout="paypal"]' && this.checkout; }
     hasAttribute(name) { return name === "download" && this.download; }
   }
 
   runInNewContext(analytics, {
     URL,
     Element: Link,
-    window: { location, umami: { track: (event, properties) => events.push([event, { ...properties }]) } },
+    IntersectionObserver: class {
+      constructor(fn) { notify = fn; }
+      observe(el) { observed.add(el); }
+      unobserve(el) { observed.delete(el); }
+    },
+    window: { location, IntersectionObserver: true, umami: { track: (event, properties) => events.push([event, { ...properties }]) } },
     document: {
       addEventListener: (event, handler) => { handlers[event] = handler; },
+      querySelectorAll: selector => selector.split(', ').map(x => ({ id: x.slice(1) })),
       getElementById: id => cards.get(id),
       createElement: () => ({ dataset: {}, addEventListener() {} }),
       head: { appendChild() {} },
@@ -47,6 +56,11 @@ function loadTracker(pagePath) {
   return {
     events,
     cards,
+    view(id, ratio) {
+      const target = Array.from(observed).find(e => e.id === id);
+      if (target) notify([{ target, isIntersecting: true, intersectionRatio: ratio }]);
+    },
+    sample(detail) { handlers['portfolio:sample-started']({ detail }); },
     click(href, context, button = 0) {
       handlers[button === 0 ? "click" : "auxclick"]({ target: new Link(href, context), button });
     },
@@ -58,17 +72,17 @@ test("keeps instrument play and source actions and tracks a jump to an instrumen
   for (const project of ["mantice", "glorb", "campana", "maresono", "filigrana"]) {
     tracker.click(`/${project}/`);
     assert.deepEqual(tracker.events.pop(), ["portfolio_project_opened", {
-      project, placement: "instruments", language: "en", destination: "play",
+      project, placement: "instruments", destination: "play",
     }]);
   }
   tracker.click("https://github.com/bassimatte/mantice");
   assert.deepEqual(tracker.events.pop(), ["portfolio_project_opened", {
-    project: "mantice", placement: "instruments", language: "en", destination: "source",
+    project: "mantice", placement: "instruments", destination: "source",
   }]);
   tracker.cards.set("mantice", { closest: () => ({ id: "mantice" }) });
   tracker.click("#mantice");
   assert.deepEqual(tracker.events, [["portfolio_project_opened", {
-    project: "mantice", placement: "instruments", language: "en", destination: "card",
+    project: "mantice", placement: "instruments", destination: "card",
   }]]);
 });
 
@@ -78,7 +92,7 @@ test("tracks bilingual instrument downloads with the linked filename", () => {
     card: { getAttribute: () => "asteroidi-title" }, placement: "max-for-live",
   });
   assert.deepEqual(english.events, [["portfolio_download_clicked", {
-    project: "asteroidi", placement: "max-for-live", language: "en", file: "Asteroidi-2.0-for-Max-for-Live.zip",
+    project: "asteroidi", placement: "max-for-live", file: "Asteroidi-2.0-for-Max-for-Live.zip",
   }]]);
 
   const italian = loadTracker("/it/");
@@ -86,7 +100,7 @@ test("tracks bilingual instrument downloads with the linked filename", () => {
   italian.click("/public/officina/Plateau%20source.zip?cache=2#files", context, 1);
   italian.click("/public/officina/Plateau%20source.zip?cache=2#files", context, 2);
   assert.deepEqual(italian.events, [["portfolio_download_clicked", {
-    project: "plateau", placement: "vst3", language: "it", file: "Plateau source.zip",
+    project: "plateau", placement: "vst3", file: "Plateau source.zip",
   }]]);
 });
 
@@ -94,14 +108,25 @@ test("records a release page without counting a file download", () => {
   const tracker = loadTracker("/it");
   tracker.click("https://github.com/bassimatte/mantice-vst3/releases/latest");
   assert.deepEqual(tracker.events, [["portfolio_release_opened", {
-    project: "mantice", placement: "instruments", language: "it", package: "mantice-vst3",
+    project: "mantice", placement: "instruments", package: "mantice-vst3",
   }]]);
 });
 
-test("tracks PayPal checkout intent without collecting amount or identity", () => {
-  assert.match(analytics, /support_checkout_opened/);
-  assert.match(analytics, /provider:\s*'paypal'/);
-  assert.match(analytics, /cadence:\s*'one_time'/);
-  assert.match(analytics, /source:\s*'support_page'/);
-  assert.doesNotMatch(analytics, /support_checkout_opened[\s\S]{0,180}(amount|email|name):/);
+test("keeps checkout intent without sending constant properties or the payment URL", () => {
+  const tracker = loadTracker("/support/");
+  tracker.click("https://www.paypal.com/example", { checkout: true });
+  assert.deepEqual(tracker.events, [["portfolio_support_checkout_opened", {}]]);
+});
+
+test("records a visible section once and keeps sample attribution", () => {
+  const tracker = loadTracker("/it/");
+  tracker.view("contact", 0.1);
+  assert.deepEqual(tracker.events, []);
+  tracker.view("contact", 0.35);
+  tracker.view("contact", 1);
+  tracker.sample({project: "campana", sample: "bells"});
+  assert.deepEqual(tracker.events, [
+    ["portfolio_section_viewed_contact", {}],
+    ["portfolio_sample_started", {project: "campana", sample: "bells"}],
+  ]);
 });

@@ -10,7 +10,7 @@
 
   if (window.location.hostname !== PORTFOLIO_ANALYTICS_HOST) return;
 
-  const language = /^\/it(?:\/|$)/.test(window.location.pathname) ? 'it' : 'en';
+  // Umami already records the page path, including the /it/ language prefix.
   const pendingEvents = [];
 
   function sendAnalyticsEvent(eventName, properties) {
@@ -59,7 +59,7 @@
   }
 
   function trackProjectLink(element, url, project, placement) {
-    const properties = { project, placement, language };
+    const properties = { project, placement };
     const file = filenameFor(url);
     if (file && (element.hasAttribute('download') || /\.(zip|amxd)$/i.test(file))) {
       track('download_clicked', { ...properties, file });
@@ -107,11 +107,7 @@
     }
 
     if (element.matches('[data-support-checkout="paypal"]')) {
-      track('support_checkout_opened', {
-        provider: 'paypal',
-        cadence: 'one_time',
-        source: 'support_page',
-      });
+      track('support_checkout_opened');
       return;
     }
 
@@ -149,19 +145,21 @@
       return;
     }
     if (!PORTFOLIO_PROJECTS.includes(detail.project)) return;
-    track('sample_started', { project: detail.project, sample: detail.sample, language });
+    track('sample_started', { project: detail.project, sample: detail.sample });
   });
 
   if ('IntersectionObserver' in window) {
+    const sections = ['instruments', 'aliseo', 'sounds', 'about', 'contact', 'workflow', 'details', 'beta'];
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.35) return;
-        track('section_viewed', { section: entry.target.id });
+        const section = entry.target.id;
+        if (sections.includes(section)) track('section_viewed_' + section);
         observer.unobserve(entry.target);
       });
     }, { threshold: [0.35] });
 
-    document.querySelectorAll('#instruments, #aliseo, #sounds, #about, #contact, #workflow, #details, #beta').forEach(function (section) {
+    document.querySelectorAll(sections.map(id => '#' + id).join(', ')).forEach(function (section) {
       observer.observe(section);
     });
   }

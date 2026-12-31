@@ -108,3 +108,11 @@ actions tied to the current ChatGPT user. Leave public content anonymous.
 For the portfolio's copyright and scope of separately licensed content and software, see [COPYRIGHT.md](COPYRIGHT.md). Existing template, dependencies and linked projects retain their respective license terms.
 
 For new instrument repositories and release preparation, see the [Bassimat software licensing standard](SOFTWARE-LICENSING.md). This guide does not license the portfolio itself.
+
+## Umami reporting changes
+
+Use the page path (starting with `/it/` or exactly `/it` for Italian) to separate language versions of project, release, download and sample events. Browser language is a separate dimension.
+
+A section impression uses `portfolio_section_viewed_<section>`, such as `portfolio_section_viewed_contact`. For historical comparisons include the old `portfolio_section_viewed` filtered by the same section. The 35% threshold and once-per-page behavior are unchanged. `portfolio_support_checkout_opened` still records checkout intent. The current one-time PayPal checkout needs no extra fields. A click does not establish payment.
+
+Run `node --test tests/portfolio-analytics.test.mjs` for offline checks.
