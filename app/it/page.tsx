@@ -1,6 +1,7 @@
 import { SoundStudiesSection } from "../sound-studies-section";
 import { OfficinaSection } from "../officina-section";
 import { AliseoHomeSection } from "../aliseo-components";
+import { HomeHeader } from "../home-header";
 
 const projects = [
   {
@@ -226,22 +227,7 @@ export default function HomeItaliano() {
       <div className="ambient ambient-one" aria-hidden="true" />
       <div className="ambient ambient-two" aria-hidden="true" />
 
-      <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Matteo Bassi, pagina iniziale">
-          <span className="wordmark-mark">MB</span>
-          <span className="wordmark-handle">/ bassimat</span>
-        </a>
-        <nav aria-label="Navigazione principale">
-          <a href="#instruments">Strumenti</a>
-          <a href="#officina">Officina · Scarica i plug-in</a>
-          <a href="#aliseo">Aliseo</a>
-          <a href="#sound-studies">Suoni</a>
-          <a href="#about">Chi sono</a>
-          <a href="/it/support/">Sostieni</a>
-          <a href="#contact">Contatti</a>
-        </nav>
-        <div className="language-switcher" aria-label="Selezione lingua"><a href="/" lang="en">EN</a><i aria-hidden="true">/</i><a className="active" href="/it/" lang="it" aria-current="page">IT</a></div>
-      </header>
+      <HomeHeader italian />
 
       <main id="main">
         <section className="hero" id="top">
