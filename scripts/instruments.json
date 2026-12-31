@@ -69,7 +69,14 @@
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "audio": "https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3",
     "caption": "Expanding drone · follow the slow change in brightness",
-    "further": []
+    "further": [],
+    "screenshot": {
+      "src": "/public/projects/mantice-browser.jpg",
+      "width": 1363,
+      "height": 936,
+      "alt": "Mantice’s browser interface with its preset list, FM depth slider and gold Aurora ribbons",
+      "caption": "Amber Horizon in Mantice’s browser instrument."
+    }
   },
   "campana": {
     "name": "Campana",
@@ -133,7 +140,14 @@
       "church-bell-generator",
       "carillon-generator",
       "singing-bowl-generator"
-    ]
+    ],
+    "screenshot": {
+      "src": "/public/projects/campana-tempio.jpg",
+      "width": 555,
+      "height": 720,
+      "alt": "Campana with the Tempio preset selected, a bell waveform and the Tone controls visible",
+      "caption": "The Tempio preset in Campana’s Tone tab."
+    }
   },
   "maresono": {
     "name": "Maresono",
@@ -196,7 +210,14 @@
     "further": [
       "download-ocean-sounds",
       "ocean-sounds-for-sleep"
-    ]
+    ],
+    "screenshot": {
+      "src": "/public/projects/maresono.jpg",
+      "width": 555,
+      "height": 910,
+      "alt": "Maresono showing its wave visualizer, four sound worlds and the Intensity control",
+      "caption": "Onda Lunga selected in Maresono."
+    }
   },
   "filigrana": {
     "name": "Filigrana",
@@ -256,7 +277,14 @@
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "audio": "/public/audio/filigrana-sample.mp3",
     "caption": "Calm Trio · follow one voice at a time",
-    "further": []
+    "further": [],
+    "screenshot": {
+      "src": "/public/projects/filigrana.jpg",
+      "width": 1348,
+      "height": 926,
+      "alt": "Filigrana showing three coloured travellers on a bicycle drawing and the Sound panel",
+      "caption": "Three voices follow paths in a built-in bicycle drawing."
+    }
   },
   "glorb": {
     "name": "GLORB",
@@ -314,7 +342,14 @@
       "ui-sound-generator",
       "presets",
       "technical"
-    ]
+    ],
+    "screenshot": {
+      "src": "/public/projects/glorb-yellow-particles.png",
+      "width": 981,
+      "height": 825,
+      "alt": "GLORB with sound modes, a yellow waveform and its Generate, Visualize and Save controls",
+      "caption": "GLORB’s generator interface with the yellow particles visualizer."
+    }
   },
   "mantice-vst3": {
     "name": "Mantice VST3",
@@ -373,7 +408,14 @@
     "manual": "https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md",
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Hear sustained tones slowly beat against one another"
+    "illustration": "Hear sustained tones slowly beat against one another",
+    "screenshot": {
+      "src": "/public/officina/mantice-vst3.png?rev=playing",
+      "width": 2400,
+      "height": 1440,
+      "alt": "MANTICE VST3 playing Harmonic Lantern, with moving ribbons in the Aurora visualizer",
+      "caption": "The Harmonic Lantern preset in MANTICE VST3."
+    }
   },
   "dirama-vst3": {
     "name": "Dirama",
@@ -432,7 +474,14 @@
     "manual": null,
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Compare a dry pluck with a second pluck over a cloud of grains"
+    "illustration": "Compare a dry pluck with a second pluck over a cloud of grains",
+    "screenshot": {
+      "src": "/public/officina/dirama-radura-dark.png",
+      "width": 1600,
+      "height": 1160,
+      "alt": "Dirama’s Graphite interface showing the four layers in Radura and the kalimba waveform",
+      "caption": "The Radura preset in Dirama VST3."
+    }
   },
   "emberfield-vst3": {
     "name": "Emberfield",
@@ -491,7 +540,14 @@
     "manual": null,
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Listen for high echoes arriving before the bass"
+    "illustration": "Listen for high echoes arriving before the bass",
+    "screenshot": {
+      "src": "/public/officina/emberfield-vst3-dark.png",
+      "width": 2160,
+      "height": 1328,
+      "alt": "Emberfield VST3 showing a live spectrogram and a hand-drawn delay curve",
+      "caption": "Emberfield VST3 in the dark theme."
+    }
   },
   "plateau-vst3": {
     "name": "Plateau",
@@ -550,7 +606,14 @@
     "manual": null,
     "license": "GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.",
     "further": [],
-    "illustration": "Compare a short tone with a wash of reflections"
+    "illustration": "Compare a short tone with a wash of reflections",
+    "screenshot": {
+      "src": "/public/officina/plateau-vst3-dark.png",
+      "width": 2176,
+      "height": 776,
+      "alt": "Plateau VST3 in Graphite with its decay-time graph and reverb controls",
+      "caption": "Plateau VST3’s decay graph shows how long different frequencies ring."
+    }
   },
   "asteroidi": {
     "name": "Asteroidi 2.0",
@@ -603,7 +666,14 @@
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md",
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Uneven note spacing played with a simple sine voice"
+    "illustration": "Uneven note spacing played with a simple sine voice",
+    "screenshot": {
+      "src": "/public/officina/asteroidi-2.png",
+      "width": 2976,
+      "height": 501,
+      "alt": "Asteroidi 2.0 showing the particle field and controls on the Play tab",
+      "caption": "Tidal Choir on the Asteroidi 2.0 Play tab in Ableton Live."
+    }
   },
   "genesi": {
     "name": "Genesi",
@@ -656,7 +726,14 @@
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md",
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Hear a rest on step three of each group of four with a sine voice"
+    "illustration": "Hear a rest on step three of each group of four with a sine voice",
+    "screenshot": {
+      "src": "/public/officina/genesi.png",
+      "width": 1700,
+      "height": 460,
+      "alt": "Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs",
+      "caption": "The Grid tab in Genesi for Max for Live."
+    }
   },
   "anello": {
     "name": "Anello",
@@ -709,7 +786,14 @@
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md",
     "license": "The original code uses the MIT license. Keep its notice with distributed copies. Check the terms of recordings and other inputs separately.",
     "further": [],
-    "illustration": "Follow a rising stack of octave-spaced tones"
+    "illustration": "Follow a rising stack of octave-spaced tones",
+    "screenshot": {
+      "src": "/public/officina/anello.png",
+      "width": 1422,
+      "height": 454,
+      "alt": "Anello in Ableton Live showing its oscillator controls, spectrum and waveform",
+      "caption": "Anello in Drone mode in Ableton Live."
+    }
   },
   "aliseo": {
     "name": "Aliseo",
@@ -767,7 +851,14 @@
     "requirements": "iPadOS 17 or later, a Digitakt II and a USB data connection for hardware functions.",
     "manual": "/aliseo/support/",
     "license": "Transferring a file does not grant rights to publish it. Check the original sample terms and the app’s privacy information.",
-    "further": []
+    "further": [],
+    "screenshot": {
+      "src": "/public/projects/aliseo-ipad.jpg",
+      "width": 1920,
+      "height": 1334,
+      "alt": "Aliseo on iPad showing local files, Digitakt folders, a waveform and a spectrogram",
+      "caption": "Aliseo’s Samples view with a Digitakt II connected."
+    }
   },
   "plateau-live": {
     "name": "Plateau for Live",
@@ -820,7 +911,14 @@
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md",
     "license": "GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.",
     "further": [],
-    "illustration": "Compare a dry strike with a diffuse tail"
+    "illustration": "Compare a dry strike with a diffuse tail",
+    "screenshot": {
+      "src": "/public/officina/plateau.png",
+      "width": 1936,
+      "height": 390,
+      "alt": "Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls",
+      "caption": "The horizontal Plateau device panel in Ableton Live."
+    }
   },
   "emberfield-live": {
     "name": "Emberfield for Live",
@@ -873,6 +971,13 @@
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md",
     "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
-    "illustration": "Listen to upper and lower echoes separating"
+    "illustration": "Listen to upper and lower echoes separating",
+    "screenshot": {
+      "src": "/public/officina/emberfield-live.png",
+      "width": 2728,
+      "height": 684,
+      "alt": "Emberfield for Max for Live showing a frequency heat map beside the Stereo Delay and Spectral Tail controls",
+      "caption": "The Emberfield for Max for Live device panel."
+    }
   }
 }
