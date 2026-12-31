@@ -1,7 +1,5 @@
-import { mantice } from "./mantice-vst3-page";
-
 export function OfficinaSection({ italian = false }: { italian?: boolean }) {
-  const manticeGuide = (italian ? mantice.it : mantice.en).guide;
+  const guideLabel = italian ? "Guida (EN)" : "Guide";
 
   return (
     <section className="officina-section" id="officina" aria-labelledby="officina-title">
@@ -28,7 +26,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
+                <a className="button button-secondary" href="/guides/asteroidi/">{guideLabel} <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
@@ -45,7 +43,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">{italian ? "Leggi la guida (EN)" : "Read the tutorial"} <span aria-hidden="true">↗</span></a>
+                <a className="button button-secondary" href="/guides/genesi/">{guideLabel} <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
@@ -63,7 +61,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">{italian ? "Guida e sorgente" : "Guide and source"} <span aria-hidden="true">↗</span></a>
+                <a className="button button-secondary" href="/guides/anello/">{guideLabel} <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
@@ -86,6 +84,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">{italian ? "macOS 14+ · Apple silicon · Host VST3" : "macOS 14+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.4.0/MANTICE-VST3-1.4.0-macOS-arm64.zip">{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/mantice-vst3/">{guideLabel} <span aria-hidden="true">→</span></a>
                 <details className="officina-guide">
                   <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
                   <div>
@@ -94,7 +93,6 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
                   </div>
                 </details>
               </div>
-              {manticeGuide && <p className="officina-note"><a href={manticeGuide.href}>{manticeGuide.label} <span aria-hidden="true">↗</span></a></p>}
               <p className="officina-note">1.4.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
               <p className="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.4.0">{italian ? "Note di rilascio, licenze e SHA-256" : "Release notes, licenses, and SHA-256"} ↗</a></p>
             </div>
@@ -115,6 +113,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="/officina/Dirama-0.9.86-macOS-arm64.zip" download>{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/dirama-vst3/">{guideLabel} <span aria-hidden="true">→</span></a>
                 <details className="officina-guide">
                   <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
                   <div>
@@ -144,6 +143,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="/officina/Emberfield-1.0.0-macOS-arm64.zip" download>{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/emberfield-vst3/">{guideLabel} <span aria-hidden="true">→</span></a>
                 <details className="officina-guide">
                   <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
                   <div>
@@ -173,6 +173,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
                 <a className="button button-primary" href="/officina/Plateau-1.3.0-macOS-arm64.zip" download>{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/plateau-vst3/">{guideLabel} <span aria-hidden="true">→</span></a>
                 <details className="officina-guide">
                   <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
                   <div>

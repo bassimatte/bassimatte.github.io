@@ -661,8 +661,7 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 #vst3 .officina-card-body { align-items: start; }
 #vst3 .officina-downloads { width: 470px; margin-top: 8px; }
 #vst3 .officina-actions { align-items: start; }
-.officina-guide { flex: 1; min-width: 0; }
-.officina-guide > div { margin-left: -240px; }
+.officina-guide { flex: 0 0 100%; min-width: 0; }
 @media (max-width: 980px) {
   .officina-formats { grid-column: 2; }
   .officina-card-body { grid-template-columns: minmax(0, 1fr); }
@@ -671,7 +670,6 @@ footer .footer-name { color: var(--paper); font-family: var(--sans); font-size: 
 @media (max-width: 760px) {
   .officina-formats { margin-top: 24px; }
   .officina-actions > .button, .officina-guide, .officina-guide summary { width: 100%; min-width: 0; }
-  .officina-guide > div { margin-left: 0; }
   #vst3 .officina-downloads { width: 100%; }
 }
 
