@@ -18,8 +18,9 @@ def write(path,content):
         file.parent.mkdir(parents=True,exist_ok=True)
         file.write_text(content)
 
-def link(url,title):
-    return f'<a href="{esc(url)}">{esc(title)}</a>'
+def link(url,title,*,button=False):
+    styles=' class="button button-primary"' if button else ''
+    return f'<a{styles} href="{esc(url)}">{esc(title)}</a>'
 
 def label(k):
     item=data[k]
@@ -40,11 +41,16 @@ def page(path,title,description,content,kind='TechArticle',extra=None):
 <meta name="description" content="{esc(description)}"><link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
-<link rel="stylesheet" href="/guides/library.css">
+<link rel="stylesheet" href="/app/globals.css">
+<link rel="stylesheet" href="/guides/library.css?v=site-style">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','&lt;')}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script></head>
-<body><header><a href="/">MB / bassimat</a><a href="/guides/">Instrument guides</a></header>
-<main>{content}</main><footer><a href="/">Matteo Bassi</a><a href="/officina/">Officina</a><a href="/support/">Support</a></footer></body></html>
+<body><div class="guide-library">
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="Matteo Bassi, home"><span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span></a>
+  <a class="header-link" href="/guides/">Instrument guides</a>
+</header>
+<main>{content}</main><footer><a href="/">Matteo Bassi</a><a href="/officina/">Officina</a><a href="/support/">Support</a></footer></div></body></html>
 ''')
 
 index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'
@@ -61,7 +67,7 @@ for k,d in data.items():
     utility=d['format']=='iPad'
     faq=d.get('faq',path+'faq/')
     assert len(d['lessons'])>=2 and len(d['related'])>=2
-    action=link(d['url'],{'Browser':'Play online','iPad':'View Aliseo'}.get(d['format'],'Get the device'))
+    action=link(d['url'],{'Browser':'Play online','iPad':'View Aliseo'}.get(d['format'],'Get the device'),button=True)
     top='<small>'+link(path,product)+'</small>'
     resources=action+' '+link(faq,'FAQ')
     if d['manual']:
@@ -69,7 +75,7 @@ for k,d in data.items():
     resources='<nav>'+resources+'</nav>'
     start='<h2>'+('First connection' if utility else 'First sound')+'</h2><p>'+esc(d['start'])+'</p>'
     rights='<h2>Usage and credits</h2><p>'+esc(d['license'])+'</p>'+link(d['rights'],'Privacy' if utility else 'License or credits')
-    more='<h2>Try next</h2><nav>'+''.join(link(guide(j),label(j)) for j in d['related'])+'</nav>'
+    more='<h2>Try next</h2><nav>'+''.join(link(guide(j),label(j),button=i==0) for i,j in enumerate(d['related']))+'</nav>'
     example=''
     if 'audio' in d:
         example=f'<figure><figcaption>{esc(d["caption"])}</figcaption><audio controls preload="none" src="{esc(d["audio"])}"></audio>'
@@ -77,7 +83,7 @@ for k,d in data.items():
             example+=link('https://freesound.org/people/bassimat/sounds/'+('855297' if k=='campana' else '860122')+'/','Listen on Freesound')
         example+='</figure>'
     elif not utility:
-        example=f'<figure><figcaption>{esc(d["illustration"])} · synthesized in this browser as a listening exercise, not a recording of {esc(product)}.</figcaption><button type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
+        example=f'<figure><figcaption>{esc(d["illustration"])} · synthesized in this browser as a listening exercise, not a recording of {esc(product)}.</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
     cards=''
     for title,goal,steps,test in d['lessons']:
         slug=re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
