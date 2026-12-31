@@ -13,6 +13,15 @@ This is the release standard for browser instruments, plug-ins, Live devices and
 7. Run python3 scripts/build_guides.py --check and python3 scripts/check_discovery.py. Review narrow and wide layouts, tab order, links, playback, download and host instructions. Include the guide link in the release README. Check that the release diff contains no accidental instrument changes.
 8. Verify the deployed revision, live HTTP 200 responses and canonical markup. Run python3 scripts/check_discovery.py --live after Pages publishes. Check Search Console and Bing. Request indexing for new live pages when authorized. Distinguish acceptance from indexing. Review search queries, AI referrals and download events after release. Fix stale guides alongside changes to presets, features or platform support.
 
+## AlternativeTo and itch.io
+
+For every new public instrument and every update, check both channels. Search by product name, author and official URL first. Maintain existing listings and use the canonical product page for the relevant format. Record the date, release version, listing URL, review status or reason for skipping each channel in the release notes. Keep the website and instrument UI unchanged by distribution packaging.
+
+- [AlternativeTo](https://alternativeto.net/faq/): Submit eligible software through the free application review path from a verified account. Use a neutral description, correct license and price, supported platforms, relevant tags and current screenshots. Put links in dedicated fields. Suggest comparisons only where the same user task is supported. Disclose authorship and avoid self-reviews.
+- [itch.io](https://itch.io/docs/creators/quality-guidelines): Curate each eligible Tool individually in Browser Instruments, VST3 or Max for Live. Include a cover, actual screenshots, a listening example when cleared, first steps, requirements, license, accurate AI disclosures and the official page. Preserve existing pricing and donation arrangements. Skip link-only projects. Never redistribute private builds, restricted assets or QA packages.
+- For [browser builds](https://itch.io/docs/creators/html5), package the playable release with index.html at the archive root and relative assets. Test the embedded preview, audio start/stop, sizing, presets and export where applicable. For downloads, verify redistribution rights, archive contents, installation and host compatibility.
+- After publication, verify the public listing, links and playable build or download. Track review, publication, search visibility and referral traffic separately. Update listings alongside changes to availability, compatibility or licensing.
+
 ## Adding a repository
 
 Copy the release rule in AGENTS.md to the project's root without replacing existing instructions. For an unreleased instrument, keep this internal until publication. Update the shared catalog first so the same checks apply across projects.
