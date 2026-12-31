@@ -388,8 +388,8 @@
       [
         "Ambient sound design in a DAW",
         "Separate the drone from the rhythm of the project.",
-        "Choose Transport and begin at bar one. Set up a slow preset journey. Bounce two passes with different starting patches to separate tracks.",
-        "Crossfade the passes and listen for a sudden pitch change near the middle. Move the fade if necessary."
+        "Choose Transport and begin at bar one. In version 1.5.0, open the magnifying glass in a granular layer and search Freesound for rain. Preview a CC0 recording and click the checkmark to import it. Bounce one pass with rain and another with the granular layer muted.",
+        "Crossfade the passes. Lower the granular layer until you can hear the rain in the gaps between notes without losing the drone."
       ],
       [
         "Cinematic pads",
@@ -414,12 +414,24 @@
       [
         "Where is the preset library",
         "My Presets is local to the Mac. Save a separate project archive when moving between machines."
+      ],
+      [
+        "Do I need a Freesound account to search",
+        "Mantice VST3 1.5.0 uses hosted search by default. It sends search terms and sound IDs to Mantice’s service and Freesound. A personal API key in the DAW environment is optional. Version 1.4.0 requires a personal key."
+      ],
+      [
+        "Can I reopen a recording offline",
+        "Yes. Import with the checkmark or load a sound by ID, then save the DAW project. The project embeds the imported audio it uses, up to 32 MB in total. Previewing alone leaves the patch unchanged."
+      ],
+      [
+        "Why is Freesound search unavailable",
+        "The first search may take a few seconds. Check your connection and retry later if the service has reached its limit. You can keep playing saved patches offline."
       ]
     ],
     "url": "/officina/mantice-vst3/",
-    "requirements": "Apple silicon, macOS 14 or later and a VST3 host.",
+    "requirements": "Apple silicon, macOS 14 or later and a VST3 host. Freesound searches and new downloads require an internet connection.",
     "manual": "https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md",
-    "license": "Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
+    "license": "Bassimat Software License v1.1 covers the instrument. Freesound search offers previews marked CC0. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.",
     "further": [],
     "illustration": "Hear sustained tones slowly beat against one another",
     "screenshot": {
