@@ -2,7 +2,7 @@
 
 > Independent instruments, audio effects and tools for sound design. Use the individual pages for downloads, platform requirements and licensing.
 
-## Browser instruments
+## Browser Instruments
 
 - [Mantice — ambient drone synthesizer](https://bassimatte.github.io/mantice/)
 - [GLORB — procedural sound effects](https://bassimatte.github.io/glorb/)
@@ -10,7 +10,7 @@
 - [Maresono — ocean wave synthesizer](https://bassimatte.github.io/maresono/)
 - [Filigrana — drawing to music](https://bassimatte.github.io/filigrana/)
 
-## Officina
+## VST3 & Max for Live
 
 - [MANTICE VST3 — Free Ambient Drone Synth for macOS](https://bassimatte.github.io/officina/mantice-vst3/)
 - [Dirama VST3 — Free Layered Sample Instrument for macOS](https://bassimatte.github.io/officina/dirama-vst3/)

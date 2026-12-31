@@ -6,7 +6,7 @@ from pathlib import Path
 from textwrap import indent
 
 NAVIGATION = json.loads(Path(__file__).with_name("site-navigation.json").read_text())
-STYLESHEET = '<link rel="stylesheet" href="/public/site-navigation.css">'
+STYLESHEET = '<link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">'
 SCRIPT = '<script src="/public/home-navigation.js?v=site-header" defer></script>'
 
 

@@ -10,7 +10,7 @@ export function SiteHeader({ italian = false, path = "/" }: { italian?: boolean;
 
   return (
     <>
-      <link rel="stylesheet" href="/site-navigation.css" precedence="default" />
+      <link rel="stylesheet" href="/site-navigation.css?v=portfolio-layout" precedence="default" />
       <header className="site-header portfolio-header">
         <a className="wordmark" href={homePage ? "#top" : home} aria-label={italian ? "Matteo Bassi, pagina iniziale" : "Matteo Bassi, home"}>
           <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>

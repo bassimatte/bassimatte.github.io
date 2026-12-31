@@ -1,7 +1,7 @@
 .portfolio-header { column-gap: clamp(12px, 1.3vw, 20px); }
 .portfolio-header .wordmark { white-space: nowrap; }
 .portfolio-header .portfolio-desktop-nav { gap: clamp(12px, 1.9vw, 29px); font-size: 11px; }
-.portfolio-header nav a { display: flex; align-items: center; min-height: 44px; }
+.portfolio-header nav a { display: flex; align-items: center; min-height: 44px; text-transform: none; }
 .portfolio-desktop-nav a { white-space: nowrap; }
 .portfolio-header .language-switcher { align-items: center; gap: 0; font-size: 11px; }
 .portfolio-header .language-switcher a { display: grid; place-items: center; min-width: 44px; min-height: 44px; }

@@ -6,79 +6,24 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
       <div className="section-heading officina-heading">
         <p className="section-number">02 — AUDIO &amp; MIDI</p>
         <div>
-          <h2 id="officina-title">Officina</h2>
-          <p className="officina-subtitle">{italian ? "Plug-in VST3 e dispositivi Max for Live" : "VST3 plug-ins and Max for Live devices"}</p>
+          <h2 id="officina-title">VST3 &amp; Max for Live</h2>
+          <p className="officina-subtitle">{italian ? "Strumenti, generatori MIDI ed effetti audio." : "Instruments, MIDI generators, and audio effects."}</p>
         </div>
-        <nav className="officina-formats" aria-label={italian ? "Formati di Officina" : "Officina formats"}>
-          <a href="#max-for-live">Max for Live <span aria-hidden="true">↓</span></a>
-          <a href="#vst3">VST3 <span aria-hidden="true">↓</span></a>
+        <nav className="officina-formats" aria-label={italian ? "Formati disponibili" : "Available formats"}>
+          <a href="#vst3">{italian ? "Plug-in VST3" : "VST3 Plug-ins"} <span aria-hidden="true">↓</span></a>
+          <a href="#max-for-live">{italian ? "Dispositivi Max for Live" : "Max for Live Devices"} <span aria-hidden="true">↓</span></a>
           <a href={italian ? "/it/officina/" : "/officina/"}>{italian ? "Esplora il catalogo VST3" : "Browse VST3 catalog"} <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
-      <section className="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
-        <h3 id="max-for-live-title">Max for Live</h3>
-        <article className="officina-card" aria-labelledby="asteroidi-title">
-          <img className="officina-screenshot" src="/officina/asteroidi-2.png" width={2976} height={501} loading="lazy" decoding="async" alt={italian ? "Asteroidi 2.0, scheda Play con il preset Tidal Choir" : "Asteroidi 2.0 Play tab with the Tidal Choir preset"} />
-          <div className="officina-card-body">
-            <div>
-              <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
-              <h4 id="asteroidi-title">Asteroidi 2.0</h4>
-              <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie e accordi. Parti da uno degli 86 preset, sposta i pianeti per deviare le traiettorie e cattura fino a 16 battute in una clip MIDI." : "Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip."}</p>
-            </div>
-            <div className="officina-downloads">
-              <p className="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="/guides/asteroidi/">{guideLabel} <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </div>
-        </article>
-        <article className="officina-card" id="genesi" aria-labelledby="genesi-title">
-          <img className="officina-screenshot" src="/officina/genesi.svg?rev=vector1" width={1700} height={460} loading="lazy" decoding="async" alt={italian ? "Scheda Grid di Genesi in Ableton Live" : "Genesi’s Grid tab in Ableton Live"} />
-          <div className="officina-card-body">
-            <div>
-              <p className="project-kicker">{italian ? "Effetto MIDI" : "MIDI Effect"}</p>
-              <h4 id="genesi-title">Genesi</h4>
-              <p className="officina-description">{italian ? "Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain." : "Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule."}</p>
-            </div>
-            <div className="officina-downloads">
-              <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
-              <div className="officina-actions">
-                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="/guides/genesi/">{guideLabel} <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </div>
-        </article>
-        <article className="officina-card" id="anello" aria-labelledby="anello-title">
-          <img className="officina-screenshot" src="/officina/anello.png" width={1422} height={454} loading="lazy" decoding="async" alt={italian ? "Anello in Ableton Live con spettro e forma d’onda in modalità Drone" : "Anello in Ableton Live showing the spectrum and waveform in Drone mode"} />
-          <div className="officina-card-body">
-            <div>
-              <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
-              <h4 id="anello-title">Anello</h4>
-              <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset." : "A stereo Shepard–Risset oscillator for tones that seem to rise or fall forever. Play it from MIDI or let it run as a drone. Includes six presets."}</p>
-            </div>
-            <div className="officina-downloads">
-              <p className="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div className="officina-actions">
-                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
-                <a className="button button-secondary" href="/guides/anello/">{guideLabel} <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </div>
-        </article>
-      </section>
       <section className="officina-format" id="vst3" aria-labelledby="vst3-title">
-        <h3 id="vst3-title">VST3</h3>
+        <h3 id="vst3-title">{italian ? "Plug-in VST3" : "VST3 Plug-ins"}</h3>
         <article className="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
           <a className="officina-preview" href="/officina/mantice-vst3.png?rev=playing">
             <img className="officina-screenshot" src="/officina/mantice-vst3.png?rev=playing" width={2400} height={1440} loading="lazy" decoding="async" alt={italian ? "MANTICE VST3 riproduce il preset Harmonic Lantern con il visualizzatore Aurora attivo" : "MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active"} />
           </a>
           <div className="officina-card-body">
             <div>
-              <p className="project-kicker">{italian ? "Strumento · VST3" : "Instrument · VST3"}</p>
+              <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
               <h4 id="mantice-vst3-title">MANTICE</h4>
               <p className="officina-byline">by bassimat</p>
               <p className="officina-description">{italian ? "Crea droni e texture in lenta evoluzione con livelli di sintesi FM, sottrattiva, granulare e wavetable. Cerca suoni CC0 su Freesound direttamente da un livello granulare. Salva le tue patch in My Presets per ritrovarle anche negli altri progetti." : "Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects."}</p>
@@ -107,7 +52,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           </a>
           <div className="officina-card-body">
             <div>
-              <p className="project-kicker">{italian ? "Strumento · VST3" : "Instrument · VST3"}</p>
+              <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
               <h4 id="dirama-vst3-title">Dirama</h4>
               <p className="officina-byline">by bassimat</p>
               <p className="officina-description">{italian ? "Sovrapponi fino a quattro registrazioni e scegli un motore diverso per ciascuna. Inizia con Radura, uno dei cinque nuovi preset Signature. Unisce la kalimba a due percussioni in legno e al suono di un ruscello nel bosco. Esplora cinque motori e 25 registrazioni acustiche." : "Layer up to four recordings and choose a different engine for each. Start with Radura, one of five new Signature presets. It layers a kalimba with two wooden percussion sounds and a forest stream. Explore five engines and 25 acoustic recordings."}</p>
@@ -137,7 +82,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           </a>
           <div className="officina-card-body">
             <div>
-              <p className="project-kicker">{italian ? "Effetto audio · VST3" : "Audio Effect · VST3"}</p>
+              <p className="project-kicker">{italian ? "Effetto audio" : "Audio effect"}</p>
               <h4 id="emberfield-vst3-title">Emberfield</h4>
               <p className="officina-byline">by bassimat</p>
               <p className="officina-description">{italian ? "Disegna una curva di ritardo per far risuonare gli acuti di un accordo prima delle note basse. Regola il feedback per frequenza, segui le ripetizioni nello spettrogramma e premi Freeze per trattenere la coda. Include 16 preset e 10 suoni della raccolta Originals." : "Draw a curve to make the high notes of a chord echo before the bass. Shape feedback by frequency, watch the repeats in the spectrogram and press Freeze to hold the tail. Includes 16 presets and 10 more in Originals."}</p>
@@ -167,7 +112,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           </a>
           <div className="officina-card-body">
             <div>
-              <p className="project-kicker">{italian ? "Effetto audio · VST3" : "Audio Effect · VST3"}</p>
+              <p className="project-kicker">{italian ? "Effetto audio" : "Audio effect"}</p>
               <h4 id="plateau-vst3-title">Plateau</h4>
               <p className="officina-byline">by bassimat</p>
               <p className="officina-description">{italian ? "Un riverbero stereo a piastra con cinque algoritmi e 62 preset. Il grafico mostra quanto a lungo risuonano i bassi e gli acuti. Aggiungi lo shimmer o usa Capture per trattenere la coda. Basato su Plateau di Valley Audio." : "Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau."}</p>
@@ -189,6 +134,61 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               </div>
               <p className="officina-note">1.3.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
               <p className="officina-note"><a href="/officina/Plateau-1.3.0-source.zip" download>{italian ? "Codice sorgente e licenze" : "Source and licenses"} ↓</a> · <a href="/officina/Plateau-1.3.0-SHA256.txt">SHA-256</a></p>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section className="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
+        <h3 id="max-for-live-title">{italian ? "Dispositivi Max for Live" : "Max for Live Devices"}</h3>
+        <article className="officina-card" aria-labelledby="asteroidi-title">
+          <img className="officina-screenshot" src="/officina/asteroidi-2.png" width={2976} height={501} loading="lazy" decoding="async" alt={italian ? "Asteroidi 2.0, scheda Play con il preset Tidal Choir" : "Asteroidi 2.0 Play tab with the Tidal Choir preset"} />
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
+              <h4 id="asteroidi-title">Asteroidi 2.0</h4>
+              <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie e accordi. Parti da uno degli 86 preset, sposta i pianeti per deviare le traiettorie e cattura fino a 16 battute in una clip MIDI." : "Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">Ableton Live 12 · Max 9</p>
+              <div className="officina-actions">
+                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/asteroidi/">{guideLabel} <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article className="officina-card" id="genesi" aria-labelledby="genesi-title">
+          <img className="officina-screenshot" src="/officina/genesi.svg?rev=vector1" width={1700} height={460} loading="lazy" decoding="async" alt={italian ? "Scheda Grid di Genesi in Ableton Live" : "Genesi’s Grid tab in Ableton Live"} />
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
+              <h4 id="genesi-title">Genesi</h4>
+              <p className="officina-description">{italian ? "Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain." : "Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
+              <div className="officina-actions">
+                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/genesi/">{guideLabel} <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article className="officina-card" id="anello" aria-labelledby="anello-title">
+          <img className="officina-screenshot" src="/officina/anello.png" width={1422} height={454} loading="lazy" decoding="async" alt={italian ? "Anello in Ableton Live con spettro e forma d’onda in modalità Drone" : "Anello in Ableton Live showing the spectrum and waveform in Drone mode"} />
+          <div className="officina-card-body">
+            <div>
+              <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
+              <h4 id="anello-title">Anello</h4>
+              <p className="officina-byline">by bassimat</p>
+              <p className="officina-description">{italian ? "Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset." : "A stereo Shepard–Risset oscillator for tones that seem to rise or fall forever. Play it from MIDI or let it run as a drone. Includes six presets."}</p>
+            </div>
+            <div className="officina-downloads">
+              <p className="officina-requirements">Ableton Live 12 · Max 9</p>
+              <div className="officina-actions">
+                <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/guides/anello/">{guideLabel} <span aria-hidden="true">→</span></a>
+              </div>
             </div>
           </div>
         </article>

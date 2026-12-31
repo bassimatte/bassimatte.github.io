@@ -31,22 +31,22 @@ const entries = [
 const copy = {
   en: {
     locale: "en_US", home: "/",
-    title: "Officina — Free VST3 Plug-ins for Apple Silicon Mac",
+    title: "Free VST3 Plug-ins for Apple Silicon Mac",
     description: "Explore four free VST3 plug-ins by Matteo Bassi for Apple silicon Mac. Compare MANTICE, Dirama, Emberfield, and Plateau and find their downloads and installation guides.",
     heading: "Free VST3 plug‑ins for Mac",
     intro: "Two instruments and two audio effects by Matteo Bassi. Explore the interfaces, compare macOS requirements, and find the download and installation guide for each plug-in.",
     requirements: "Apple silicon · VST3-compatible DAW",
-    skip: "Skip to content", navigation: "Officina navigation", collection: "VST3 plug-ins",
+    skip: "Skip to content", navigation: "VST3 catalog navigation", collection: "VST3 plug-ins",
     details: "Details & download", max: "Explore Max for Live", back: "Portfolio",
   },
   it: {
     locale: "it_IT", home: "/it/",
-    title: "Officina — Plug-in VST3 gratuiti per Mac con Apple silicon",
+    title: "Plug-in VST3 gratuiti per Mac con Apple silicon",
     description: "Scopri quattro plug-in VST3 gratuiti di Matteo Bassi per Mac con Apple silicon. Confronta MANTICE, Dirama, Emberfield e Plateau, con download e istruzioni di installazione.",
     heading: "Plug‑in VST3 gratuiti per Mac",
     intro: "Due strumenti e due effetti audio di Matteo Bassi. Esplora le interfacce, confronta i requisiti di macOS e trova il download e le istruzioni per installare ogni plug-in.",
     requirements: "Apple silicon · DAW compatibile con VST3",
-    skip: "Vai al contenuto", navigation: "Navigazione Officina", collection: "Plug-in VST3",
+    skip: "Vai al contenuto", navigation: "Navigazione del catalogo VST3", collection: "Plug-in VST3",
     details: "Dettagli e download", max: "Esplora Max for Live", back: "Portfolio",
   },
 };
@@ -97,7 +97,7 @@ export function OfficinaCatalog({ italian = false }: { italian?: boolean }) {
       <main id="main" className="officina-catalog-main">
         <div className="officina-catalog-intro">
           <div>
-            <p className="officina-catalog-kicker">Officina</p>
+            <p className="officina-catalog-kicker">{italian ? "Catalogo VST3" : "VST3 catalog"}</p>
             <h1>{text.heading}</h1>
           </div>
           <div className="officina-catalog-lead">
@@ -134,6 +134,7 @@ export function OfficinaCatalog({ italian = false }: { italian?: boolean }) {
       <footer>
         <p className="footer-name">Matteo Bassi <span>/ bassimat</span></p>
         <div className="footer-links">
+          <a href="/guides/" hrefLang="en">{italian ? "Tutte le guide (EN)" : "All guides"}</a>
           <a href={maxForLive}>{text.max} <span aria-hidden="true">↗</span></a>
           <a href={text.home}>{text.back} <span aria-hidden="true">↗</span></a>
         </div>

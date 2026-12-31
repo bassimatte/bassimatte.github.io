@@ -15,9 +15,9 @@
   <link rel="alternate" hreflang="it" href="https://bassimatte.github.io/it/">
   <link rel="alternate" hreflang="x-default" href="https://bassimatte.github.io/">
   <link rel="icon" type="image/png" href="/public/favicon-open-orbit.png">
-  <link rel="stylesheet" href="/app/globals.css?v=home-navigation">
+  <link rel="stylesheet" href="/app/globals.css?v=portfolio-layout">
   <link rel="stylesheet" href="/public/aliseo-home.css">
-  <link rel="stylesheet" href="/public/site-navigation.css">
+  <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
   <script src="/public/analytics.js" defer></script>
   <script src="/public/home-navigation.js?v=site-header" defer></script>
   <script src="/public/samples.js" defer></script>
@@ -116,26 +116,18 @@
       <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
     </a>
     <nav class="portfolio-desktop-nav" aria-label="Primary navigation">
-      <a href="#instruments">Instruments</a>
-      <a href="#officina">Officina · Plug-ins</a>
-      <a href="/guides/">Guides</a>
+      <a href="#instruments">Browser Instruments</a>
+      <a href="#officina">VST3 &amp; Max for Live</a>
+      <a href="#listen">Listen</a>
       <a href="#aliseo">Aliseo</a>
-      <a href="#sound-studies">Sounds</a>
-      <a href="#about">About</a>
-      <a href="/support/">Support</a>
-      <a href="#contact">Contact</a>
     </nav>
     <details class="portfolio-mobile-menu">
       <summary>Menu <span aria-hidden="true"></span></summary>
       <nav class="portfolio-mobile-nav" aria-label="Primary navigation">
-        <a href="#instruments">Instruments</a>
-        <a href="#officina">Officina · Plug-ins</a>
-        <a href="/guides/">Guides</a>
+        <a href="#instruments">Browser Instruments</a>
+        <a href="#officina">VST3 &amp; Max for Live</a>
+        <a href="#listen">Listen</a>
         <a href="#aliseo">Aliseo</a>
-        <a href="#sound-studies">Sounds</a>
-        <a href="#about">About</a>
-        <a href="/support/">Support</a>
-        <a href="#contact">Contact</a>
       </nav>
     </details>
     <div class="language-switcher" aria-label="Language selection">
@@ -152,9 +144,9 @@
         <h1>Matteo Bassi<span>make sound from nothing.</span></h1>
         <p class="hero-intro">Generative instruments and experimental sound transformation—following the unexpected.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#instruments">Explore the instruments <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Listen on Freesound <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary officina-mobile-link" href="#officina">Officina · Plug-in downloads <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#instruments">Browser Instruments <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#officina">VST3 &amp; Max for Live <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#listen">Listen <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero-signal" aria-hidden="true">
@@ -174,7 +166,7 @@
     <section class="projects-section" id="instruments">
       <div class="section-heading">
         <p class="section-number">01 — INSTRUMENTS</p>
-        <h2>Five ways into sound.</h2>
+        <h2>Browser Instruments</h2>
         <p>Each instrument begins with a different question. All five are free and ready to play in your browser.</p>
       </div>
       <div class="projects-grid">
@@ -265,22 +257,145 @@
       <div class="section-heading officina-heading">
         <p class="section-number">02 — AUDIO &amp; MIDI</p>
         <div>
-          <h2 id="officina-title">Officina</h2>
-          <p class="officina-subtitle">VST3 plug-ins and Max for Live devices</p>
+          <h2 id="officina-title">VST3 &amp; Max for Live</h2>
+          <p class="officina-subtitle">Instruments, MIDI generators, and audio effects.</p>
         </div>
-        <nav class="officina-formats" aria-label="Officina formats">
-          <a href="#max-for-live">Max for Live <span aria-hidden="true">↓</span></a>
-          <a href="#vst3">VST3 <span aria-hidden="true">↓</span></a>
+        <nav class="officina-formats" aria-label="Available formats">
+          <a href="#vst3">VST3 Plug-ins <span aria-hidden="true">↓</span></a>
+          <a href="#max-for-live">Max for Live Devices <span aria-hidden="true">↓</span></a>
           <a href="/officina/">Browse VST3 catalog <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
+      <section class="officina-format" id="vst3" aria-labelledby="vst3-title">
+        <h3 id="vst3-title">VST3 Plug-ins</h3>
+        <article class="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
+          <a class="officina-preview" href="/public/officina/mantice-vst3.png?rev=playing">
+            <img class="officina-screenshot" src="/public/officina/mantice-vst3.png?rev=playing" width="2400" height="1440" loading="lazy" decoding="async" alt="MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active" />
+          </a>
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Instrument</p>
+              <h4 id="mantice-vst3-title"><a href="/officina/mantice-vst3/">MANTICE ↗</a></h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">macOS 14+ · Apple silicon · VST3 host</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.5.0/MANTICE-VST3-1.5.0-macOS-arm64.zip">Download VST3 <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="/guides/mantice-vst3/">Guide <span aria-hidden="true">→</span></a>
+                <details class="officina-guide">
+                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>Quit your DAW, unzip the download, and copy MANTICE.vst3 to <code>~/Library/Audio/Plug-Ins/VST3/</code>.</p>
+                    <p>Reopen your DAW, rescan VST3 plug-ins, and add MANTICE to a MIDI track. Choose a preset and use MIDI mode to play it with a note, or Transport mode to start it with your DAW’s playback.</p>
+                  </div>
+                </details>
+              </div>
+              <p class="officina-note">1.5.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+              <p class="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.5.0">Release notes, licenses, and SHA-256 ↗</a></p>
+            </div>
+          </div>
+        </article>
+        <article class="officina-card" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
+          <a class="officina-preview" href="/public/officina/dirama-radura-dark.png">
+            <img class="officina-screenshot" src="/public/officina/dirama-radura-dark.png" width="1600" height="1160" loading="lazy" decoding="async" alt="Dirama in Graphite showing Radura’s four layers and the kalimba waveform" />
+          </a>
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Instrument</p>
+              <h4 id="dirama-vst3-title"><a href="/officina/dirama-vst3/">Dirama ↗</a></h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Layer up to four recordings and choose a different engine for each. Start with Radura, one of five new Signature presets. It layers a kalimba with two wooden percussion sounds and a forest stream. Explore five engines and 25 acoustic recordings.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="/public/officina/Dirama-0.9.86-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="/guides/dirama-vst3/">Guide <span aria-hidden="true">→</span></a>
+                <details class="officina-guide">
+                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>Quit your host and unzip the download. In Finder press ⇧⌘G and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Create the folder if needed. If you already have Dirama, replace the existing plug-in where it is installed. Otherwise, copy Dirama.vst3 into this folder.</p>
+                    <p>Reopen your host and rescan VST3 plug-ins. In Ableton Live, drag Dirama onto a MIDI track and play a note to hear Radura. Search for Signature in Presets to try all five new sounds. Switch themes under Menu → Appearance.</p>
+                    <p>Free to use, including for professional creative work.</p>
+                    <p><a href="/public/officina/dirama-radura-light.png">View Light theme ↗</a> · <a href="/public/officina/dirama-license-v1.1.txt">License ↗</a></p>
+                  </div>
+                </details>
+              </div>
+              <p class="officina-note">0.9.86 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+            </div>
+          </div>
+        </article>
+        <article class="officina-card" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
+          <a class="officina-preview" href="/public/officina/emberfield-vst3-dark.png">
+            <img class="officina-screenshot" src="/public/officina/emberfield-vst3-dark.png" width="2160" height="1328" loading="lazy" decoding="async" alt="Emberfield VST3 in Dark with a live spectrogram and a hand-drawn delay curve" />
+          </a>
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Audio effect</p>
+              <h4 id="emberfield-vst3-title"><a href="/officina/emberfield-vst3/">Emberfield ↗</a></h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Draw a curve to make the high notes of a chord echo before the bass. Shape feedback by frequency, watch the repeats in the spectrogram and press Freeze to hold the tail. Includes 16 presets and 10 more in Originals.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="/public/officina/Emberfield-1.0.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="/guides/emberfield-vst3/">Guide <span aria-hidden="true">→</span></a>
+                <details class="officina-guide">
+                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Emberfield.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
+                    <p>Load Copper Trails on a piano track. Draw on Delay or Feedback, then right-drag to erase. Click the sun or moon to switch themes.</p>
+                    <p>Free to use, including for professional creative work.</p>
+                    <p><a href="/public/officina/emberfield-vst3-light.png">View Light theme ↗</a> · <a href="/public/officina/emberfield-license.txt">License ↗</a></p>
+                  </div>
+                </details>
+              </div>
+              <p class="officina-note">1.0.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+            </div>
+          </div>
+        </article>
+        <article class="officina-card" id="plateau" aria-labelledby="plateau-vst3-title">
+          <a class="officina-preview" href="/public/officina/plateau-vst3-dark.png">
+            <img class="officina-screenshot" src="/public/officina/plateau-vst3-dark.png" width="2176" height="776" loading="lazy" decoding="async" alt="Plateau VST3 in Graphite showing estimated decay times by frequency">
+          </a>
+          <div class="officina-card-body">
+            <div>
+              <p class="project-kicker">Audio effect</p>
+              <h4 id="plateau-vst3-title"><a href="/officina/plateau-vst3/">Plateau ↗</a></h4>
+              <p class="officina-byline">by bassimat</p>
+              <p class="officina-description">Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau.</p>
+            </div>
+            <div class="officina-downloads">
+              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
+              <div class="officina-actions">
+                <a class="button button-primary" href="/public/officina/Plateau-1.3.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary" href="/guides/plateau-vst3/">Guide <span aria-hidden="true">→</span></a>
+                <details class="officina-guide">
+                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
+                  <div>
+                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Plateau.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
+                    <p>Start with Classic / M4L on an audio track. Set Wet for the reverb level and Decay for the tail length. Choose Silk and open Tone to adjust bass and treble decay separately.</p>
+                    <p>Free to use, including for professional creative work.</p>
+                    <p><a href="/public/officina/plateau-vst3-light.png">View Light theme ↗</a></p>
+                  </div>
+                </details>
+              </div>
+              <p class="officina-note">1.3.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+              <p class="officina-note"><a href="/public/officina/Plateau-1.3.0-source.zip" download="">Source and licenses ↓</a> · <a href="/public/officina/Plateau-1.3.0-SHA256.txt">SHA-256</a></p>
+            </div>
+          </div>
+        </article>
+      </section>
       <section class="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
-        <h3 id="max-for-live-title">Max for Live</h3>
+        <h3 id="max-for-live-title">Max for Live Devices</h3>
         <article class="officina-card" aria-labelledby="asteroidi-title">
           <img class="officina-screenshot" src="/public/officina/asteroidi-2.png" width="2976" height="501" loading="lazy" decoding="async" alt="Asteroidi 2.0 Play tab with the Tidal Choir preset" >
           <div class="officina-card-body">
             <div>
-              <p class="project-kicker">MIDI Effect</p>
+              <p class="project-kicker">MIDI generator</p>
               <h4 id="asteroidi-title"><a href="/officina/asteroidi/">Asteroidi 2.0 ↗</a></h4>
               <p class="officina-description">Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip.</p>
             </div>
@@ -297,7 +412,7 @@
           <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="lazy" decoding="async" alt="Genesi’s Grid tab in Ableton Live" >
           <div class="officina-card-body">
             <div>
-              <p class="project-kicker">MIDI Effect</p>
+              <p class="project-kicker">MIDI generator</p>
               <h4 id="genesi-title"><a href="/officina/genesi/">Genesi ↗</a></h4>
               <p class="officina-description">Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule.</p>
             </div>
@@ -329,134 +444,104 @@
           </div>
         </article>
       </section>
-      <section class="officina-format" id="vst3" aria-labelledby="vst3-title">
-        <h3 id="vst3-title">VST3</h3>
-        <article class="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
-          <a class="officina-preview" href="/public/officina/mantice-vst3.png?rev=playing">
-            <img class="officina-screenshot" src="/public/officina/mantice-vst3.png?rev=playing" width="2400" height="1440" loading="lazy" decoding="async" alt="MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active" />
-          </a>
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Instrument · VST3</p>
-              <h4 id="mantice-vst3-title"><a href="/officina/mantice-vst3/">MANTICE ↗</a></h4>
-              <p class="officina-byline">by bassimat</p>
-              <p class="officina-description">Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects.</p>
+    </section>
+
+    <section id="listen" aria-labelledby="listen-title">
+      <div class="listen-heading">
+        <h2 id="listen-title">Listen</h2>
+        <div class="listen-options">
+          <a class="button button-secondary" href="#sound-studies">Sound Studies <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#sounds">Freesound Archive <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <section class="sound-studies-section" id="sound-studies" aria-labelledby="sound-studies-title">
+    <div class="section-heading">
+      <p class="section-number">03 — SOUND STUDIES</p>
+      <h3 id="sound-studies-title">Experiments in listening.</h3>
+      <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.
+        <a class="text-link sound-studies-archive" href="#sounds">Freesound archive <span aria-hidden="true">↓</span></a>
+      </p>
+    </div>
+    <div class="sound-studies-grid">
+      <article class="sound-study-card sound-study-campana" id="study-campana">
+        <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g transform="translate(145 105)" stroke="#d9a62e"><ellipse rx="115" ry="43" opacity=".23"/><ellipse rx="91" ry="34" opacity=".4"/><ellipse rx="66" ry="25" opacity=".62"/><ellipse rx="42" ry="16" opacity=".94"/><path d="M-115 0Q-96 54 0 58Q96 54 115 0" opacity=".85"/><circle r="4" fill="#d9a62e"/></g><g stroke="#ff885a" stroke-width="1.5"><rect x="310" y="46" width="13" height="122" rx="6" opacity=".8"/><rect x="336" y="38" width="12" height="110" rx="6"/><rect x="362" y="43" width="11" height="93" rx="5"/><rect x="388" y="55" width="10" height="79" rx="5"/><rect x="414" y="49" width="11" height="92" rx="5" opacity=".75"/></g></svg><span>RESONANCE / DECAY</span></div>
+        <div class="sound-study-body">
+          <p class="sound-study-meta">CAMPANA / MAY 2026</p>
+          <h3>One bell instrument, two moods.</h3>
+          <p class="sound-study-question">How does a bell change when we alter its material, pace and harmony?</p>
+          <p class="sound-study-description">With Campana, I build sound by adding resonances rather than playing recordings. In Tempio, I explore the slow beating of partials; in Festa, a brighter, more animated sequence.</p>
+          <div class="sound-study-list" aria-label="Listening examples">
+            <div class="sound-study-listen">
+              <div><strong>Tempio</strong><small>Bowl · G Dorian · 35 BPM</small><small>05:10</small></div>
+              <a href="https://freesound.org/people/bassimat/sounds/855297/" target="_blank" rel="noreferrer" aria-label="Listen to Tempio on Freesound"><span aria-hidden="true">▶</span> Listen</a>
             </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">macOS 14+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.5.0/MANTICE-VST3-1.5.0-macOS-arm64.zip">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/mantice-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your DAW, unzip the download, and copy MANTICE.vst3 to <code>~/Library/Audio/Plug-Ins/VST3/</code>.</p>
-                    <p>Reopen your DAW, rescan VST3 plug-ins, and add MANTICE to a MIDI track. Choose a preset and use MIDI mode to play it with a note, or Transport mode to start it with your DAW’s playback.</p>
-                  </div>
-                </details>
-              </div>
-              <p class="officina-note">1.5.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
-              <p class="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.5.0">Release notes, licenses, and SHA-256 ↗</a></p>
-            </div>
-          </div>
-        </article>
-        <article class="officina-card" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
-          <a class="officina-preview" href="/public/officina/dirama-radura-dark.png">
-            <img class="officina-screenshot" src="/public/officina/dirama-radura-dark.png" width="1600" height="1160" loading="lazy" decoding="async" alt="Dirama in Graphite showing Radura’s four layers and the kalimba waveform" />
-          </a>
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Instrument · VST3</p>
-              <h4 id="dirama-vst3-title"><a href="/officina/dirama-vst3/">Dirama ↗</a></h4>
-              <p class="officina-byline">by bassimat</p>
-              <p class="officina-description">Layer up to four recordings and choose a different engine for each. Start with Radura, one of five new Signature presets. It layers a kalimba with two wooden percussion sounds and a forest stream. Explore five engines and 25 acoustic recordings.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Dirama-0.9.86-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/dirama-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder press ⇧⌘G and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Create the folder if needed. If you already have Dirama, replace the existing plug-in where it is installed. Otherwise, copy Dirama.vst3 into this folder.</p>
-                    <p>Reopen your host and rescan VST3 plug-ins. In Ableton Live, drag Dirama onto a MIDI track and play a note to hear Radura. Search for Signature in Presets to try all five new sounds. Switch themes under Menu → Appearance.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/dirama-radura-light.png">View Light theme ↗</a> · <a href="/public/officina/dirama-license-v1.1.txt">License ↗</a></p>
-                  </div>
-                </details>
-              </div>
-              <p class="officina-note">0.9.86 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+            <div class="sound-study-listen">
+              <div><strong>Festa</strong><small>Tubular · C Major · 90 BPM</small><small>05:05</small></div>
+              <a href="https://freesound.org/people/bassimat/sounds/855553/" target="_blank" rel="noreferrer" aria-label="Listen to Festa on Freesound"><span aria-hidden="true">▶</span> Listen</a>
             </div>
           </div>
-        </article>
-        <article class="officina-card" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
-          <a class="officina-preview" href="/public/officina/emberfield-vst3-dark.png">
-            <img class="officina-screenshot" src="/public/officina/emberfield-vst3-dark.png" width="2160" height="1328" loading="lazy" decoding="async" alt="Emberfield VST3 in Dark with a live spectrogram and a hand-drawn delay curve" />
-          </a>
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Audio Effect · VST3</p>
-              <h4 id="emberfield-vst3-title"><a href="/officina/emberfield-vst3/">Emberfield ↗</a></h4>
-              <p class="officina-byline">by bassimat</p>
-              <p class="officina-description">Draw a curve to make the high notes of a chord echo before the bass. Shape feedback by frequency, watch the repeats in the spectrogram and press Freeze to hold the tail. Includes 16 presets and 10 more in Originals.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Emberfield-1.0.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/emberfield-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Emberfield.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
-                    <p>Load Copper Trails on a piano track. Draw on Delay or Feedback, then right-drag to erase. Click the sun or moon to switch themes.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/emberfield-vst3-light.png">View Light theme ↗</a> · <a href="/public/officina/emberfield-license.txt">License ↗</a></p>
-                  </div>
-                </details>
-              </div>
-              <p class="officina-note">1.0.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
+          <div class="sound-study-tools"><span>Instruments</span><a href="#campana">Campana</a></div>
+        </div>
+      </article>
+      <article class="sound-study-card sound-study-glorb" id="study-glorb">
+        <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g stroke="#ff6633"><path d="M18 146C75 94 116 173 181 134S285 107 344 138 408 164 462 128" opacity=".8"/><path d="M18 163C75 111 116 190 181 151S285 124 344 155 408 181 462 145" opacity=".5"/><path d="M18 179C75 127 116 206 181 167S285 140 344 171 408 197 462 161" opacity=".3"/></g><g stroke="#00c8f0" stroke-opacity=".8" stroke-width="1.5"><path d="M42 100l7-21 7 36 7-14m35-25 4-36 4 57 4-21m42 45 4-34 7 48 7-90 6 55 6-14m38-18 5-28 4 53 5-29m37-41 4 48 7-74 5 41m31 67 5-30 4 57 7-42m41-40 7-42 6 63 7-22m27 28 6-21 5 35 6-14"/></g><g fill="#00c8f0"><circle cx="102" cy="40" r="3"/><circle cx="170" cy="47" r="3"/><circle cx="369" cy="32" r="3"/></g></svg><span>IRREGULAR PULSES / CONTINUOUS DRONE</span></div>
+        <div class="sound-study-body">
+          <p class="sound-study-meta">GLORB + MANTICE / JULY 2026</p>
+          <h3>When Chaos Meets Stillness.</h3>
+          <p class="sound-study-question">How can glitch become part of a contemplative atmosphere?</p>
+          <p class="sound-study-description">Over a Mantice drone shaped with reverb and chorus, time-stretched Glorb sounds move through the texture. The Pinball, Glorb and Nature presets introduce small irregular events into a continuous sonic space.</p>
+          <div class="sound-study-list" aria-label="Listening examples">
+            <div class="sound-study-listen">
+              <div><strong>Organic Bouncing Glitches</strong><small>06:13</small></div>
+              <a href="https://freesound.org/people/bassimat/sounds/861250/" target="_blank" rel="noreferrer" aria-label="Listen to Organic Bouncing Glitches on Freesound"><span aria-hidden="true">▶</span> Listen</a>
             </div>
           </div>
-        </article>
-        <article class="officina-card" id="plateau" aria-labelledby="plateau-vst3-title">
-          <a class="officina-preview" href="/public/officina/plateau-vst3-dark.png">
-            <img class="officina-screenshot" src="/public/officina/plateau-vst3-dark.png" width="2176" height="776" loading="lazy" decoding="async" alt="Plateau VST3 in Graphite showing estimated decay times by frequency">
-          </a>
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Audio Effect · VST3</p>
-              <h4 id="plateau-vst3-title"><a href="/officina/plateau-vst3/">Plateau ↗</a></h4>
-              <p class="officina-byline">by bassimat</p>
-              <p class="officina-description">Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Plateau-1.3.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/plateau-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Plateau.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
-                    <p>Start with Classic / M4L on an audio track. Set Wet for the reverb level and Decay for the tail length. Choose Silk and open Tone to adjust bass and treble decay separately.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/plateau-vst3-light.png">View Light theme ↗</a></p>
-                  </div>
-                </details>
-              </div>
-              <p class="officina-note">1.3.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
-              <p class="officina-note"><a href="/public/officina/Plateau-1.3.0-source.zip" download="">Source and licenses ↓</a> · <a href="/public/officina/Plateau-1.3.0-SHA256.txt">SHA-256</a></p>
+          <div class="sound-study-tools"><span>Instruments</span><a href="#glorb">Glorb</a><a href="#mantice">Mantice</a></div>
+        </div>
+      </article>
+      <article class="sound-study-card sound-study-filigrana" id="study-filigrana">
+        <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g stroke="#a9c2ac" stroke-width="1.2"><path d="M42 125C27 31 204 0 282 44S431 155 292 187 100 147 133 71 333 5 424 132" opacity=".65"/><path d="M66 73C177 0 359 149 405 82S198 12 152 165 344 208 427 106" opacity=".48"/><path d="M21 155C74 214 180 158 240 59S419 59 450 153" opacity=".36"/></g><circle cx="132" cy="71" r="5" fill="#ff885a"/><circle cx="286" cy="45" r="5" fill="#70c5dc"/><circle cx="240" cy="59" r="5" fill="#c39adc"/></svg><span>INK / PATH / THREE VOICES</span></div>
+        <div class="sound-study-body">
+          <p class="sound-study-meta">FILIGRANA / OCTOBER 2026</p>
+          <h3>The Geometry of a Melody.</h3>
+          <p class="sound-study-question">What voice would a drawing have if we could listen to its lines?</p>
+          <p class="sound-study-description">Three independent voices follow the drawing’s paths and intersections. In Voices from Your Soul, breathy flute, gentle bowed strings and delicate felt bells weave into a composition that changes over time.</p>
+          <div class="sound-study-list" aria-label="Listening examples">
+            <div class="sound-study-listen">
+              <div><strong>Voices from Your Soul</strong><small>02:01</small></div>
+              <a href="https://freesound.org/people/bassimat/sounds/875778/" target="_blank" rel="noreferrer" aria-label="Listen to Voices from Your Soul on Freesound"><span aria-hidden="true">▶</span> Listen</a>
             </div>
           </div>
-        </article>
+          <div class="sound-study-tools"><span>Instruments</span><a href="#filigrana">Filigrana</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+      <section class="sounds-section" id="sounds">
+        <div class="sounds-orbit" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+        <div class="sounds-copy">
+          <p class="section-number">04 — FREESOUND ARCHIVE</p>
+          <h3>A public archive of texture.</h3>
+          <p>Field recordings, generated sounds and transformed everyday moments—shared for other people to discover, use and reshape.</p>
+          <div class="sound-topics" aria-label="Sound archive topics"><span>FIELD RECORDING</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVE</span><span>GRANULAR</span></div>
+          <div class="archive-list" aria-label="Selected sounds from the archive">
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Granular Ambient Landscape in C Major at 120bpm" data-samples="https://cdn.freesound.org/previews/839/839053_15636277-hq.mp3" data-sample-names="839053" aria-label="Play Granular Ambient Landscape in C Major at 120bpm" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Granular Ambient Landscape in C Major at 120bpm</strong><span class="archive-duration">04:16</span><a href="https://freesound.org/people/bassimat/sounds/839053/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Ambient Drones, Wind and Chimes Growing into your Mind Soundscape" data-samples="https://cdn.freesound.org/previews/861/861210_15636277-hq.mp3" data-sample-names="861210" aria-label="Play Ambient Drones, Wind and Chimes Growing into your Mind Soundscape" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Ambient Drones, Wind and Chimes Growing into your Mind Soundscape</strong><span class="archive-duration">03:00</span><a href="https://freesound.org/people/bassimat/sounds/861210/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Drone Like Growling Pad for Dark Ambient" data-samples="https://cdn.freesound.org/previews/845/845391_15636277-hq.mp3" data-sample-names="845391" aria-label="Play Drone Like Growling Pad for Dark Ambient" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Drone Like Growling Pad for Dark Ambient</strong><span class="archive-duration">00:30</span><a href="https://freesound.org/people/bassimat/sounds/845391/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor" data-samples="https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3" data-sample-names="859546" aria-label="Play Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor</strong><span class="archive-duration">43:57</span><a href="https://freesound.org/people/bassimat/sounds/859546/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Organic Bouncing Glitches with Shimmering Tones and Background Drone" data-samples="https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3" data-sample-names="861250" aria-label="Play Organic Bouncing Glitches with Shimmering Tones and Background Drone" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Organic Bouncing Glitches with Shimmering Tones and Background Drone</strong><span class="archive-duration">06:12</span><a href="https://freesound.org/people/bassimat/sounds/861250/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb" data-samples="https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3" data-sample-names="884991" aria-label="Play Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb</strong><span class="archive-duration">02:02</span><a href="https://freesound.org/people/bassimat/sounds/884991/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+            <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys" data-samples="https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3" data-sample-names="880227" aria-label="Play Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys<br><small>Adapted from a recording by <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></strong><span class="archive-duration">03:30</span><a href="https://freesound.org/people/bassimat/sounds/880227/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <a class="text-link" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Visit bassimat on Freesound <span aria-hidden="true">↗</span></a>
+        </div>
       </section>
     </section>
 
     <section class="aliseo-home-section" id="aliseo">
       <div class="aliseo-home-heading">
-        <p class="section-number">03 — SOUND WORKFLOW</p>
+        <p class="section-number">05 — SOUND WORKFLOW</p>
         <div><p class="aliseo-home-status"><span></span>NATIVE IPAD APP · PUBLIC BETA</p><h2>Aliseo<small>Carry your sounds across.</small></h2></div>
       </div>
       <div class="aliseo-home-card">
@@ -477,90 +562,6 @@
         </div>
       </div>
       <p class="project-description">Also explore the <a href="https://bassimatte.github.io/digitakt-mod-index/">Digitakt Mod Index</a>, my independent directory of Elektron Digitakt and Digitakt II firmware mods, OS compatibility and hardware test reports.</p>
-    </section>
-
-    <section class="sound-studies-section" id="sound-studies" aria-labelledby="sound-studies-title">
-  <div class="section-heading">
-    <p class="section-number">04 — SOUND STUDIES</p>
-    <h2 id="sound-studies-title">Experiments in listening.</h2>
-    <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.
-      <a class="text-link sound-studies-archive" href="#sounds">Freesound archive <span aria-hidden="true">↓</span></a>
-    </p>
-  </div>
-  <div class="sound-studies-grid">
-    <article class="sound-study-card sound-study-campana" id="study-campana">
-      <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g transform="translate(145 105)" stroke="#d9a62e"><ellipse rx="115" ry="43" opacity=".23"/><ellipse rx="91" ry="34" opacity=".4"/><ellipse rx="66" ry="25" opacity=".62"/><ellipse rx="42" ry="16" opacity=".94"/><path d="M-115 0Q-96 54 0 58Q96 54 115 0" opacity=".85"/><circle r="4" fill="#d9a62e"/></g><g stroke="#ff885a" stroke-width="1.5"><rect x="310" y="46" width="13" height="122" rx="6" opacity=".8"/><rect x="336" y="38" width="12" height="110" rx="6"/><rect x="362" y="43" width="11" height="93" rx="5"/><rect x="388" y="55" width="10" height="79" rx="5"/><rect x="414" y="49" width="11" height="92" rx="5" opacity=".75"/></g></svg><span>RESONANCE / DECAY</span></div>
-      <div class="sound-study-body">
-        <p class="sound-study-meta">CAMPANA / MAY 2026</p>
-        <h3>One bell instrument, two moods.</h3>
-        <p class="sound-study-question">How does a bell change when we alter its material, pace and harmony?</p>
-        <p class="sound-study-description">With Campana, I build sound by adding resonances rather than playing recordings. In Tempio, I explore the slow beating of partials; in Festa, a brighter, more animated sequence.</p>
-        <div class="sound-study-list" aria-label="Listening examples">
-          <div class="sound-study-listen">
-            <div><strong>Tempio</strong><small>Bowl · G Dorian · 35 BPM</small><small>05:10</small></div>
-            <a href="https://freesound.org/people/bassimat/sounds/855297/" target="_blank" rel="noreferrer" aria-label="Listen to Tempio on Freesound"><span aria-hidden="true">▶</span> Listen</a>
-          </div>
-          <div class="sound-study-listen">
-            <div><strong>Festa</strong><small>Tubular · C Major · 90 BPM</small><small>05:05</small></div>
-            <a href="https://freesound.org/people/bassimat/sounds/855553/" target="_blank" rel="noreferrer" aria-label="Listen to Festa on Freesound"><span aria-hidden="true">▶</span> Listen</a>
-          </div>
-        </div>
-        <div class="sound-study-tools"><span>Instruments</span><a href="#campana">Campana</a></div>
-      </div>
-    </article>
-    <article class="sound-study-card sound-study-glorb" id="study-glorb">
-      <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g stroke="#ff6633"><path d="M18 146C75 94 116 173 181 134S285 107 344 138 408 164 462 128" opacity=".8"/><path d="M18 163C75 111 116 190 181 151S285 124 344 155 408 181 462 145" opacity=".5"/><path d="M18 179C75 127 116 206 181 167S285 140 344 171 408 197 462 161" opacity=".3"/></g><g stroke="#00c8f0" stroke-opacity=".8" stroke-width="1.5"><path d="M42 100l7-21 7 36 7-14m35-25 4-36 4 57 4-21m42 45 4-34 7 48 7-90 6 55 6-14m38-18 5-28 4 53 5-29m37-41 4 48 7-74 5 41m31 67 5-30 4 57 7-42m41-40 7-42 6 63 7-22m27 28 6-21 5 35 6-14"/></g><g fill="#00c8f0"><circle cx="102" cy="40" r="3"/><circle cx="170" cy="47" r="3"/><circle cx="369" cy="32" r="3"/></g></svg><span>IRREGULAR PULSES / CONTINUOUS DRONE</span></div>
-      <div class="sound-study-body">
-        <p class="sound-study-meta">GLORB + MANTICE / JULY 2026</p>
-        <h3>When Chaos Meets Stillness.</h3>
-        <p class="sound-study-question">How can glitch become part of a contemplative atmosphere?</p>
-        <p class="sound-study-description">Over a Mantice drone shaped with reverb and chorus, time-stretched Glorb sounds move through the texture. The Pinball, Glorb and Nature presets introduce small irregular events into a continuous sonic space.</p>
-        <div class="sound-study-list" aria-label="Listening examples">
-          <div class="sound-study-listen">
-            <div><strong>Organic Bouncing Glitches</strong><small>06:13</small></div>
-            <a href="https://freesound.org/people/bassimat/sounds/861250/" target="_blank" rel="noreferrer" aria-label="Listen to Organic Bouncing Glitches on Freesound"><span aria-hidden="true">▶</span> Listen</a>
-          </div>
-        </div>
-        <div class="sound-study-tools"><span>Instruments</span><a href="#glorb">Glorb</a><a href="#mantice">Mantice</a></div>
-      </div>
-    </article>
-    <article class="sound-study-card sound-study-filigrana" id="study-filigrana">
-      <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g stroke="#a9c2ac" stroke-width="1.2"><path d="M42 125C27 31 204 0 282 44S431 155 292 187 100 147 133 71 333 5 424 132" opacity=".65"/><path d="M66 73C177 0 359 149 405 82S198 12 152 165 344 208 427 106" opacity=".48"/><path d="M21 155C74 214 180 158 240 59S419 59 450 153" opacity=".36"/></g><circle cx="132" cy="71" r="5" fill="#ff885a"/><circle cx="286" cy="45" r="5" fill="#70c5dc"/><circle cx="240" cy="59" r="5" fill="#c39adc"/></svg><span>INK / PATH / THREE VOICES</span></div>
-      <div class="sound-study-body">
-        <p class="sound-study-meta">FILIGRANA / OCTOBER 2026</p>
-        <h3>The Geometry of a Melody.</h3>
-        <p class="sound-study-question">What voice would a drawing have if we could listen to its lines?</p>
-        <p class="sound-study-description">Three independent voices follow the drawing’s paths and intersections. In Voices from Your Soul, breathy flute, gentle bowed strings and delicate felt bells weave into a composition that changes over time.</p>
-        <div class="sound-study-list" aria-label="Listening examples">
-          <div class="sound-study-listen">
-            <div><strong>Voices from Your Soul</strong><small>02:01</small></div>
-            <a href="https://freesound.org/people/bassimat/sounds/875778/" target="_blank" rel="noreferrer" aria-label="Listen to Voices from Your Soul on Freesound"><span aria-hidden="true">▶</span> Listen</a>
-          </div>
-        </div>
-        <div class="sound-study-tools"><span>Instruments</span><a href="#filigrana">Filigrana</a></div>
-      </div>
-    </article>
-  </div>
-</section>
-
-    <section class="sounds-section" id="sounds">
-      <div class="sounds-orbit" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
-      <div class="sounds-copy">
-        <p class="section-number">05 — FREESOUND ARCHIVE</p>
-        <h2>A public archive of texture.</h2>
-        <p>Field recordings, generated sounds and transformed everyday moments—shared for other people to discover, use and reshape.</p>
-        <div class="sound-topics" aria-label="Sound archive topics"><span>FIELD RECORDING</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVE</span><span>GRANULAR</span></div>
-        <div class="archive-list" aria-label="Selected sounds from the archive">
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Granular Ambient Landscape in C Major at 120bpm" data-samples="https://cdn.freesound.org/previews/839/839053_15636277-hq.mp3" data-sample-names="839053" aria-label="Play Granular Ambient Landscape in C Major at 120bpm" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Granular Ambient Landscape in C Major at 120bpm</strong><span class="archive-duration">04:16</span><a href="https://freesound.org/people/bassimat/sounds/839053/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Ambient Drones, Wind and Chimes Growing into your Mind Soundscape" data-samples="https://cdn.freesound.org/previews/861/861210_15636277-hq.mp3" data-sample-names="861210" aria-label="Play Ambient Drones, Wind and Chimes Growing into your Mind Soundscape" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Ambient Drones, Wind and Chimes Growing into your Mind Soundscape</strong><span class="archive-duration">03:00</span><a href="https://freesound.org/people/bassimat/sounds/861210/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Drone Like Growling Pad for Dark Ambient" data-samples="https://cdn.freesound.org/previews/845/845391_15636277-hq.mp3" data-sample-names="845391" aria-label="Play Drone Like Growling Pad for Dark Ambient" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Drone Like Growling Pad for Dark Ambient</strong><span class="archive-duration">00:30</span><a href="https://freesound.org/people/bassimat/sounds/845391/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor" data-samples="https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3" data-sample-names="859546" aria-label="Play Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor</strong><span class="archive-duration">43:57</span><a href="https://freesound.org/people/bassimat/sounds/859546/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Organic Bouncing Glitches with Shimmering Tones and Background Drone" data-samples="https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3" data-sample-names="861250" aria-label="Play Organic Bouncing Glitches with Shimmering Tones and Background Drone" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Organic Bouncing Glitches with Shimmering Tones and Background Drone</strong><span class="archive-duration">06:12</span><a href="https://freesound.org/people/bassimat/sounds/861250/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb" data-samples="https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3" data-sample-names="884991" aria-label="Play Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb</strong><span class="archive-duration">02:02</span><a href="https://freesound.org/people/bassimat/sounds/884991/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-          <div class="archive-item"><button class="archive-play" type="button" data-sample-project="archive" data-sample-label="Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys" data-samples="https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3" data-sample-names="880227" aria-label="Play Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span></button><strong>Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys<br><small>Adapted from a recording by <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></strong><span class="archive-duration">03:30</span><a href="https://freesound.org/people/bassimat/sounds/880227/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a></div>
-        </div>
-        <a class="text-link" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Visit bassimat on Freesound <span aria-hidden="true">↗</span></a>
-      </div>
     </section>
 
     <section class="about-section" id="about">
@@ -600,7 +601,7 @@
 
   <footer>
     <div><p class="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Generative instruments · sound transformation · license terms vary by project</p><p>© 2026 Matteo Bassi / bassimat. Original site content: all rights reserved unless separately licensed.</p></div>
-    <div class="footer-links"><a href="/guides/" hreflang="en">Guides &amp; FAQ</a><a href="/support/">Support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    <div class="footer-links"><a href="/guides/" hreflang="en">All guides</a><a href="#about">About</a><a href="/support/">Support</a><a href="#contact">Contact</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
   <script>(function(){var b=document.querySelector('[data-email-link]');if(!b)return;b.addEventListener('click',function(){window.location.href='mailto:'+atob(b.getAttribute('data-email-link'));});})();</script>
 </body>

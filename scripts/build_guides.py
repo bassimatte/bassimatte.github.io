@@ -66,7 +66,7 @@ def page(path,title,description,content,kind='TechArticle',extra=None):
 <a class="skip-link" href="#main">Skip to content</a>
 {site_header(path)}
 <div class="guide-library">
-<main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/officina/">Officina</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
 ''')
 
 index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'

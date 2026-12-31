@@ -236,9 +236,9 @@ export default function HomeItaliano() {
             <h1>Matteo Bassi<span>suoni dal nulla.</span></h1>
             <p className="hero-intro">Strumenti generativi e sperimentazione sonora, seguendo l’inaspettato.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#instruments">Esplora gli strumenti <span aria-hidden="true">↓</span></a>
-              <a className="button button-secondary" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Ascolta su Freesound <span aria-hidden="true">↗</span></a>
-              <a className="button button-secondary officina-mobile-link" href="#officina">Officina · Scarica i plug-in <span aria-hidden="true">↓</span></a>
+              <a className="button button-primary" href="#instruments">Strumenti nel Browser <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="#officina">VST3 &amp; Max for Live <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="#listen">Ascolta <span aria-hidden="true">↓</span></a>
             </div>
           </div>
 
@@ -263,7 +263,7 @@ export default function HomeItaliano() {
         <section className="projects-section" id="instruments">
           <div className="section-heading">
             <p className="section-number">01 — STRUMENTI</p>
-            <h2>Cinque vie attraverso il suono.</h2>
+            <h2>Strumenti nel Browser</h2>
             <p>Ogni strumento nasce da una domanda diversa. Tutti e cinque sono gratuiti e pronti da suonare nel browser.</p>
           </div>
 
@@ -293,6 +293,7 @@ export default function HomeItaliano() {
                       aria-label={`Ascolta un esempio di ${project.name}`}
                       aria-pressed="false"
                     ><span className="sample-icon" aria-hidden="true">▶</span> Ascolta</button>
+                    <a href={`/guides/${project.name.toLowerCase()}/`} hrefLang="en">Guida (EN)</a>
                     <a href={project.live} target="_blank" rel="noreferrer">Suona online <span aria-hidden="true">↗</span></a>
                     {project.vst3Card && (
                       <a href={project.vst3Card}>Scarica VST3 <span aria-hidden="true">↓</span></a>
@@ -307,41 +308,50 @@ export default function HomeItaliano() {
 
         <OfficinaSection italian />
 
-        <AliseoHomeSection italian />
-
-        <SoundStudiesSection italian />
-
-        <section className="sounds-section" id="sounds">
-          <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
-          <div className="sounds-copy">
-            <p className="section-number">05 — ARCHIVIO FREESOUND</p>
-            <h2>Un archivio aperto di texture sonore.</h2>
-            <p>Registrazioni sul campo, suoni generati e frammenti del quotidiano trasformati — condivisi perché altri possano scoprirli, usarli e trasformarli ancora.</p>
-            <div className="sound-topics" aria-label="Temi dell’archivio sonoro">
-              <span>REGISTRAZIONI</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVO</span><span>GRANULARE</span>
+        <section id="listen" aria-labelledby="listen-title">
+          <div className="listen-heading">
+            <h2 id="listen-title">Ascolta</h2>
+            <div className="listen-options">
+              <a className="button button-secondary" href="#sound-studies">Studi sul suono <span aria-hidden="true">↓</span></a>
+              <a className="button button-secondary" href="#sounds">Archivio Freesound <span aria-hidden="true">↓</span></a>
             </div>
-            <div className="archive-list" aria-label="Suoni scelti dall’archivio">
-              {archiveSounds.map((sound) => (
-                <div className="archive-item" key={sound.id}>
-                  <button
-                    className="archive-play"
-                    type="button"
-                    data-sample-project="archive"
-                    data-sample-label={sound.title}
-                    data-samples={sound.preview}
-                    data-sample-names={sound.id}
-                    aria-label={`Ascolta ${sound.title}`}
-                    aria-pressed="false"
-                  ><span className="sample-icon" aria-hidden="true">▶</span></button>
-                  <strong>{sound.title}{sound.id === "880227" && <><br /><small>Elaborazione da una registrazione di <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></>}</strong>
-                  <span className="archive-duration">{sound.duration}</span>
-                  <a href={`https://freesound.org/people/bassimat/sounds/${sound.id}/`} target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a>
-                </div>
-              ))}
-            </div>
-            <a className="text-link" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Visita bassimat su Freesound <span aria-hidden="true">↗</span></a>
           </div>
+          <SoundStudiesSection italian />
+
+          <section className="sounds-section" id="sounds">
+            <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
+            <div className="sounds-copy">
+              <p className="section-number">04 — ARCHIVIO FREESOUND</p>
+              <h3>Un archivio aperto di texture sonore.</h3>
+              <p>Registrazioni sul campo, suoni generati e frammenti del quotidiano trasformati — condivisi perché altri possano scoprirli, usarli e trasformarli ancora.</p>
+              <div className="sound-topics" aria-label="Temi dell’archivio sonoro">
+                <span>REGISTRAZIONI</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVO</span><span>GRANULARE</span>
+              </div>
+              <div className="archive-list" aria-label="Suoni scelti dall’archivio">
+                {archiveSounds.map((sound) => (
+                  <div className="archive-item" key={sound.id}>
+                    <button
+                      className="archive-play"
+                      type="button"
+                      data-sample-project="archive"
+                      data-sample-label={sound.title}
+                      data-samples={sound.preview}
+                      data-sample-names={sound.id}
+                      aria-label={`Ascolta ${sound.title}`}
+                      aria-pressed="false"
+                    ><span className="sample-icon" aria-hidden="true">▶</span></button>
+                    <strong>{sound.title}{sound.id === "880227" && <><br /><small>Elaborazione da una registrazione di <a href="https://freesound.org/people/ricardoemfield/sounds/838365/" target="_blank" rel="noreferrer">ricardoemfield</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small></>}</strong>
+                    <span className="archive-duration">{sound.duration}</span>
+                    <a href={`https://freesound.org/people/bassimat/sounds/${sound.id}/`} target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a>
+                  </div>
+                ))}
+              </div>
+              <a className="text-link" href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Visita bassimat su Freesound <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
         </section>
+
+        <AliseoHomeSection italian />
 
         <section className="about-section" id="about">
           <p className="section-number">06 — CHI SONO</p>
@@ -393,7 +403,7 @@ export default function HomeItaliano() {
 
       <footer>
         <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Strumenti generativi · trasformazione sonora · strumenti open source</p></div>
-        <div className="footer-links"><a href="/it/support/">Sostieni</a><a href="#top">Torna su <span aria-hidden="true">↑</span></a></div>
+        <div className="footer-links"><a href="/guides/" hrefLang="en">Tutte le guide (EN)</a><a href="#about">Chi sono</a><a href="/it/support/">Sostieni</a><a href="#contact">Contatti</a><a href="#top">Torna su <span aria-hidden="true">↑</span></a></div>
       </footer>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />

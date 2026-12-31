@@ -41,14 +41,14 @@ const labels = {
   en: {
     locale: "en_US",
     skip: "Skip to content", navigation: "navigation", features: "Features", install: "Installation",
-    download: "Download VST3", host: "VST3 host", light: "View Light theme", back: "Officina VST3 catalog",
+    download: "Download VST3", host: "VST3 host", light: "View Light theme", back: "VST3 catalog",
     quit: "Quit your DAW, download the ZIP, and extract", copy: "Copy", to: "to",
     folder: "Create the folder if needed.", signing: "The bundle is signed ad hoc. macOS may display a security warning.",
   },
   it: {
     locale: "it_IT",
     skip: "Vai al contenuto", navigation: "Navigazione", features: "Funzionalità", install: "Installazione",
-    download: "Scarica VST3", host: "Host VST3", light: "Vedi tema chiaro", back: "Catalogo Officina VST3",
+    download: "Scarica VST3", host: "Host VST3", light: "Vedi tema chiaro", back: "Catalogo VST3",
     quit: "Chiudi la DAW, scarica il file ZIP ed estrai", copy: "Copia", to: "in",
     folder: "Crea la cartella se necessario.", signing: "Il plug-in ha una firma ad hoc. macOS potrebbe mostrare un avviso di sicurezza.",
   },
@@ -124,7 +124,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
       <nav className="page-section-nav" aria-label={italian ? `${ui.navigation} ${name}` : `${name} ${ui.navigation}`}>
         <a href="#features">{ui.features}</a>
         <a href="#installation">{ui.install}</a>
-        <a href={officinaPaths[lang]}>Officina</a>
+        <a href={officinaPaths[lang]}>{ui.back}</a>
       </nav>
       <main id="main" data-portfolio-project={product.slug}>
         <section className="mantice-hero" id={`${product.slug}-vst3`} aria-labelledby={`${product.slug}-title`}>
@@ -180,6 +180,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
       <footer>
         <p className="footer-name">Matteo Bassi <span>/ bassimat</span></p>
         <div className="footer-links">
+          <a href="/guides/" hrefLang="en">{italian ? "Tutte le guide (EN)" : "All guides"}</a>
           {copy.related && <a href={copy.related.href}>{copy.related.label} <span aria-hidden="true">↗</span></a>}
           <a href={officinaPaths[lang]}>{ui.back} <span aria-hidden="true">↗</span></a>
         </div>

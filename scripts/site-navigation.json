@@ -1,22 +1,14 @@
 {
   "en": {
-    "#instruments": "Instruments",
-    "#officina": "Officina · Plug-ins",
-    "/guides/": "Guides",
-    "#aliseo": "Aliseo",
-    "#sound-studies": "Sounds",
-    "#about": "About",
-    "/support/": "Support",
-    "#contact": "Contact"
+    "#instruments": "Browser Instruments",
+    "#officina": "VST3 & Max for Live",
+    "#listen": "Listen",
+    "#aliseo": "Aliseo"
   },
   "it": {
-    "#instruments": "Strumenti",
-    "#officina": "Officina · Plug-ins",
-    "/guides/": "Guide (EN)",
-    "#aliseo": "Aliseo",
-    "#sound-studies": "Suoni",
-    "#about": "Chi sono",
-    "/it/support/": "Sostieni",
-    "#contact": "Contatti"
+    "#instruments": "Strumenti nel Browser",
+    "#officina": "VST3 & Max for Live",
+    "#listen": "Ascolta",
+    "#aliseo": "Aliseo"
   }
 }

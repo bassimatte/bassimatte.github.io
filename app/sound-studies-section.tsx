@@ -3,8 +3,8 @@ export function SoundStudiesSection({ italian = false }: { italian?: boolean }) 
   return italian ? (
     <section className="sound-studies-section" id="sound-studies" aria-labelledby="sound-studies-title">
   <div className="section-heading">
-    <p className="section-number">04 — SOUND STUDIES</p>
-    <h2 id="sound-studies-title">Esperimenti d’ascolto.</h2>
+    <p className="section-number">03 — STUDI SUL SUONO</p>
+    <h3 id="sound-studies-title">Esperimenti d’ascolto.</h3>
     <p>Piccoli esperimenti tra strumenti, materia e immaginazione. Un taccuino del processo creativo, dai segnali alla musica.
       <a className="text-link sound-studies-archive" href="#sounds">Archivio Freesound <span aria-hidden="true">↓</span></a>
     </p>
@@ -67,8 +67,8 @@ export function SoundStudiesSection({ italian = false }: { italian?: boolean }) 
   ) : (
     <section className="sound-studies-section" id="sound-studies" aria-labelledby="sound-studies-title">
   <div className="section-heading">
-    <p className="section-number">04 — SOUND STUDIES</p>
-    <h2 id="sound-studies-title">Experiments in listening.</h2>
+    <p className="section-number">03 — SOUND STUDIES</p>
+    <h3 id="sound-studies-title">Experiments in listening.</h3>
     <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.
       <a className="text-link sound-studies-archive" href="#sounds">Freesound archive <span aria-hidden="true">↓</span></a>
     </p>
