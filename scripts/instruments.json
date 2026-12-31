@@ -298,7 +298,7 @@
     "start": "Choose Retro and Groove. Press Generate. Switch to Underwater and Continuous for an unmetered contrast.",
     "mechanism": "A source determines the sound of each event. Continuous, Arp and Groove determine how events unfold in time.",
     "save": "Save the WAV when you hear a take you like. A new generation can change the performance.",
-    "trouble": "Press Generate after changing duration or quality. Check the browser output and try Retro with Groove.",
+    "trouble": "Press Generate after changing duration or quality. Check the browser output and try Retro with Groove. On the official player, use Report a problem in Settings to describe an issue without attaching audio. Do Not Track and Global Privacy Control disable Sentry reporting and hide this option.",
     "related": [
       "maresono",
       "emberfield-vst3"
