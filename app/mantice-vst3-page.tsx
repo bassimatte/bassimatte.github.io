@@ -1,9 +1,9 @@
 import { Vst3ProductPage, vst3Metadata, type Vst3Product } from "./vst3-product-page";
 
 const repository = "https://github.com/bassimatte/mantice-vst3";
-const version = "1.4.0";
+const version = "1.5.0";
 const release = `${repository}/releases/tag/v${version}`;
-const sourceRevision = "cbc27fa967d9452de81d1c7c53f7def09e5123af";
+const sourceRevision = "bfcfc6dccc66c58cd87e0506d2879c3b9f30e38a";
 const releaseSource = `${repository}/tree/${sourceRevision}`;
 const releaseFiles = `${repository}/blob/${sourceRevision}`;
 const license = `${releaseFiles}/LICENSE`;
@@ -16,7 +16,7 @@ const english: Vst3Product["en"] = {
   intro: "Build slowly evolving drones in your DAW. Blend independent layers of FM, subtractive, granular, and wavetable synthesis, then shape how the sound changes over time.",
   caption: "Harmonic Lantern playing in MANTICE with the Aurora visualizer.",
   features: [
-    ["Layer different engines", "Build a patch from four synthesis types. Shape each layer with its own filter, effects, and spatial motion."],
+    ["Layer different engines", "Combine four synthesis types. In a granular layer, search Freesound, preview CC0 recordings and import a sound without a personal API key."],
     ["Make the sound evolve", "Draw automation curves or use Morphing Journeys to move between patches. Watch each layer respond in the Aurora visualizer."],
     ["Keep your sounds", "Start with a factory preset and save your own patches to My Presets. Reopen them across DAW projects on the same Mac, or use YAML to import and export them."],
   ],
@@ -42,7 +42,7 @@ const italianCopy: Vst3Product["it"] = {
   intro: "Crea droni in lenta evoluzione nella tua DAW. Combina livelli indipendenti di sintesi FM, sottrattiva, granulare e wavetable e modella il suono nel tempo.",
   caption: "Il preset Harmonic Lantern in riproduzione con il visualizzatore Aurora.",
   features: [
-    ["Combina più motori", "Crea una patch con quattro tipi di sintesi. Modella ogni livello con filtri, effetti e movimenti spaziali indipendenti."],
+    ["Combina più motori", "Combina quattro tipi di sintesi. Da un livello granulare puoi cercare, ascoltare e importare registrazioni CC0 da Freesound senza una chiave API personale."],
     ["Fai evolvere il suono", "Disegna curve di automazione o usa Morphing Journeys per passare da una patch all’altra. Segui ogni livello nel visualizzatore Aurora."],
     ["Salva i tuoi suoni", "Parti da un preset di fabbrica e salva le tue patch in My Presets. Ritrovale nei progetti della tua DAW sullo stesso Mac o usa YAML per importarle ed esportarle."],
   ],

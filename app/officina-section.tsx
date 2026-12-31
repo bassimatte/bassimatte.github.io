@@ -78,12 +78,12 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Strumento · VST3" : "Instrument · VST3"}</p>
               <h4 id="mantice-vst3-title">MANTICE</h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Crea droni e texture in lenta evoluzione con livelli di sintesi FM, sottrattiva, granulare e wavetable. Parti da un preset o costruisci il suono nella tua DAW. Salva le tue patch in My Presets per ritrovarle anche negli altri progetti." : "Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Start with a preset or build a patch in your DAW. Save your sounds to My Presets for use across projects."}</p>
+              <p className="officina-description">{italian ? "Crea droni e texture in lenta evoluzione con livelli di sintesi FM, sottrattiva, granulare e wavetable. Cerca suoni CC0 su Freesound direttamente da un livello granulare. Salva le tue patch in My Presets per ritrovarle anche negli altri progetti." : "Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">{italian ? "macOS 14+ · Apple silicon · Host VST3" : "macOS 14+ · Apple silicon · VST3 host"}</p>
               <div className="officina-actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.4.0/MANTICE-VST3-1.4.0-macOS-arm64.zip">{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
+                <a className="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.5.0/MANTICE-VST3-1.5.0-macOS-arm64.zip">{italian ? "Scarica VST3" : "Download VST3"} <span aria-hidden="true">↓</span></a>
                 <a className="button button-secondary" href="/guides/mantice-vst3/">{guideLabel} <span aria-hidden="true">→</span></a>
                 <details className="officina-guide">
                   <summary className="button button-secondary">{italian ? "Installazione e controlli" : "Install & controls"} <span aria-hidden="true"></span></summary>
@@ -93,8 +93,8 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
                   </div>
                 </details>
               </div>
-              <p className="officina-note">1.4.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
-              <p className="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.4.0">{italian ? "Note di rilascio, licenze e SHA-256" : "Release notes, licenses, and SHA-256"} ↗</a></p>
+              <p className="officina-note">1.5.0 · ZIP · {italian ? "Firma ad hoc. macOS potrebbe bloccare il plug-in perché non è autenticato da Apple." : "Ad-hoc signed. macOS may block this unnotarized plug-in."}</p>
+              <p className="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.5.0">{italian ? "Note di rilascio, licenze e SHA-256" : "Release notes, licenses, and SHA-256"} ↗</a></p>
             </div>
           </div>
         </article>
