@@ -110,6 +110,8 @@ for k,d in data.items():
         page(href,title+' with '+product,goal+' '+steps[0],lesson)
     if d['further']:
         cards+=''.join(link('/'+k+'/'+slug+'/',slug.replace('-',' ').capitalize()+' ↗') for slug in d['further'])
+    if d.get('support'):
+        rights+='<h2>Optional support</h2><p>'+esc(d['support'])+'</p>'+link('/support/','♡ Support '+d['name'])
     overview=f'<small>{esc(d["format"])} / {esc(d["subject"])}</small><h1>{esc(d["name"])}</h1><p class="lead">{esc(d["description"])}</p>'+resources+screenshot(d.get('screenshot'))+example+'<p>'+esc(d['requirements'])+'</p>'+start+'<h2>How it works</h2><p>'+esc(d['mechanism'])+'</p><h2>Workflows</h2><div class="grid">'+cards+'</div><h2>Keep your work</h2><p>'+esc(d['save'])+'</p><h2>Troubleshooting</h2><p>'+esc(d['trouble'])+'</p>'+link(faq,'Frequently asked questions →')+rights+more
     page(path,product+' guide — '+d['subject'],d['description'],overview)
     if 'faq' not in d:

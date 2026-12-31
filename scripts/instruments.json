@@ -76,7 +76,8 @@
       "height": 936,
       "alt": "Mantice’s browser interface with its preset list, FM depth slider and gold Aurora ribbons",
       "caption": "Amber Horizon in Mantice’s browser instrument."
-    }
+    },
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
   },
   "campana": {
     "name": "Campana",
@@ -147,7 +148,8 @@
       "height": 720,
       "alt": "Campana with the Tempio preset selected, a bell waveform and the Tone controls visible",
       "caption": "The Tempio preset in Campana’s Tone tab."
-    }
+    },
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
   },
   "maresono": {
     "name": "Maresono",
@@ -217,7 +219,8 @@
       "height": 910,
       "alt": "Maresono showing its wave visualizer, four sound worlds and the Intensity control",
       "caption": "Onda Lunga selected in Maresono."
-    }
+    },
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
   },
   "filigrana": {
     "name": "Filigrana",
@@ -284,7 +287,8 @@
       "height": 926,
       "alt": "Filigrana showing three coloured travellers on a bicycle drawing and the Sound panel",
       "caption": "Three voices follow paths in a built-in bicycle drawing."
-    }
+    },
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
   },
   "glorb": {
     "name": "GLORB",
@@ -349,7 +353,8 @@
       "height": 825,
       "alt": "GLORB with sound modes, a yellow waveform and its Generate, Visualize and Save controls",
       "caption": "GLORB’s generator interface with the yellow particles visualizer."
-    }
+    },
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
   },
   "mantice-vst3": {
     "name": "Mantice VST3",
