@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteHeader } from "./site-header";
 
 const site = "https://bassimatte.github.io";
 
@@ -38,14 +39,14 @@ export type Vst3Product = {
 
 const labels = {
   en: {
-    locale: "en_US", home: "/", homeLabel: "Matteo Bassi, home", languages: "Language selection",
+    locale: "en_US",
     skip: "Skip to content", navigation: "navigation", features: "Features", install: "Installation",
     download: "Download VST3", host: "VST3 host", light: "View Light theme", back: "Officina VST3 catalog",
     quit: "Quit your DAW, download the ZIP, and extract", copy: "Copy", to: "to",
     folder: "Create the folder if needed.", signing: "The bundle is signed ad hoc. macOS may display a security warning.",
   },
   it: {
-    locale: "it_IT", home: "/it/", homeLabel: "Matteo Bassi, pagina iniziale", languages: "Selezione lingua",
+    locale: "it_IT",
     skip: "Vai al contenuto", navigation: "Navigazione", features: "Funzionalità", install: "Installazione",
     download: "Scarica VST3", host: "Host VST3", light: "Vedi tema chiaro", back: "Catalogo Officina VST3",
     quit: "Chiudi la DAW, scarica il file ZIP ed estrai", copy: "Copia", to: "in",
@@ -119,21 +120,12 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
       <link rel="stylesheet" href="/mantice-vst3.css" precedence="default" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
       <a className="skip-link" href="#main">{ui.skip}</a>
-      <header className="site-header">
-        <a className="wordmark" href={ui.home} aria-label={ui.homeLabel}>
-          <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>
-        </a>
-        <nav aria-label={italian ? `${ui.navigation} ${name}` : `${name} ${ui.navigation}`}>
-          <a href="#features">{ui.features}</a>
-          <a href="#installation">{ui.install}</a>
-          <a href={officinaPaths[lang]}>Officina</a>
-        </nav>
-        <div className="language-switcher" aria-label={ui.languages}>
-          <a href={pages.en} hrefLang="en" lang="en" className={italian ? undefined : "active"} aria-current={italian ? undefined : "page"}>EN</a>
-          <i aria-hidden="true">/</i>
-          <a href={pages.it} hrefLang="it" lang="it" className={italian ? "active" : undefined} aria-current={italian ? "page" : undefined}>IT</a>
-        </div>
-      </header>
+      <SiteHeader italian={italian} path={pages.en} />
+      <nav className="page-section-nav" aria-label={italian ? `${ui.navigation} ${name}` : `${name} ${ui.navigation}`}>
+        <a href="#features">{ui.features}</a>
+        <a href="#installation">{ui.install}</a>
+        <a href={officinaPaths[lang]}>Officina</a>
+      </nav>
       <main id="main" data-portfolio-project={product.slug}>
         <section className="mantice-hero" id={`${product.slug}-vst3`} aria-labelledby={`${product.slug}-title`}>
           <div className="mantice-intro">

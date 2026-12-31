@@ -1,4 +1,4 @@
-const menu = document.querySelector('.home-mobile-menu');
+const menu = document.querySelector('.portfolio-mobile-menu, .home-mobile-menu');
 
 if (menu) {
   const summary = menu.querySelector('summary');

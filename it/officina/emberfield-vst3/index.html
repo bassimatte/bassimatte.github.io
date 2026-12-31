@@ -14,6 +14,7 @@
   <link rel="icon" type="image/png" href="/public/favicon-open-orbit.png">
   <link rel="stylesheet" href="/app/globals.css">
   <link rel="stylesheet" href="/public/mantice-vst3.css">
+  <link rel="stylesheet" href="/public/site-navigation.css">
   <link rel="preload" as="image" href="/public/officina/emberfield-vst3-dark.png" fetchpriority="high">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Matteo Bassi / bassimat">
@@ -31,6 +32,7 @@
   <meta name="twitter:image" content="https://bassimatte.github.io/public/officina/emberfield-vst3-dark.png">
   <meta name="twitter:image:alt" content="Emberfield VST3 in tema scuro, con lo spettrogramma in tempo reale e una curva di ritardo disegnata a mano">
   <script src="/public/analytics.js?rev=vst3-pages" defer></script>
+  <script src="/public/home-navigation.js?v=site-header" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -81,19 +83,44 @@
 <body>
   <div class="mantice-product" lang="it">
     <a class="skip-link" href="#main">Vai al contenuto</a>
-    <header class="site-header">
-      <a class="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale"><span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span></a>
-      <nav aria-label="Navigazione Emberfield VST3">
-        <a href="#features">Funzionalità</a>
-        <a href="#installation">Installazione</a>
-        <a href="/it/officina/">Officina</a>
+    <header class="site-header portfolio-header">
+      <a class="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale">
+        <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
+      </a>
+      <nav class="portfolio-desktop-nav" aria-label="Navigazione principale">
+        <a href="/it/#instruments">Strumenti</a>
+        <a href="/it/#officina">Officina · Plug-ins</a>
+        <a href="/guides/">Guide (EN)</a>
+        <a href="/it/#aliseo">Aliseo</a>
+        <a href="/it/#sound-studies">Suoni</a>
+        <a href="/it/#about">Chi sono</a>
+        <a href="/it/support/">Sostieni</a>
+        <a href="/it/#contact">Contatti</a>
       </nav>
+      <details class="portfolio-mobile-menu">
+        <summary>Menu <span aria-hidden="true"></span></summary>
+        <nav class="portfolio-mobile-nav" aria-label="Navigazione principale">
+          <a href="/it/#instruments">Strumenti</a>
+          <a href="/it/#officina">Officina · Plug-ins</a>
+          <a href="/guides/">Guide (EN)</a>
+          <a href="/it/#aliseo">Aliseo</a>
+          <a href="/it/#sound-studies">Suoni</a>
+          <a href="/it/#about">Chi sono</a>
+          <a href="/it/support/">Sostieni</a>
+          <a href="/it/#contact">Contatti</a>
+        </nav>
+      </details>
       <div class="language-switcher" aria-label="Selezione lingua">
-        <a href="/officina/emberfield-vst3/" hreflang="en" lang="en">EN</a>
+        <a href="/officina/emberfield-vst3/" hreflang="en" lang="en" aria-label="English">EN</a>
         <i aria-hidden="true">/</i>
-        <a href="/it/officina/emberfield-vst3/" hreflang="it" lang="it" class="active" aria-current="page">IT</a>
+        <a href="/it/officina/emberfield-vst3/" hreflang="it" lang="it" aria-label="Italiano" class="active" aria-current="page">IT</a>
       </div>
     </header>
+    <nav class="page-section-nav" aria-label="Navigazione Emberfield VST3">
+      <a href="#features">Funzionalità</a>
+      <a href="#installation">Installazione</a>
+      <a href="/it/officina/">Officina</a>
+    </nav>
     <main id="main" data-portfolio-project="emberfield">
       <section class="mantice-hero" id="emberfield-vst3" aria-labelledby="emberfield-title">
         <div class="mantice-intro">

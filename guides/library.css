@@ -10,21 +10,12 @@
   overflow-wrap: anywhere;
 }
 
-.guide-library .site-header,
 .guide-library footer,
 .guide-library main nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px 26px;
-}
-
-.guide-library .site-header {
-  justify-content: space-between;
-  padding: 18px 0;
-  background: transparent;
-  backdrop-filter: none;
-  font-family: var(--sans);
 }
 
 .guide-library footer {

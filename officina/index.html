@@ -14,6 +14,7 @@
   <link rel="icon" type="image/png" href="/public/favicon-open-orbit.png">
   <link rel="stylesheet" href="/app/globals.css">
   <link rel="stylesheet" href="/public/officina-catalog.css">
+  <link rel="stylesheet" href="/public/site-navigation.css">
   <link rel="preload" as="image" href="/public/officina/mantice-vst3.png?rev=playing">
   <link rel="preload" as="image" href="/public/officina/dirama-radura-dark.png">
   <meta property="og:type" content="website">
@@ -32,6 +33,7 @@
   <meta name="twitter:image" content="https://bassimatte.github.io/public/officina/mantice-vst3.png?rev=playing">
   <meta name="twitter:image:alt" content="MANTICE VST3 playing the Harmonic Lantern preset, with ribbons moving across the Aurora visualizer">
   <script src="/public/analytics.js" defer></script>
+  <script src="/public/home-navigation.js?v=site-header" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,18 +78,43 @@
 <body>
   <div class="officina-catalog" lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="Matteo Bassi, home"><span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span></a>
-      <nav aria-label="Officina navigation">
-        <a href="#vst3">VST3 plug-ins</a>
-        <a href="/#max-for-live">Max for Live</a>
+    <header class="site-header portfolio-header">
+      <a class="wordmark" href="/" aria-label="Matteo Bassi, home">
+        <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
+      </a>
+      <nav class="portfolio-desktop-nav" aria-label="Primary navigation">
+        <a href="/#instruments">Instruments</a>
+        <a href="/#officina">Officina · Plug-ins</a>
+        <a href="/guides/">Guides</a>
+        <a href="/#aliseo">Aliseo</a>
+        <a href="/#sound-studies">Sounds</a>
+        <a href="/#about">About</a>
+        <a href="/support/">Support</a>
+        <a href="/#contact">Contact</a>
       </nav>
+      <details class="portfolio-mobile-menu">
+        <summary>Menu <span aria-hidden="true"></span></summary>
+        <nav class="portfolio-mobile-nav" aria-label="Primary navigation">
+          <a href="/#instruments">Instruments</a>
+          <a href="/#officina">Officina · Plug-ins</a>
+          <a href="/guides/">Guides</a>
+          <a href="/#aliseo">Aliseo</a>
+          <a href="/#sound-studies">Sounds</a>
+          <a href="/#about">About</a>
+          <a href="/support/">Support</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+      </details>
       <div class="language-switcher" aria-label="Language selection">
-        <a href="/officina/" hreflang="en" lang="en" class="active" aria-current="page">EN</a>
+        <a href="/officina/" hreflang="en" lang="en" aria-label="English" class="active" aria-current="page">EN</a>
         <i aria-hidden="true">/</i>
-        <a href="/it/officina/" hreflang="it" lang="it">IT</a>
+        <a href="/it/officina/" hreflang="it" lang="it" aria-label="Italiano">IT</a>
       </div>
     </header>
+    <nav class="page-section-nav" aria-label="Officina navigation">
+      <a href="#vst3">VST3 plug-ins</a>
+      <a href="/#max-for-live">Max for Live</a>
+    </nav>
     <main id="main" class="officina-catalog-main">
       <div class="officina-catalog-intro">
         <div>

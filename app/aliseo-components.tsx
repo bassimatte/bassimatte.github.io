@@ -1,3 +1,5 @@
+import { SiteHeader } from "./site-header";
+
 const TESTFLIGHT_URL = "https://testflight.apple.com/join/K1fZXjpc";
 const ELEKTRONAUTS_URL = "https://www.elektronauts.com/t/beta-aliseo-an-ipad-sample-manager-and-project-backup-tool-for-digitakt-ii/255080";
 
@@ -72,7 +74,6 @@ function MeterPanel({ italian = false }: { italian?: boolean }) {
 
 export function AliseoPage({ italian = false }: { italian?: boolean }) {
   const home = italian ? "/it/" : "/";
-  const otherLanguage = italian ? "/aliseo/" : "/it/aliseo/";
   const directions = italian ? [
     ["Prepara", "Taglia, normalizza, sfuma, converti in mono, concatena o suddividi i campioni prima di inviarli allo strumento.", "MODIFICA · FORMA · CHOP"],
     ["Trasferisci", "Esplora File su iPad e la +Drive del Digitakt fianco a fianco. Trasferisci campioni, cartelle e selezioni con il trascinamento.", "FILE · TRASFERIMENTO · ORDINE"],
@@ -90,11 +91,13 @@ export function AliseoPage({ italian = false }: { italian?: boolean }) {
       <link rel="stylesheet" href="/aliseo.css" />
       <a className="skip-link" href="#main">{italian ? "Vai al contenuto" : "Skip to content"}</a>
       <div className="ambient ambient-one" aria-hidden="true" /><div className="ambient ambient-two" aria-hidden="true" />
-      <header className="site-header">
-        <a className="wordmark" href={home} aria-label="Matteo Bassi, home"><span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span></a>
-        <nav aria-label={italian ? "Navigazione principale" : "Primary navigation"}><a href="#workflow">{italian ? "Flusso" : "Workflow"}</a><a href="#details">{italian ? "Dettagli" : "Details"}</a><a href="#beta">Beta</a></nav>
-        <div className="language-switcher" aria-label={italian ? "Selezione lingua" : "Language selection"}>{italian ? <><a href={otherLanguage} lang="en">EN</a><i aria-hidden="true">/</i><a className="active" href="/it/aliseo/" lang="it" aria-current="page">IT</a></> : <><a className="active" href="/aliseo/" lang="en" aria-current="page">EN</a><i aria-hidden="true">/</i><a href={otherLanguage} lang="it">IT</a></>}</div>
-      </header>
+      <SiteHeader italian={italian} path="/aliseo/" />
+      <nav className="page-section-nav" aria-label={italian ? "Navigazione Aliseo" : "Aliseo navigation"}>
+        <a href="#workflow">{italian ? "Flusso" : "Workflow"}</a>
+        <a href="#details">{italian ? "Dettagli" : "Details"}</a>
+        <a href="#beta">Beta</a>
+        <a href="/guides/aliseo/" hrefLang="en">{italian ? "Guide in inglese" : "Guides & FAQ"}</a>
+      </nav>
       <main id="main">
         <section className="hero">
           <div className="hero-copy">

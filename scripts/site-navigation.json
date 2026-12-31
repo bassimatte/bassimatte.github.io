@@ -1,0 +1,22 @@
+{
+  "en": {
+    "#instruments": "Instruments",
+    "#officina": "Officina · Plug-ins",
+    "/guides/": "Guides",
+    "#aliseo": "Aliseo",
+    "#sound-studies": "Sounds",
+    "#about": "About",
+    "/support/": "Support",
+    "#contact": "Contact"
+  },
+  "it": {
+    "#instruments": "Strumenti",
+    "#officina": "Officina · Plug-ins",
+    "/guides/": "Guide (EN)",
+    "#aliseo": "Aliseo",
+    "#sound-studies": "Suoni",
+    "#about": "Chi sono",
+    "/it/support/": "Sostieni",
+    "#contact": "Contatti"
+  }
+}

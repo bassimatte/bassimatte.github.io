@@ -1,7 +1,7 @@
 import { SoundStudiesSection } from "./sound-studies-section";
 import { OfficinaSection } from "./officina-section";
 import { AliseoHomeSection } from "./aliseo-components";
-import { HomeHeader } from "./home-header";
+import { SiteHeader } from "./site-header";
 
 const projects = [
   {
@@ -245,7 +245,7 @@ export default function Home() {
       <div className="ambient ambient-one" aria-hidden="true" />
       <div className="ambient ambient-two" aria-hidden="true" />
 
-      <HomeHeader />
+      <SiteHeader />
 
       <main id="main">
         <section className="hero" id="top">

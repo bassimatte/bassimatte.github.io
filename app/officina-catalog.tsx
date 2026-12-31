@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { mantice } from "./mantice-vst3-page";
 import { dirama, emberfield, plateau } from "./officina-vst3-products";
 import { officinaPaths, vst3Paths } from "./vst3-product-page";
+import { SiteHeader } from "./site-header";
 
 const site = "https://bassimatte.github.io";
 const entries = [
@@ -29,7 +30,7 @@ const entries = [
 
 const copy = {
   en: {
-    locale: "en_US", home: "/", homeLabel: "Matteo Bassi, home", languages: "Language selection",
+    locale: "en_US", home: "/",
     title: "Officina — Free VST3 Plug-ins for Apple Silicon Mac",
     description: "Explore four free VST3 plug-ins by Matteo Bassi for Apple silicon Mac. Compare MANTICE, Dirama, Emberfield, and Plateau and find their downloads and installation guides.",
     heading: "Free VST3 plug‑ins for Mac",
@@ -39,7 +40,7 @@ const copy = {
     details: "Details & download", max: "Explore Max for Live", back: "Portfolio",
   },
   it: {
-    locale: "it_IT", home: "/it/", homeLabel: "Matteo Bassi, pagina iniziale", languages: "Selezione lingua",
+    locale: "it_IT", home: "/it/",
     title: "Officina — Plug-in VST3 gratuiti per Mac con Apple silicon",
     description: "Scopri quattro plug-in VST3 gratuiti di Matteo Bassi per Mac con Apple silicon. Confronta MANTICE, Dirama, Emberfield e Plateau, con download e istruzioni di installazione.",
     heading: "Plug‑in VST3 gratuiti per Mac",
@@ -88,20 +89,11 @@ export function OfficinaCatalog({ italian = false }: { italian?: boolean }) {
       <link rel="stylesheet" href="/officina-catalog.css" precedence="default" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
       <a className="skip-link" href="#main">{text.skip}</a>
-      <header className="site-header">
-        <a className="wordmark" href={text.home} aria-label={text.homeLabel}>
-          <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>
-        </a>
-        <nav aria-label={text.navigation}>
-          <a href="#vst3">{text.collection}</a>
-          <a href={maxForLive}>Max for Live</a>
-        </nav>
-        <div className="language-switcher" aria-label={text.languages}>
-          <a href={officinaPaths.en} hrefLang="en" lang="en" className={italian ? undefined : "active"} aria-current={italian ? undefined : "page"}>EN</a>
-          <i aria-hidden="true">/</i>
-          <a href={officinaPaths.it} hrefLang="it" lang="it" className={italian ? "active" : undefined} aria-current={italian ? "page" : undefined}>IT</a>
-        </div>
-      </header>
+      <SiteHeader italian={italian} path={officinaPaths.en} />
+      <nav className="page-section-nav" aria-label={text.navigation}>
+        <a href="#vst3">{text.collection}</a>
+        <a href={maxForLive}>Max for Live</a>
+      </nav>
       <main id="main" className="officina-catalog-main">
         <div className="officina-catalog-intro">
           <div>

@@ -14,7 +14,9 @@
   <link rel="alternate" hreflang="x-default" href="https://bassimatte.github.io/aliseo/">
   <link rel="icon" type="image/png" href="../../public/favicon-open-orbit.png">
   <link rel="stylesheet" href="/public/aliseo.css">
+  <link rel="stylesheet" href="/public/site-navigation.css">
   <script src="/public/analytics.js" defer></script>
+  <script src="/public/home-navigation.js?v=site-header" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bassimatte.github.io/it/aliseo/">
   <meta property="og:site_name" content="Matteo Bassi / bassimat">
@@ -41,11 +43,40 @@
 <body>
   <a class="skip-link" href="#main">Vai al contenuto</a>
   <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="wordmark" href="../index.html" aria-label="Matteo Bassi, home"><span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span></a>
-    <nav aria-label="Navigazione principale"><a href="#workflow">Flusso</a><a href="#details">Dettagli</a><a href="#beta">Beta</a><a href="/guides/aliseo/" hreflang="en">Guide in inglese</a></nav>
-    <div class="language-switcher" aria-label="Selezione lingua"><a href="../../aliseo/" lang="en">EN</a><i aria-hidden="true">/</i><a class="active" href="./" lang="it" aria-current="page">IT</a></div>
+  <header class="site-header portfolio-header">
+    <a class="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale">
+      <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
+    </a>
+    <nav class="portfolio-desktop-nav" aria-label="Navigazione principale">
+      <a href="/it/#instruments">Strumenti</a>
+      <a href="/it/#officina">Officina · Plug-ins</a>
+      <a href="/guides/">Guide (EN)</a>
+      <a href="/it/#aliseo">Aliseo</a>
+      <a href="/it/#sound-studies">Suoni</a>
+      <a href="/it/#about">Chi sono</a>
+      <a href="/it/support/">Sostieni</a>
+      <a href="/it/#contact">Contatti</a>
+    </nav>
+    <details class="portfolio-mobile-menu">
+      <summary>Menu <span aria-hidden="true"></span></summary>
+      <nav class="portfolio-mobile-nav" aria-label="Navigazione principale">
+        <a href="/it/#instruments">Strumenti</a>
+        <a href="/it/#officina">Officina · Plug-ins</a>
+        <a href="/guides/">Guide (EN)</a>
+        <a href="/it/#aliseo">Aliseo</a>
+        <a href="/it/#sound-studies">Suoni</a>
+        <a href="/it/#about">Chi sono</a>
+        <a href="/it/support/">Sostieni</a>
+        <a href="/it/#contact">Contatti</a>
+      </nav>
+    </details>
+    <div class="language-switcher" aria-label="Selezione lingua">
+      <a href="/aliseo/" hreflang="en" lang="en" aria-label="English">EN</a>
+      <i aria-hidden="true">/</i>
+      <a href="/it/aliseo/" hreflang="it" lang="it" aria-label="Italiano" class="active" aria-current="page">IT</a>
+    </div>
   </header>
+  <nav class="page-section-nav" aria-label="Navigazione Aliseo"><a href="#workflow">Flusso</a><a href="#details">Dettagli</a><a href="#beta">Beta</a><a href="/guides/aliseo/" hreflang="en">Guide in inglese</a></nav>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">

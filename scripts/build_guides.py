@@ -2,6 +2,7 @@
 import html,json,re,sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
+from site_header import SCRIPT, STYLESHEET, site_header
 
 root=Path(__file__).resolve().parents[1]
 base='https://bassimatte.github.io'
@@ -56,15 +57,16 @@ def page(path,title,description,content,kind='TechArticle',extra=None):
 <meta property="og:url" content="{url}"><meta property="og:type" content="website">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <link rel="stylesheet" href="/app/globals.css">
-<link rel="stylesheet" href="/guides/library.css?v=guide-screenshots">
+<link rel="stylesheet" href="/guides/library.css?v=site-header">
+{STYLESHEET}
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','&lt;')}</script>
-<script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script></head>
-<body><div class="guide-library">
-<header class="site-header">
-  <a class="wordmark" href="/" aria-label="Matteo Bassi, home"><span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span></a>
-  <a class="header-link" href="/guides/">Instrument guides</a>
-</header>
-<main>{content}</main><footer><a href="/">Matteo Bassi</a><a href="/officina/">Officina</a><a href="/support/">Support</a></footer></div></body></html>
+<script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
+{SCRIPT}</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{site_header(path)}
+<div class="guide-library">
+<main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/officina/">Officina</a><a href="/support/">Support</a></footer></div></body></html>
 ''')
 
 index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'
