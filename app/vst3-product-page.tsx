@@ -134,6 +134,7 @@ export function Vst3ProductPage({ product, italian = false }: { product: Vst3Pro
             <p className="mantice-lead">{copy.intro}</p>
             <div className="mantice-actions">
               <a className="button button-primary" href={product.download} download={product.download.startsWith("/") ? true : undefined}>{ui.download} <span aria-hidden="true">↓</span></a>
+              <a className="mantice-link" href={`/guides/${product.slug}-vst3/`} hrefLang="en">{italian ? "Guida (EN)" : "Guide"}</a>
               <a className="mantice-link" href="#installation">{ui.install} <span aria-hidden="true">↓</span></a>
             </div>
             <p className="mantice-spec">macOS {product.macos}+ · Apple silicon · {ui.host}</p>

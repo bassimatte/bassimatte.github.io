@@ -156,7 +156,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           <div className="officina-card-body">
             <div>
               <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
-              <h4 id="asteroidi-title"><a href="/officina/asteroidi/" hrefLang="en">Asteroidi 2.0<HomeIcon icon="out" /></a></h4>
+              <h4 id="asteroidi-title"><a href={`${catalog}asteroidi/`}>Asteroidi 2.0<HomeIcon icon="out" /></a></h4>
               <p className="officina-description">{italian ? "In Asteroidi i rimbalzi delle particelle diventano melodie e accordi. Scegli uno degli 86 preset e sposta un pianeta. Le traiettorie cambiano e con loro cambia il ritmo. Puoi salvare fino a 16 battute in una clip MIDI." : "In Asteroidi, bouncing particles play melodies and chords. Pick one of the 86 presets and move a planet. Listen to how the rhythm changes as the particles take different paths. You can capture up to 16 bars in a MIDI clip."}</p>
             </div>
             <div className="officina-downloads">
@@ -164,7 +164,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <div className="actions">
                 <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <HomeIcon icon="download" /></a>
                 <a className="button button-secondary" href="/guides/asteroidi/">{guideLabel}</a>
-                <a href="/officina/asteroidi/" hrefLang="en">{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
+                <a href={`${catalog}asteroidi/`}>{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
               </div>
             </div>
           </div>
@@ -177,7 +177,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           <div className="officina-card-body">
             <div>
               <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
-              <h4 id="genesi-title"><a href="/officina/genesi/" hrefLang="en">Genesi<HomeIcon icon="out" /></a></h4>
+              <h4 id="genesi-title"><a href={`${catalog}genesi/`}>Genesi<HomeIcon icon="out" /></a></h4>
               <p className="officina-description">{italian ? "Disegna una figura sulla griglia e scegli una scala. Mentre la figura cambia, quattro voci leggono le celle e le trasformano in note MIDI. Per ogni voce puoi scegliere la velocità e il percorso. All’avvio Genesi usa la regola Brian’s Brain." : "Draw a pattern on the grid and choose a scale. As the pattern changes, four voices read the cells and play MIDI notes. You decide how fast each voice moves and which path it takes. Genesi starts with a rule called Brian’s Brain."}</p>
             </div>
             <div className="officina-downloads">
@@ -185,7 +185,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <div className="actions">
                 <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <HomeIcon icon="download" /></a>
                 <a className="button button-secondary" href="/guides/genesi/">{guideLabel}</a>
-                <a href="/officina/genesi/" hrefLang="en">{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
+                <a href={`${catalog}genesi/`}>{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
               </div>
             </div>
           </div>
@@ -198,7 +198,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
           <div className="officina-card-body">
             <div>
               <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
-              <h4 id="anello-title"><a href="/officina/anello/" hrefLang="en">Anello<HomeIcon icon="out" /></a></h4>
+              <h4 id="anello-title"><a href={`${catalog}anello/`}>Anello<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
               <p className="officina-description">{italian ? "Tieni premuta una nota e sentirai un suono che sembra salire o scendere all’infinito. Anello crea quest’illusione con un oscillatore stereo Shepard–Risset. Puoi suonarlo via MIDI o lasciarlo suonare come un drone. Hai a disposizione sei preset." : "Hold a note and you’ll hear a tone that seems to rise or fall forever. Anello uses a stereo Shepard–Risset oscillator to create that illusion. You can play it via MIDI or let it run as a drone. It comes with six presets."}</p>
             </div>
@@ -207,7 +207,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <div className="actions">
                 <a className="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <HomeIcon icon="download" /></a>
                 <a className="button button-secondary" href="/guides/anello/">{guideLabel}</a>
-                <a href="/officina/anello/" hrefLang="en">{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
+                <a href={`${catalog}anello/`}>{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
               </div>
             </div>
           </div>

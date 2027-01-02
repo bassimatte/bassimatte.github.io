@@ -13,7 +13,7 @@ const english: Vst3Product["en"] = {
   description: "Download MANTICE VST3, a free ambient drone synthesizer by Matteo Bassi for Apple silicon Macs. Layer FM, subtractive, granular, and wavetable synthesis in your DAW.",
   alt: "MANTICE VST3 playing the Harmonic Lantern preset, with ribbons moving across the Aurora visualizer",
   subtitle: "Ambient drone synthesizer for macOS",
-  intro: "Build slowly evolving drones in your DAW. Blend independent layers of FM, subtractive, granular, and wavetable synthesis, then shape how the sound changes over time.",
+  intro: "MANTICE is a drone synth for your DAW. Hold one note and listen to the sound change. You can layer FM, subtractive, granular and wavetable sounds.",
   caption: "Harmonic Lantern playing in MANTICE with the Aurora visualizer.",
   features: [
     ["Layer different engines", "Combine four synthesis types. In a granular layer, search Freesound, preview CC0 recordings and import a sound without a personal API key."],
@@ -30,7 +30,7 @@ const english: Vst3Product["en"] = {
     { href: release, label: "ZIP checksum and third-party credits" },
   ],
   release: { href: release, label: "Release notes" },
-  guide: { href: `${releaseFiles}/vst3/README.md`, label: "VST3 user guide (English)" },
+  guide: { href: `${releaseFiles}/vst3/README.md`, label: "Technical reference" },
   related: { href: "/mantice/", label: "Play MANTICE in your browser" },
 };
 
@@ -39,7 +39,7 @@ const italianCopy: Vst3Product["it"] = {
   description: "Scarica MANTICE VST3, il sintetizzatore gratuito di Matteo Bassi per droni ambient su Mac con Apple silicon. Combina sintesi FM, sottrattiva, granulare e wavetable nella tua DAW.",
   alt: "MANTICE VST3 riproduce il preset Harmonic Lantern e i nastri scorrono nel visualizzatore Aurora",
   subtitle: "Sintetizzatore per droni ambient su macOS",
-  intro: "Crea droni in lenta evoluzione nella tua DAW. Combina livelli indipendenti di sintesi FM, sottrattiva, granulare e wavetable e modella il suono nel tempo.",
+  intro: "MANTICE è un sintetizzatore per creare droni nella tua DAW. Tieni premuta una nota e ascolta come cambia il suono. Puoi combinare sintesi FM, sottrattiva, granulare e wavetable.",
   caption: "Il preset Harmonic Lantern in riproduzione con il visualizzatore Aurora.",
   features: [
     ["Combina più motori", "Combina quattro tipi di sintesi. Da un livello granulare puoi cercare, ascoltare e importare registrazioni CC0 da Freesound senza una chiave API personale."],
@@ -56,7 +56,7 @@ const italianCopy: Vst3Product["it"] = {
     { href: release, label: "Checksum dello ZIP e crediti di terze parti" },
   ],
   release: { href: release, label: "Note di rilascio" },
-  guide: { href: `${releaseFiles}/vst3/README.md`, label: "Guida al VST3 (in inglese)" },
+  guide: { href: `${releaseFiles}/vst3/README.md`, label: "Riferimento tecnico (EN)" },
   related: { href: "/mantice/", label: "Suona MANTICE nel browser" },
 };
 

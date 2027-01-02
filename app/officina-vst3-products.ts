@@ -21,7 +21,7 @@ export const dirama: Vst3Product = {
     title: "Dirama VST3 — Free Layered Sample Instrument for macOS",
     description: "Download Dirama, a free VST3 instrument for Apple silicon Macs. Layer up to four acoustic recordings with five sound engines and play them from a MIDI track.",
     subtitle: "Layered sample instrument for macOS",
-    intro: "Layer up to four acoustic recordings and give each its own engine. Start with Radura, which blends kalimba, two wooden percussion sounds, and a forest stream.",
+    intro: "Dirama plays up to four recordings with one key. Try Radura. You’ll hear a kalimba, two wooden percussion sounds and a stream in the woods. You can change how each recording plays.",
     alt: "Dirama VST3 in the Graphite theme showing Radura’s four layers and the kalimba waveform",
     caption: "Radura’s four layers in the Graphite theme.",
     features: [
@@ -42,7 +42,7 @@ export const dirama: Vst3Product = {
     title: "Dirama VST3 — Strumento gratuito per campioni a livelli su macOS",
     description: "Scarica Dirama, uno strumento VST3 gratuito per Mac con Apple silicon. Sovrapponi fino a quattro registrazioni acustiche con cinque motori sonori e suonale da una traccia MIDI.",
     subtitle: "Strumento per campioni a livelli su macOS",
-    intro: "Sovrapponi fino a quattro registrazioni acustiche e assegna a ciascuna il suo motore. Parti da Radura, che unisce una kalimba, due percussioni in legno e un ruscello nel bosco.",
+    intro: "Con Dirama puoi suonare fino a quattro registrazioni con un solo tasto. Prova Radura. Sentirai una kalimba, due percussioni di legno e un ruscello nel bosco. Puoi scegliere come riprodurre ogni registrazione.",
     alt: "Dirama VST3 in tema Graphite, con i quattro livelli di Radura e la forma d’onda della kalimba",
     caption: "I quattro livelli di Radura in tema Graphite.",
     features: [
@@ -75,7 +75,7 @@ export const emberfield: Vst3Product = {
     title: "Emberfield VST3 — Free Stereo Spectral Delay for macOS",
     description: "Download Emberfield, a free stereo spectral delay VST3 effect for Apple silicon Macs. Draw delay and feedback curves by frequency, watch the spectrogram, and freeze the tail.",
     subtitle: "Stereo spectral delay for macOS",
-    intro: "Draw a delay curve to make the high notes of a chord echo before the bass. Shape how long each frequency repeats, follow the echoes in the spectrogram, and hold the tail with Freeze.",
+    intro: "Emberfield lets you set different delay times for high and low sounds. Play a chord and draw a curve so the high notes echo first. Press Freeze to keep the echoes going.",
     alt: "Emberfield VST3 in Dark showing the live spectrogram and a hand-drawn delay curve",
     caption: "Emberfield’s spectrogram and delay curve in Dark.",
     features: [
@@ -93,7 +93,7 @@ export const emberfield: Vst3Product = {
     title: "Emberfield VST3 — Delay spettrale stereo gratuito per macOS",
     description: "Scarica Emberfield, un delay spettrale stereo VST3 gratuito per Mac con Apple silicon. Disegna curve di ritardo e feedback per frequenza, segui lo spettrogramma e trattieni la coda.",
     subtitle: "Delay spettrale stereo per macOS",
-    intro: "Disegna una curva di ritardo per far risuonare gli acuti di un accordo prima delle note basse. Regola la durata delle ripetizioni per frequenza, seguile nello spettrogramma e trattieni la coda con Freeze.",
+    intro: "Con Emberfield puoi scegliere tempi di ritardo diversi per i suoni acuti e quelli bassi. Suona un accordo e disegna una curva per sentire prima l’eco delle note acute. Premi Freeze per far continuare gli echi.",
     alt: "Emberfield VST3 in tema scuro, con lo spettrogramma in tempo reale e una curva di ritardo disegnata a mano",
     caption: "Lo spettrogramma e la curva di ritardo di Emberfield in tema scuro.",
     features: [
@@ -123,7 +123,7 @@ export const plateau: Vst3Product = {
     title: "Plateau VST3 — Free Stereo Plate Reverb for macOS",
     description: "Download Plateau, a free stereo plate reverb VST3 for Apple silicon Macs. Explore five reverb algorithms, 62 presets, shimmer, and a decay graph.",
     subtitle: "Stereo plate reverb for macOS",
-    intro: "Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring, add shimmer, or hold the tail with Capture.",
+    intro: "Plateau is a stereo plate reverb. Play a snare hit and watch the graph to see how long the lows and highs ring out. Try one of 62 presets or choose from five reverb algorithms.",
     alt: "Plateau VST3 in Graphite showing estimated decay times across the frequency range",
     caption: "The frequency decay graph in Plateau’s Graphite theme.",
     features: [
@@ -145,7 +145,7 @@ export const plateau: Vst3Product = {
     title: "Plateau VST3 — Riverbero stereo a piastra gratuito per macOS",
     description: "Scarica Plateau, un riverbero stereo a piastra VST3 gratuito per Mac con Apple silicon. Include cinque algoritmi, 62 preset, shimmer e un grafico del decadimento.",
     subtitle: "Riverbero stereo a piastra per macOS",
-    intro: "Modella un riverbero stereo a piastra con cinque algoritmi e 62 preset. Usa il grafico per vedere quanto a lungo risuonano bassi e acuti, aggiungi lo shimmer o trattieni la coda con Capture.",
+    intro: "Plateau è un riverbero stereo a piastra. Suona un colpo di rullante e guarda sul grafico quanto durano i bassi e gli acuti. Puoi provare 62 preset e scegliere fra cinque algoritmi di riverbero.",
     alt: "Plateau VST3 in tema Graphite, con il grafico dei tempi di decadimento stimati per frequenza",
     caption: "Il grafico del decadimento per frequenza in tema Graphite.",
     features: [

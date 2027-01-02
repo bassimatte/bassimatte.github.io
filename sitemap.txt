@@ -37,8 +37,11 @@ https://bassimatte.github.io/glorb/ui-sound-generator/
 https://bassimatte.github.io/filigrana/documentation.html
 https://bassimatte.github.io/filigrana/licenses.html
 https://bassimatte.github.io/officina/asteroidi/
+https://bassimatte.github.io/it/officina/asteroidi/
 https://bassimatte.github.io/officina/genesi/
+https://bassimatte.github.io/it/officina/genesi/
 https://bassimatte.github.io/officina/anello/
+https://bassimatte.github.io/it/officina/anello/
 https://bassimatte.github.io/guides/
 https://bassimatte.github.io/guides/mantice/ambient-drone-generator/
 https://bassimatte.github.io/guides/mantice/meditation-drone/
