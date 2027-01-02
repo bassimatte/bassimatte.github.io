@@ -41,6 +41,13 @@ export function AliseoHomeSection({ italian = false }: { italian?: boolean }) {
             <a className="aliseo-home-link" href={href} data-aliseo-action="discover">{italian ? "Scopri Aliseo" : "Discover Aliseo"} <span aria-hidden="true">→</span></a>
           </div>
         </div>
+        <p className="project-description">
+          {italian ? "Esplora anche il " : "Also explore the "}
+          <a href="https://bassimatte.github.io/digitakt-mod-index/">Digitakt Mod Index</a>
+          {italian
+            ? ", il mio catalogo indipendente di firmware modificati per Elektron Digitakt e Digitakt II, compatibilità del sistema operativo e test su hardware."
+            : ", my independent directory of Elektron Digitakt and Digitakt II firmware mods, OS compatibility and hardware test reports."}
+        </p>
       </section>
     </>
   );

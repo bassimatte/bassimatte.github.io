@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="/app/globals.css?v=portfolio-layout">
   <link rel="stylesheet" href="/public/aliseo-home.css">
   <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
+  <link rel="stylesheet" href="/public/homepage.css">
+  <script src="/public/homepage.js" defer></script>
   <script src="/public/analytics.js" defer></script>
   <script src="/public/home-navigation.js?v=site-header" defer></script>
   <script src="/public/samples.js" defer></script>
@@ -25,14 +27,14 @@
   <meta property="og:url" content="https://bassimatte.github.io/">
   <meta property="og:site_name" content="Matteo Bassi / bassimat">
   <meta property="og:title" content="Matteo Bassi — Generative Instruments &amp; Sound Transformation">
-  <meta property="og:description" content="Generative instruments and experimental sound transformation—following the unexpected.">
+  <meta property="og:description" content="I build generative instruments and experiment with ways to transform sound. I like to follow the unexpected.">
   <meta property="og:image" content="https://bassimatte.github.io/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Matteo Bassi — Generative Instruments and Sound Transformation">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Matteo Bassi — Generative Instruments &amp; Sound Transformation">
-  <meta name="twitter:description" content="Generative instruments and experimental sound transformation—following the unexpected.">
+  <meta name="twitter:description" content="I build generative instruments and experiment with ways to transform sound. I like to follow the unexpected.">
   <meta name="twitter:image" content="https://bassimatte.github.io/og.png">
   <script type="application/ld+json">
   {
@@ -77,7 +79,7 @@
       {
         "@type": "SoftwareApplication",
         "name": "Maresono",
-        "description": "A free browser instrument that turns the sound of handcrafted ocean drums into ever-changing waves. Listen without a loop or export up to two hours of stereo WAV audio.",
+        "description": "Maresono uses recordings of handmade ocean drums to generate waves that never settle into a loop. You can export up to two hours of audio.",
         "url": "https://bassimatte.github.io/maresono/",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Web browser",
@@ -142,308 +144,336 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span>Independent sound maker · Italy</p>
         <h1>Matteo Bassi<span>make sound from nothing.</span></h1>
-        <p class="hero-intro">Generative instruments and experimental sound transformation—following the unexpected.</p>
+        <p class="hero-intro">I build generative instruments and experiment with ways to transform sound. I like to follow the unexpected.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#instruments">Browser Instruments <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="#officina">VST3 &amp; Max for Live <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="#listen">Listen <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#instruments">Browser Instruments <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a>
+          <a class="button button-secondary" href="#officina">VST3 &amp; Max for Live <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a>
+          <a class="button button-secondary" href="#listen">Listen <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a>
         </div>
       </div>
-      <div class="hero-signal" aria-hidden="true">
-        <div class="signal-label signal-label-left">INPUT / CURIOSITY</div>
-        <div class="hero-constellation">
-          <div class="constellation-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="constellation-grains"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
-        <div class="signal-label signal-label-right">OUTPUT / WONDER</div>
-      </div>
-      <div class="project-index" aria-label="Featured projects">
-        <span>FIVE INSTRUMENTS</span>
-        <ol><li><a href="#mantice"><b>01</b> Mantice</a></li><li><a href="#glorb"><b>02</b> Glorb</a></li><li><a href="#campana"><b>03</b> Campana</a></li><li><a href="#maresono"><b>04</b> Maresono</a></li><li><a href="#filigrana"><b>05</b> Filigrana</a></li></ol>
+      <div class="aurora">
+        <canvas data-art="field" aria-hidden="true"></canvas>
+        <button type="button" class="motion" hidden="" aria-label="Pause motion"><i></i><i></i></button>
       </div>
     </section>
 
     <section class="projects-section" id="instruments">
-      <div class="section-heading">
-        <p class="section-number">01 — INSTRUMENTS</p>
-        <h2>Browser Instruments</h2>
-        <p>Each instrument begins with a different question. All five are free and ready to play in your browser.</p>
+      <div class="chapter">
+        <span>01 /</span>
+        <h2 id="instruments-title">Browser Instruments</h2>
+        <p>You can play all five for free, right here in your browser.</p>
       </div>
       <div class="projects-grid">
-        <article class="project-card project-orange" id="mantice">
-          <a class="project-media" href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer" aria-label="Open Mantice">
-            <div class="project-art art-mantice" aria-hidden="true">
-              <span class="art-number">01 / 05</span>
-              <div class="mantice-waves"><span></span><span></span><span></span><span></span></div>
-              <div class="mantice-spectrum"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="art-caption">DRONE / CONTINUUM</span>
-            </div>
+        <article class="project-card instrument" id="mantice">
+          <a class="cover" href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer" aria-label="Open Mantice">
+            <canvas data-art="mantice" aria-hidden="true"></canvas>
+            <span>01 / 05</span>
+            <small>DRONE / CONTINUUM</small>
           </a>
-          <div class="project-body">
-            <div class="project-title-row"><span class="project-number">01</span><div><h3><a href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer">Mantice</a></h3><p class="project-kicker">The breath behind the drone</p></div></div>
-            <p class="project-description">A deep ambient instrument for building slowly evolving drones with FM, subtractive, granular and wavetable synthesis. Also available as a VST3 plug-in for Apple Silicon Macs running macOS 14 or later.</p>
-            <ul class="tag-list" aria-label="Mantice qualities"><li>Ambient</li><li>Spatial</li><li>Evolving</li></ul>
-            <div class="project-links"><button class="sample-link" type="button" data-sample-project="mantice" data-samples="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3" data-sample-names="expanding_drone" data-sample-gains-db="0" aria-label="Play Mantice sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Sample</button><a href="/guides/mantice/" hreflang="en">Guide</a><a href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer">Play online <span aria-hidden="true">↗</span></a><a href="#mantice-vst3">Download VST3 <span aria-hidden="true">↓</span></a><a href="https://github.com/bassimatte/mantice" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+          <div class="instrument-copy">
+            <div class="instrument-name"><h3><a href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer">Mantice</a></h3><a href="#mantice-vst3" aria-label="Download MANTICE VST3">VST3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a></div>
+            <p>Mantice is a drone synth. Try the Amber Horizon preset and listen to how the sound brightens and fades.</p>
+            <div class="actions">
+              <a href="https://bassimatte.github.io/mantice/" target="_blank" rel="noreferrer">Play online <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
+              <button class="sample-link" type="button" data-sample-project="mantice" data-samples="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3" data-sample-names="expanding_drone" data-sample-gains-db="0" aria-label="Play Mantice sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Listen</button>
+              <a href="/guides/mantice/" hreflang="en">Guide</a>
+              <a class="source" href="https://github.com/bassimatte/mantice" target="_blank" rel="noreferrer" title="View source" aria-label="View source · Mantice">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5l-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg>
+              </a>
+            </div>
           </div>
         </article>
-
-        <article class="project-card project-cyan" id="glorb">
-          <a class="project-media" href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer" aria-label="Open Glorb">
-            <div class="project-art art-glorb" aria-hidden="true">
-              <span class="art-number">02 / 05</span>
-              <div class="glorb-orbits"><span></span><span></span></div>
-              <div class="glorb-core"></div>
-              <div class="glorb-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="art-caption">PROCEDURE / EMERGENCE</span>
-            </div>
+        <article class="project-card instrument" id="glorb">
+          <a class="cover" href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer" aria-label="Open Glorb">
+            <canvas data-art="glorb" aria-hidden="true"></canvas>
+            <span>02 / 05</span>
+            <small>PROCEDURE / EMERGENCE</small>
           </a>
-          <div class="project-body">
-            <div class="project-title-row"><span class="project-number">02</span><div><h3><a href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer">Glorb</a></h3><p class="project-kicker">No samples. No loops. Just math.</p></div></div>
-            <p class="project-description">An organic sound generator that turns algorithms into strange, tactile audio—from insects and weather to sci-fi, foley and glitch.</p>
-            <ul class="tag-list" aria-label="Glorb qualities"><li>Generative</li><li>Organic</li><li>Playful</li></ul>
-            <div class="project-links"><button class="sample-link" type="button" data-sample-project="glorb" data-samples="https://cdn.freesound.org/previews/855/855481_15636277-hq.mp3|https://cdn.freesound.org/previews/855/855564_15636277-hq.mp3" data-sample-names="ui|insects" data-sample-gains-db="-1.5|-8.4" aria-label="Play Glorb sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Sample</button><a href="/guides/glorb/" hreflang="en">Guide</a><a href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer">Play online <span aria-hidden="true">↗</span></a><a href="https://github.com/bassimatte/glorb" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+          <div class="instrument-copy">
+            <div class="instrument-name"><h3><a href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer">Glorb</a></h3></div>
+            <p>Glorb makes everything from insect sounds to the bleeps of an old video game. It synthesises each sound from scratch.</p>
+            <div class="actions">
+              <a href="https://bassimatte.github.io/glorb/" target="_blank" rel="noreferrer">Play online <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
+              <button class="sample-link" type="button" data-sample-project="glorb" data-samples="https://cdn.freesound.org/previews/855/855481_15636277-hq.mp3|https://cdn.freesound.org/previews/855/855564_15636277-hq.mp3" data-sample-names="ui|insects" data-sample-gains-db="-1.5|-8.4" aria-label="Play Glorb sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Listen</button>
+              <a href="/guides/glorb/" hreflang="en">Guide</a>
+              <a class="source" href="https://github.com/bassimatte/glorb" target="_blank" rel="noreferrer" title="View source" aria-label="View source · Glorb">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5l-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg>
+              </a>
+            </div>
           </div>
         </article>
-
-        <article class="project-card project-gold" id="campana">
-          <a class="project-media" href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer" aria-label="Open Campana">
-            <div class="project-art art-campana" aria-hidden="true">
-              <span class="art-number">03 / 05</span>
-              <div class="campana-bell">
-                <div class="campana-strike"></div>
-                <div class="campana-rings"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-                <div class="campana-core"></div>
-              </div>
-              <span class="art-caption">STRIKE / DECAY</span>
-            </div>
+        <article class="project-card instrument" id="campana">
+          <a class="cover" href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer" aria-label="Open Campana">
+            <canvas data-art="campana" aria-hidden="true"></canvas>
+            <span>03 / 05</span>
+            <small>STRIKE / DECAY</small>
           </a>
-          <div class="project-body">
-            <div class="project-title-row"><span class="project-number">03</span><div><h3><a href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer">Campana</a></h3><p class="project-kicker">An infinite field of bells</p></div></div>
-            <p class="project-description">A focused generative bell instrument for resonant, meditative patterns—somewhere between a struck object and an imagined place.</p>
-            <ul class="tag-list" aria-label="Campana qualities"><li>Bells</li><li>Resonance</li><li>Infinite</li></ul>
-            <div class="project-links"><button class="sample-link" type="button" data-sample-project="campana" data-samples="https://cdn.freesound.org/previews/855/855554_15636277-hq.mp3" data-sample-names="aurora" data-sample-gains-db="-2.1" aria-label="Play Campana sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Sample</button><a href="/guides/campana/" hreflang="en">Guide</a><a href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer">Play online <span aria-hidden="true">↗</span></a><a href="https://github.com/bassimatte/campana" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+          <div class="instrument-copy">
+            <div class="instrument-name"><h3><a href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer">Campana</a></h3></div>
+            <p>How long should a bell ring before the next one sounds? Try bringing the strikes closer together until you hear a chord.</p>
+            <div class="actions">
+              <a href="https://bassimatte.github.io/campana/" target="_blank" rel="noreferrer">Play online <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
+              <button class="sample-link" type="button" data-sample-project="campana" data-samples="https://cdn.freesound.org/previews/855/855554_15636277-hq.mp3" data-sample-names="aurora" data-sample-gains-db="-2.1" aria-label="Play Campana sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Listen</button>
+              <a href="/guides/campana/" hreflang="en">Guide</a>
+              <a class="source" href="https://github.com/bassimatte/campana" target="_blank" rel="noreferrer" title="View source" aria-label="View source · Campana">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5l-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg>
+              </a>
+            </div>
           </div>
         </article>
-
-        <article class="project-card project-teal" id="maresono">
-          <a class="project-media" href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer" aria-label="Open Maresono">
-            <div class="project-art art-maresono" aria-hidden="true">
-              <span class="art-number">04 / 05</span>
-              <div class="maresono-horizon"></div>
-              <div class="maresono-waves"><span></span><span></span><span></span><span></span><span></span></div>
-              <span class="art-caption">SPECTRUM / TIDE</span>
-            </div>
+        <article class="project-card instrument" id="maresono">
+          <a class="cover" href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer" aria-label="Open Maresono">
+            <canvas data-art="maresono" aria-hidden="true"></canvas>
+            <span>04 / 05</span>
+            <small>SPECTRUM / TIDE</small>
           </a>
-          <div class="project-body">
-            <div class="project-title-row"><span class="project-number">04</span><div><h3><a href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer">Maresono</a></h3><p class="project-kicker">The sound of the sea</p></div></div>
-            <p class="project-description">A free browser instrument that turns the sound of handcrafted ocean drums into ever-changing waves. Listen without a loop or export up to two hours of stereo WAV audio.</p>
-            <ul class="tag-list" aria-label="Maresono qualities"><li>Ocean</li><li>Spectral</li><li>Infinite</li></ul>
-            <div class="project-links"><button class="sample-link" type="button" data-sample-project="maresono" data-samples="/public/audio/maresono-onda-lunga-sample.mp3" data-sample-names="onda_lunga" data-sample-gains-db="0" aria-label="Play Maresono sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Sample</button><a href="/guides/maresono/" hreflang="en">Guide</a><a href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer">Play online <span aria-hidden="true">↗</span></a><a href="https://github.com/bassimatte/maresono" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+          <div class="instrument-copy">
+            <div class="instrument-name"><h3><a href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer">Maresono</a></h3></div>
+            <p>Maresono uses recordings of handmade ocean drums to generate waves that never settle into a loop. You can export up to two hours of audio.</p>
+            <div class="actions">
+              <a href="https://bassimatte.github.io/maresono/" target="_blank" rel="noreferrer">Play online <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
+              <button class="sample-link" type="button" data-sample-project="maresono" data-samples="/public/audio/maresono-onda-lunga-sample.mp3" data-sample-names="onda_lunga" data-sample-gains-db="0" aria-label="Play Maresono sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Listen</button>
+              <a href="/guides/maresono/" hreflang="en">Guide</a>
+              <a class="source" href="https://github.com/bassimatte/maresono" target="_blank" rel="noreferrer" title="View source" aria-label="View source · Maresono">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5l-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg>
+              </a>
+            </div>
           </div>
         </article>
-        <article class="project-card project-sage project-featured" id="filigrana">
-          <a class="project-media" href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer" aria-label="Open Filigrana"><div class="project-art art-filigrana" aria-hidden="true"><span class="art-number">05 / 05</span><div class="filigrana-paths"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="filigrana-travellers"><i class="traveller-one"></i><i class="traveller-two"></i><i class="traveller-three"></i></div><span class="art-caption">INK / PATH / MELODY</span></div></a>
-          <div class="project-body">
-            <div class="project-title-row"><span class="project-number">05</span><div><h3><a href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer">Filigrana</a></h3><p class="project-kicker">Turn drawings into music</p></div></div>
-            <p class="project-description">A browser instrument that follows the ink in a drawing and sends three independent travellers along its paths, weaving gentle generative melodies.</p>
-            <ul class="tag-list" aria-label="Filigrana qualities"><li>Drawing</li><li>Generative</li><li>Three voices</li></ul>
-            <div class="project-links"><button class="sample-link" type="button" data-sample-project="filigrana" data-samples="/public/audio/filigrana-sample.mp3" data-sample-names="calm_trio" data-sample-gains-db="0" aria-label="Sample Filigrana" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Sample</button><a href="/guides/filigrana/" hreflang="en">Guide</a><a href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer">Play online <span aria-hidden="true">↗</span></a><a href="https://github.com/bassimatte/filigrana" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+        <article class="project-card instrument" id="filigrana">
+          <a class="cover" href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer" aria-label="Open Filigrana">
+            <canvas data-art="filigrana" aria-hidden="true"></canvas>
+            <span>05 / 05</span>
+            <small>INK / PATH / MELODY</small>
+          </a>
+          <div class="instrument-copy">
+            <div class="instrument-name"><h3><a href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer">Filigrana</a></h3></div>
+            <p>Three voices trace the lines of a drawing. Move one voice to a different starting point and listen to how the melody changes.</p>
+            <div class="actions">
+              <a href="https://bassimatte.github.io/filigrana/" target="_blank" rel="noreferrer">Play online <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
+              <button class="sample-link" type="button" data-sample-project="filigrana" data-samples="/public/audio/filigrana-sample.mp3" data-sample-names="calm_trio" data-sample-gains-db="0" aria-label="Play Filigrana sample" aria-pressed="false"><span class="sample-icon" aria-hidden="true">▶</span> Listen</button>
+              <a href="/guides/filigrana/" hreflang="en">Guide</a>
+              <a class="source" href="https://github.com/bassimatte/filigrana" target="_blank" rel="noreferrer" title="View source" aria-label="View source · Filigrana">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5l-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg>
+              </a>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
     <section class="officina-section" id="officina" aria-labelledby="officina-title">
-      <div class="section-heading officina-heading">
-        <p class="section-number">02 — AUDIO &amp; MIDI</p>
-        <div>
-          <h2 id="officina-title">VST3 &amp; Max for Live</h2>
-          <p class="officina-subtitle">Instruments, MIDI generators, and audio effects.</p>
-        </div>
+      <div class="chapter">
+        <span>02 /</span>
+        <h2 id="officina-title">VST3 &amp; Max for Live</h2>
         <nav class="officina-formats" aria-label="Available formats">
-          <a href="#vst3">VST3 Plug-ins <span aria-hidden="true">↓</span></a>
-          <a href="#max-for-live">Max for Live Devices <span aria-hidden="true">↓</span></a>
-          <a href="/officina/">Browse VST3 catalog <span aria-hidden="true">↗</span></a>
+          <a href="#vst3">VST3 Plug-ins <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a>
+          <a href="#max-for-live">Max for Live Devices <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"></path></svg></a>
+          <a href="/officina/">Browse VST3 catalog <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a>
         </nav>
       </div>
       <section class="officina-format" id="vst3" aria-labelledby="vst3-title">
         <h3 id="vst3-title">VST3 Plug-ins</h3>
-        <article class="officina-card" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
-          <a class="officina-preview" href="/public/officina/mantice-vst3.png?rev=playing">
-            <img class="officina-screenshot" src="/public/officina/mantice-vst3.png?rev=playing" width="2400" height="1440" loading="lazy" decoding="async" alt="MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active" />
+        <article class="officina-card device" id="mantice-vst3" aria-labelledby="mantice-vst3-title">
+          <a class="zoom" href="/public/officina/mantice-vst3.png?rev=playing" aria-label="Enlarge MANTICE">
+            <img class="officina-screenshot" src="/public/officina/mantice-vst3.png?rev=playing" width="2400" height="1440" loading="lazy" decoding="async" alt="MANTICE VST3 playing the Harmonic Lantern preset with the Aurora visualizer active">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
           </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">Instrument</p>
-              <h4 id="mantice-vst3-title"><a href="/officina/mantice-vst3/">MANTICE ↗</a></h4>
+              <h4 id="mantice-vst3-title"><a href="/officina/mantice-vst3/">MANTICE<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-byline">by bassimat</p>
               <p class="officina-description">Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">macOS 14+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.5.0/MANTICE-VST3-1.5.0-macOS-arm64.zip">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/mantice-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your DAW, unzip the download, and copy MANTICE.vst3 to <code>~/Library/Audio/Plug-Ins/VST3/</code>.</p>
-                    <p>Reopen your DAW, rescan VST3 plug-ins, and add MANTICE to a MIDI track. Choose a preset and use MIDI mode to play it with a note, or Transport mode to start it with your DAW’s playback.</p>
-                  </div>
-                </details>
+              <div class="actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/mantice-vst3/releases/download/v1.5.0/MANTICE-VST3-1.5.0-macOS-arm64.zip">Download VST3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/mantice-vst3/">Guide</a>
+                <a href="/officina/mantice-vst3/">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
               <p class="officina-note">1.5.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
               <p class="officina-note"><a href="https://github.com/bassimatte/mantice-vst3/releases/tag/v1.5.0">Release notes, licenses, and SHA-256 ↗</a></p>
             </div>
+            <details class="install">
+              <summary class="button button-secondary">Install &amp; controls</summary>
+              <div>
+                <p>Quit your DAW, unzip the download, and copy MANTICE.vst3 to <code>~/Library/Audio/Plug-Ins/VST3/</code>.</p>
+                <p>Reopen your DAW, rescan VST3 plug-ins, and add MANTICE to a MIDI track. Choose a preset and use MIDI mode to play it with a note, or Transport mode to start it with your DAW’s playback.</p>
+              </div>
+            </details>
           </div>
         </article>
-        <article class="officina-card" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
-          <a class="officina-preview" href="/public/officina/dirama-radura-dark.png">
-            <img class="officina-screenshot" src="/public/officina/dirama-radura-dark.png" width="1600" height="1160" loading="lazy" decoding="async" alt="Dirama in Graphite showing Radura’s four layers and the kalimba waveform" />
+        <article class="officina-card device" id="dirama-vst3" aria-labelledby="dirama-vst3-title">
+          <a class="zoom" href="/public/officina/dirama-radura-dark.png" aria-label="Enlarge Dirama">
+            <img class="officina-screenshot" src="/public/officina/dirama-radura-dark.png" width="1600" height="1160" loading="lazy" decoding="async" alt="Dirama in Graphite showing Radura’s four layers and the kalimba waveform">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
           </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">Instrument</p>
-              <h4 id="dirama-vst3-title"><a href="/officina/dirama-vst3/">Dirama ↗</a></h4>
+              <h4 id="dirama-vst3-title"><a href="/officina/dirama-vst3/">Dirama<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-byline">by bassimat</p>
               <p class="officina-description">Layer up to four recordings and choose a different engine for each. Start with Radura, one of five new Signature presets. It layers a kalimba with two wooden percussion sounds and a forest stream. Explore five engines and 25 acoustic recordings.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Dirama-0.9.86-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/dirama-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder press ⇧⌘G and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Create the folder if needed. If you already have Dirama, replace the existing plug-in where it is installed. Otherwise, copy Dirama.vst3 into this folder.</p>
-                    <p>Reopen your host and rescan VST3 plug-ins. In Ableton Live, drag Dirama onto a MIDI track and play a note to hear Radura. Search for Signature in Presets to try all five new sounds. Switch themes under Menu → Appearance.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/dirama-radura-light.png">View Light theme ↗</a> · <a href="/public/officina/dirama-license-v1.1.txt">License ↗</a></p>
-                  </div>
-                </details>
+              <div class="actions">
+                <a class="button button-primary" href="/public/officina/Dirama-0.9.86-macOS-arm64.zip" download="">Download VST3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/dirama-vst3/">Guide</a>
+                <a href="/officina/dirama-vst3/">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
               <p class="officina-note">0.9.86 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
             </div>
+            <details class="install">
+              <summary class="button button-secondary">Install &amp; controls</summary>
+              <div>
+                <p>Quit your host and unzip the download. In Finder press ⇧⌘G and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Create the folder if needed. If you already have Dirama, replace the existing plug-in where it is installed. Otherwise, copy Dirama.vst3 into this folder.</p>
+                <p>Reopen your host and rescan VST3 plug-ins. In Ableton Live, drag Dirama onto a MIDI track and play a note to hear Radura. Search for Signature in Presets to try all five new sounds. Switch themes under Menu → Appearance.</p>
+                <p>Free to use, including for professional creative work.</p>
+                <p><a href="/public/officina/dirama-radura-light.png">View Light theme ↗</a> · <a href="/public/officina/dirama-license-v1.1.txt">License ↗</a></p>
+              </div>
+            </details>
           </div>
         </article>
-        <article class="officina-card" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
-          <a class="officina-preview" href="/public/officina/emberfield-vst3-dark.png">
-            <img class="officina-screenshot" src="/public/officina/emberfield-vst3-dark.png" width="2160" height="1328" loading="lazy" decoding="async" alt="Emberfield VST3 in Dark with a live spectrogram and a hand-drawn delay curve" />
+        <article class="officina-card device" id="emberfield-vst3" aria-labelledby="emberfield-vst3-title">
+          <a class="zoom" href="/public/officina/emberfield-vst3-dark.png" aria-label="Enlarge Emberfield">
+            <img class="officina-screenshot" src="/public/officina/emberfield-vst3-dark.png" width="2160" height="1328" loading="lazy" decoding="async" alt="Emberfield VST3 in Dark with a live spectrogram and a hand-drawn delay curve">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
           </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">Audio effect</p>
-              <h4 id="emberfield-vst3-title"><a href="/officina/emberfield-vst3/">Emberfield ↗</a></h4>
+              <h4 id="emberfield-vst3-title"><a href="/officina/emberfield-vst3/">Emberfield<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-byline">by bassimat</p>
               <p class="officina-description">Draw a curve to make the high notes of a chord echo before the bass. Shape feedback by frequency, watch the repeats in the spectrogram and press Freeze to hold the tail. Includes 16 presets and 10 more in Originals.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Emberfield-1.0.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/emberfield-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Emberfield.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
-                    <p>Load Copper Trails on a piano track. Draw on Delay or Feedback, then right-drag to erase. Click the sun or moon to switch themes.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/emberfield-vst3-light.png">View Light theme ↗</a> · <a href="/public/officina/emberfield-license.txt">License ↗</a></p>
-                  </div>
-                </details>
+              <div class="actions">
+                <a class="button button-primary" href="/public/officina/Emberfield-1.0.0-macOS-arm64.zip" download="">Download VST3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/emberfield-vst3/">Guide</a>
+                <a href="/officina/emberfield-vst3/">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
               <p class="officina-note">1.0.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
             </div>
+            <details class="install">
+              <summary class="button button-secondary">Install &amp; controls</summary>
+              <div>
+                <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Emberfield.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
+                <p>Load Copper Trails on a piano track. Draw on Delay or Feedback, then right-drag to erase. Click the sun or moon to switch themes.</p>
+                <p>Free to use, including for professional creative work.</p>
+                <p><a href="/public/officina/emberfield-vst3-light.png">View Light theme ↗</a> · <a href="/public/officina/emberfield-license.txt">License ↗</a></p>
+              </div>
+            </details>
           </div>
         </article>
-        <article class="officina-card" id="plateau" aria-labelledby="plateau-vst3-title">
-          <a class="officina-preview" href="/public/officina/plateau-vst3-dark.png">
+        <article class="officina-card device" id="plateau" aria-labelledby="plateau-vst3-title">
+          <a class="zoom" href="/public/officina/plateau-vst3-dark.png" aria-label="Enlarge Plateau">
             <img class="officina-screenshot" src="/public/officina/plateau-vst3-dark.png" width="2176" height="776" loading="lazy" decoding="async" alt="Plateau VST3 in Graphite showing estimated decay times by frequency">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
           </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">Audio effect</p>
-              <h4 id="plateau-vst3-title"><a href="/officina/plateau-vst3/">Plateau ↗</a></h4>
+              <h4 id="plateau-vst3-title"><a href="/officina/plateau-vst3/">Plateau<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-byline">by bassimat</p>
               <p class="officina-description">Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">macOS 13+ · Apple silicon · VST3 host</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="/public/officina/Plateau-1.3.0-macOS-arm64.zip" download="">Download VST3 <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/plateau-vst3/">Guide <span aria-hidden="true">→</span></a>
-                <details class="officina-guide">
-                  <summary class="button button-secondary">Install &amp; controls <span aria-hidden="true"></span></summary>
-                  <div>
-                    <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Plateau.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
-                    <p>Start with Classic / M4L on an audio track. Set Wet for the reverb level and Decay for the tail length. Choose Silk and open Tone to adjust bass and treble decay separately.</p>
-                    <p>Free to use, including for professional creative work.</p>
-                    <p><a href="/public/officina/plateau-vst3-light.png">View Light theme ↗</a></p>
-                  </div>
-                </details>
+              <div class="actions">
+                <a class="button button-primary" href="/public/officina/Plateau-1.3.0-macOS-arm64.zip" download="">Download VST3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/plateau-vst3/">Guide</a>
+                <a href="/officina/plateau-vst3/">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
               <p class="officina-note">1.3.0 · ZIP · Ad-hoc signed. macOS may block this unnotarized plug-in.</p>
               <p class="officina-note"><a href="/public/officina/Plateau-1.3.0-source.zip" download="">Source and licenses ↓</a> · <a href="/public/officina/Plateau-1.3.0-SHA256.txt">SHA-256</a></p>
             </div>
+            <details class="install">
+              <summary class="button button-secondary">Install &amp; controls</summary>
+              <div>
+                <p>Quit your host and unzip the download. In Finder, choose Go → Go to Folder and open <code>~/Library/Audio/Plug-Ins/VST3/</code>. Copy Plateau.vst3 there, then reopen your host and rescan VST3 plug-ins.</p>
+                <p>Start with Classic / M4L on an audio track. Set Wet for the reverb level and Decay for the tail length. Choose Silk and open Tone to adjust bass and treble decay separately.</p>
+                <p>Free to use, including for professional creative work.</p>
+                <p><a href="/public/officina/plateau-vst3-light.png">View Light theme ↗</a></p>
+              </div>
+            </details>
           </div>
         </article>
       </section>
       <section class="officina-format" id="max-for-live" aria-labelledby="max-for-live-title">
         <h3 id="max-for-live-title">Max for Live Devices</h3>
-        <article class="officina-card" aria-labelledby="asteroidi-title">
-          <img class="officina-screenshot" src="/public/officina/asteroidi-2.png" width="2976" height="501" loading="lazy" decoding="async" alt="Asteroidi 2.0 Play tab with the Tidal Choir preset" >
+        <article class="officina-card device" aria-labelledby="asteroidi-title">
+          <a class="zoom" href="/public/officina/asteroidi-2.png" aria-label="Enlarge Asteroidi 2.0">
+            <img class="officina-screenshot" src="/public/officina/asteroidi-2.png" width="2976" height="501" loading="lazy" decoding="async" alt="Asteroidi 2.0 Play tab with the Tidal Choir preset">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
+          </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">MIDI generator</p>
-              <h4 id="asteroidi-title"><a href="/officina/asteroidi/">Asteroidi 2.0 ↗</a></h4>
+              <h4 id="asteroidi-title"><a href="/officina/asteroidi/" hreflang="en">Asteroidi 2.0<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-description">Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">Download .zip <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/asteroidi/">Guide <span aria-hidden="true">→</span></a>
+              <div class="actions">
+                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">Download .zip <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/asteroidi/">Guide</a>
+                <a href="/officina/asteroidi/" hreflang="en">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
             </div>
           </div>
         </article>
-        <article class="officina-card" id="genesi" aria-labelledby="genesi-title">
-          <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="lazy" decoding="async" alt="Genesi’s Grid tab in Ableton Live" >
+        <article class="officina-card device" id="genesi" aria-labelledby="genesi-title">
+          <a class="zoom" href="/public/officina/genesi.svg?rev=vector1" aria-label="Enlarge Genesi">
+            <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="lazy" decoding="async" alt="Genesi’s Grid tab in Ableton Live">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
+          </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">MIDI generator</p>
-              <h4 id="genesi-title"><a href="/officina/genesi/">Genesi ↗</a></h4>
+              <h4 id="genesi-title"><a href="/officina/genesi/" hreflang="en">Genesi<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-description">Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">Ableton Live 12 · Max for Live</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">Download ZIP <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/genesi/">Guide <span aria-hidden="true">→</span></a>
+              <div class="actions">
+                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">Download ZIP <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/genesi/">Guide</a>
+                <a href="/officina/genesi/" hreflang="en">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
             </div>
           </div>
         </article>
-        <article class="officina-card" id="anello" aria-labelledby="anello-title">
-          <img class="officina-screenshot" src="/public/officina/anello.png" width="1422" height="454" loading="lazy" decoding="async" alt="Anello in Ableton Live showing the spectrum and waveform in Drone mode">
+        <article class="officina-card device" id="anello" aria-labelledby="anello-title">
+          <a class="zoom" href="/public/officina/anello.png" aria-label="Enlarge Anello">
+            <img class="officina-screenshot" src="/public/officina/anello.png" width="1422" height="454" loading="lazy" decoding="async" alt="Anello in Ableton Live showing the spectrum and waveform in Drone mode">
+            <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"></path></svg></span>
+          </a>
           <div class="officina-card-body">
             <div>
               <p class="project-kicker">Instrument</p>
-              <h4 id="anello-title"><a href="/officina/anello/">Anello ↗</a></h4>
+              <h4 id="anello-title"><a href="/officina/anello/" hreflang="en">Anello<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"></path></svg></a></h4>
               <p class="officina-byline">by bassimat</p>
               <p class="officina-description">A stereo Shepard–Risset oscillator for tones that seem to rise or fall forever. Play it from MIDI or let it run as a drone. Includes six presets.</p>
             </div>
             <div class="officina-downloads">
               <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Download ZIP <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/anello/">Guide <span aria-hidden="true">→</span></a>
+              <div class="actions">
+                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Download ZIP <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 16v2h14v-2"></path></svg></a>
+                <a class="button button-secondary" href="/guides/anello/">Guide</a>
+                <a href="/officina/anello/" hreflang="en">Details <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
               </div>
             </div>
           </div>
         </article>
       </section>
+      <dialog class="screenshot-viewer" aria-label="Interface preview">
+        <button type="button" aria-label="Close">×</button>
+        <img alt="">
+      </dialog>
     </section>
 
     <section id="listen" aria-labelledby="listen-title">
@@ -458,7 +488,7 @@
     <div class="section-heading">
       <p class="section-number">03 — SOUND STUDIES</p>
       <h3 id="sound-studies-title">Experiments in listening.</h3>
-      <p>Small experiments between instruments, matter and imagination. A journal of the creative process, from signals to music.
+      <p>These are short pieces I made with the instruments on this page. I’ve added a few notes on what I tried in each one.
         <a class="text-link sound-studies-archive" href="#sounds">Freesound archive <span aria-hidden="true">↓</span></a>
       </p>
     </div>
@@ -468,8 +498,7 @@
         <div class="sound-study-body">
           <p class="sound-study-meta">CAMPANA / MAY 2026</p>
           <h3>One bell instrument, two moods.</h3>
-          <p class="sound-study-question">How does a bell change when we alter its material, pace and harmony?</p>
-          <p class="sound-study-description">With Campana, I build sound by adding resonances rather than playing recordings. In Tempio, I explore the slow beating of partials; in Festa, a brighter, more animated sequence.</p>
+          <p class="sound-study-description">I made both pieces with Campana. In Tempio, listen for the slow pulse as the bell rings out. In Festa, the next strike comes much sooner.</p>
           <div class="sound-study-list" aria-label="Listening examples">
             <div class="sound-study-listen">
               <div><strong>Tempio</strong><small>Bowl · G Dorian · 35 BPM</small><small>05:10</small></div>
@@ -487,9 +516,8 @@
         <div class="sound-study-art" aria-hidden="true"><svg viewBox="0 0 480 210" fill="none" aria-hidden="true"><g stroke="#ff6633"><path d="M18 146C75 94 116 173 181 134S285 107 344 138 408 164 462 128" opacity=".8"/><path d="M18 163C75 111 116 190 181 151S285 124 344 155 408 181 462 145" opacity=".5"/><path d="M18 179C75 127 116 206 181 167S285 140 344 171 408 197 462 161" opacity=".3"/></g><g stroke="#00c8f0" stroke-opacity=".8" stroke-width="1.5"><path d="M42 100l7-21 7 36 7-14m35-25 4-36 4 57 4-21m42 45 4-34 7 48 7-90 6 55 6-14m38-18 5-28 4 53 5-29m37-41 4 48 7-74 5 41m31 67 5-30 4 57 7-42m41-40 7-42 6 63 7-22m27 28 6-21 5 35 6-14"/></g><g fill="#00c8f0"><circle cx="102" cy="40" r="3"/><circle cx="170" cy="47" r="3"/><circle cx="369" cy="32" r="3"/></g></svg><span>IRREGULAR PULSES / CONTINUOUS DRONE</span></div>
         <div class="sound-study-body">
           <p class="sound-study-meta">GLORB + MANTICE / JULY 2026</p>
-          <h3>When Chaos Meets Stillness.</h3>
-          <p class="sound-study-question">How can glitch become part of a contemplative atmosphere?</p>
-          <p class="sound-study-description">Over a Mantice drone shaped with reverb and chorus, time-stretched Glorb sounds move through the texture. The Pinball, Glorb and Nature presets introduce small irregular events into a continuous sonic space.</p>
+          <h3>Glitches over a drone</h3>
+          <p class="sound-study-description">I added reverb and chorus to a Mantice drone. Then I stretched a few sounds from Glorb and played them over it.</p>
           <div class="sound-study-list" aria-label="Listening examples">
             <div class="sound-study-listen">
               <div><strong>Organic Bouncing Glitches</strong><small>06:13</small></div>
@@ -505,7 +533,7 @@
           <p class="sound-study-meta">FILIGRANA / OCTOBER 2026</p>
           <h3>The Geometry of a Melody.</h3>
           <p class="sound-study-question">What voice would a drawing have if we could listen to its lines?</p>
-          <p class="sound-study-description">Three independent voices follow the drawing’s paths and intersections. In Voices from Your Soul, breathy flute, gentle bowed strings and delicate felt bells weave into a composition that changes over time.</p>
+          <p class="sound-study-description">For Voices from Your Soul, I chose a different sound for each of the three voices. Listen for the flute, the bowed strings and the soft bells as their paths cross.</p>
           <div class="sound-study-list" aria-label="Listening examples">
             <div class="sound-study-listen">
               <div><strong>Voices from Your Soul</strong><small>02:01</small></div>
@@ -569,9 +597,9 @@
       <div class="about-grid">
         <h2>Curiosity is the<span>instrument.</span></h2>
         <div class="about-copy">
-          <p class="about-lead">I’m fascinated by the process of creating something from nothing.</p>
-          <p>Generating sound is part experiment, part meditation: a way to slow down, follow unexpected details and make tools that invite other people into the same process.</p>
-          <p>The projects here are open, playful and made to be used—not simply observed.</p>
+          <p class="about-lead">I’m fascinated by the idea of creating something from nothing.</p>
+          <p>For me, making sound is somewhere between experimentation and meditation. It gives me time to slow down, listen and explore things I wasn’t expecting to hear.</p>
+          <p>I build these instruments so that others can enjoy that same experience. Have a play with them and see what happens.</p>
           <div class="about-links"><a href="https://github.com/bassimatte" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a><a href="/support/">Support <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>
@@ -582,7 +610,7 @@
       <div class="contact-grid">
         <div class="contact-copy">
           <h2>Say hello.</h2>
-          <p>Questions, feedback, collaboration—or simply a conversation about sound. Write by email, Telegram or WhatsApp.</p>
+          <p>I’m happy to answer questions, hear your feedback, talk about working together or just chat about sound. You can reach me by email, Telegram or WhatsApp.</p>
         </div>
         <div class="contact-actions">
           <button class="contact-card contact-email" type="button" data-email-link="YmFzc2kubWF0dGVvQGdtYWlsLmNvbQ==" aria-label="Send Matteo Bassi an email">

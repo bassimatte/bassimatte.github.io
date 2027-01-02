@@ -1,3 +1,4 @@
+import { BrowserInstruments, HomeIcon } from "../home-instruments";
 import { SoundStudiesSection } from "../sound-studies-section";
 import { OfficinaSection } from "../officina-section";
 import { AliseoHomeSection } from "../aliseo-components";
@@ -7,11 +8,8 @@ const projects = [
   {
     number: "01",
     name: "Mantice",
-    kicker: "Il respiro dentro il drone",
-    description:
-      "Uno strumento ambient profondo per costruire droni in lenta evoluzione con sintesi FM, sottrattiva, granulare e wavetable. Disponibile anche come plug-in VST3 per Mac con chip Apple Silicon e macOS 14 o successivo.",
-    tags: ["Ambient", "Spaziale", "In evoluzione"],
-    accent: "orange",
+    caption: "DRONE / CONTINUO",
+    description: "Con Mantice puoi creare droni. Prova il preset Amber Horizon e senti come cambia il timbro mentre suona.",
     live: "https://bassimatte.github.io/mantice/",
     code: "https://github.com/bassimatte/mantice",
     vst3Card: "#mantice-vst3",
@@ -22,11 +20,8 @@ const projects = [
   {
     number: "02",
     name: "Glorb",
-    kicker: "Niente campioni. Niente loop. Solo matematica.",
-    description:
-      "Un generatore sonoro organico che trasforma gli algoritmi in suoni strani e tattili: dagli insetti ai fenomeni atmosferici, fino alla fantascienza, al foley e ai glitch.",
-    tags: ["Generativo", "Organico", "Giocoso"],
-    accent: "cyan",
+    caption: "PROCESSO / EMERSIONE",
+    description: "Glorb ricrea da zero il verso degli insetti e i bip dei vecchi videogiochi.",
     live: "https://bassimatte.github.io/glorb/",
     code: "https://github.com/bassimatte/glorb",
     samples: [
@@ -39,11 +34,8 @@ const projects = [
   {
     number: "03",
     name: "Campana",
-    kicker: "Un campo infinito di campane",
-    description:
-      "Uno strumento generativo dedicato alle campane e a figure risonanti e meditative, sospese tra un oggetto percosso e un luogo immaginato.",
-    tags: ["Campane", "Risonanza", "Infinito"],
-    accent: "gold",
+    caption: "PERCUSSIONE / DECADIMENTO",
+    description: "Prova ad accorciare la pausa fra un rintocco e l’altro. A un certo punto le note si sovrappongono e senti un accordo.",
     live: "https://bassimatte.github.io/campana/",
     code: "https://github.com/bassimatte/campana",
     samples: ["https://cdn.freesound.org/previews/855/855554_15636277-hq.mp3"],
@@ -53,11 +45,8 @@ const projects = [
   {
     number: "04",
     name: "Maresono",
-    kicker: "Il suono del mare",
-    description:
-      "Uno strumento gratuito che ricrea nel browser il suono del mare a partire da ocean drum artigianali. Ascolta onde sempre diverse o esporta fino a due ore di audio WAV stereo.",
-    tags: ["Oceano", "Spettrale", "Infinito"],
-    accent: "teal",
+    caption: "SPETTRO / MAREA",
+    description: "Maresono ricrea il rumore delle onde a partire da registrazioni di ocean drum artigianali. Il suono cambia di continuo, senza loop. Puoi esportare fino a due ore di audio.",
     live: "https://bassimatte.github.io/maresono/",
     code: "https://github.com/bassimatte/maresono",
     samples: ["/audio/maresono-onda-lunga-sample.mp3"],
@@ -67,10 +56,8 @@ const projects = [
   {
     number: "05",
     name: "Filigrana",
-    kicker: "Trasforma i disegni in musica",
-    description: "Uno strumento da browser che segue l’inchiostro di un disegno e affida i suoi percorsi a tre viaggiatori indipendenti, intrecciando delicate melodie generative.",
-    tags: ["Disegno", "Generativo", "Tre voci"],
-    accent: "sage",
+    caption: "SEGNO / PERCORSO / MELODIA",
+    description: "Tre voci seguono le linee di un disegno. Fai partire una voce da un altro punto e ascolta come cambia la melodia.",
     live: "https://bassimatte.github.io/filigrana/",
     code: "https://github.com/bassimatte/filigrana",
     samples: ["/audio/filigrana-sample.mp3"],
@@ -124,58 +111,6 @@ const archiveSounds = [
   },
 ];
 
-function HeroConstellation() {
-  return (
-    <div className="hero-constellation">
-      <div className="constellation-lines">{Array.from({ length: 15 }, (_, index) => <i key={index} />)}</div>
-      <div className="constellation-grains">{Array.from({ length: 18 }, (_, index) => <i key={index} />)}</div>
-    </div>
-  );
-}
-
-function ProjectArt({ name, number }: { name: string; number: string }) {
-  const key = name.toLowerCase();
-
-  return (
-    <div className={`project-art art-${key}`} aria-hidden="true">
-      <span className="art-number">{number} / 05</span>
-      {key === "mantice" && (
-        <>
-          <div className="mantice-waves"><span /><span /><span /><span /></div>
-          <div className="mantice-spectrum">{Array.from({ length: 18 }, (_, index) => <i key={index} />)}</div>
-          <span className="art-caption">DRONE / CONTINUO</span>
-        </>
-      )}
-      {key === "glorb" && (
-        <>
-          <div className="glorb-orbits"><span /><span /></div>
-          <div className="glorb-core" />
-          <div className="glorb-particles">{Array.from({ length: 18 }, (_, index) => <i key={index} />)}</div>
-          <span className="art-caption">PROCESSO / EMERSIONE</span>
-        </>
-      )}
-      {key === "campana" && (
-        <>
-          <div className="campana-bell">
-            <div className="campana-strike" />
-            <div className="campana-rings"><span /><span /><span /><span /><span /><span /></div>
-            <div className="campana-core" />
-          </div>
-          <span className="art-caption">PERCUSSIONE / DECADIMENTO</span>
-        </>
-      )}
-      {key === "maresono" && (
-        <>
-          <div className="maresono-horizon" />
-          <div className="maresono-waves"><span /><span /><span /><span /><span /></div>
-          <span className="art-caption">SPETTRO / MAREA</span>
-        </>
-      )}
-      {key === "filigrana" && (<><div className="filigrana-paths">{Array.from({ length: 7 }, (_, index) => <i key={index} />)}</div><div className="filigrana-travellers"><i className="traveller-one" /><i className="traveller-two" /><i className="traveller-three" /></div><span className="art-caption">SEGNO / PERCORSO / MELODIA</span></>)}
-    </div>
-  );
-}
-
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -228,84 +163,29 @@ export default function HomeItaliano() {
       <div className="ambient ambient-two" aria-hidden="true" />
 
       <SiteHeader italian />
+      <link rel="stylesheet" href="/homepage.css" precedence="default" />
+      <script src="/homepage.js" defer />
 
       <main id="main">
         <section className="hero" id="top">
           <div className="hero-copy">
             <p className="eyebrow"><span className="signal-dot" aria-hidden="true" />Autore e sperimentatore sonoro · Italia</p>
             <h1>Matteo Bassi<span>suoni dal nulla.</span></h1>
-            <p className="hero-intro">Strumenti generativi e sperimentazione sonora, seguendo l’inaspettato.</p>
+            <p className="hero-intro">Creo strumenti generativi e sperimento con i suoni. Mi piace lasciarmi guidare da quello che non mi aspetto.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#instruments">Strumenti nel Browser <span aria-hidden="true">↓</span></a>
-              <a className="button button-secondary" href="#officina">VST3 &amp; Max for Live <span aria-hidden="true">↓</span></a>
-              <a className="button button-secondary" href="#listen">Ascolta <span aria-hidden="true">↓</span></a>
+              <a className="button button-primary" href="#instruments">Strumenti nel Browser <HomeIcon icon="down" /></a>
+              <a className="button button-secondary" href="#officina">VST3 &amp; Max for Live <HomeIcon icon="down" /></a>
+              <a className="button button-secondary" href="#listen">Ascolta <HomeIcon icon="down" /></a>
             </div>
           </div>
 
-          <div className="hero-signal" aria-hidden="true">
-            <div className="signal-label signal-label-left">INGRESSO / CURIOSITÀ</div>
-            <HeroConstellation />
-            <div className="signal-label signal-label-right">USCITA / MERAVIGLIA</div>
-          </div>
-
-          <div className="project-index" aria-label="Progetti in evidenza">
-            <span>CINQUE STRUMENTI</span>
-            <ol>
-              <li><a href="#mantice"><b>01</b> Mantice</a></li>
-              <li><a href="#glorb"><b>02</b> Glorb</a></li>
-              <li><a href="#campana"><b>03</b> Campana</a></li>
-              <li><a href="#maresono"><b>04</b> Maresono</a></li>
-              <li><a href="#filigrana"><b>05</b> Filigrana</a></li>
-            </ol>
+          <div className="aurora">
+            <canvas data-art="field" aria-hidden="true" />
+            <button type="button" className="motion" hidden aria-label="Pausa animazione"><i /><i /></button>
           </div>
         </section>
 
-        <section className="projects-section" id="instruments">
-          <div className="section-heading">
-            <p className="section-number">01 — STRUMENTI</p>
-            <h2>Strumenti nel Browser</h2>
-            <p>Ogni strumento nasce da una domanda diversa. Tutti e cinque sono gratuiti e pronti da suonare nel browser.</p>
-          </div>
-
-          <div className="projects-grid">
-            {projects.map((project) => (
-              <article className={`project-card project-${project.accent}`} id={project.name.toLowerCase()} key={project.name}>
-                <a className="project-media" href={project.live} target="_blank" rel="noreferrer" aria-label={`Apri ${project.name}`}>
-                  <ProjectArt name={project.name} number={project.number} />
-                </a>
-                <div className="project-body">
-                  <div className="project-title-row">
-                    <span className="project-number">{project.number}</span>
-                    <div><h3><a href={project.live} target="_blank" rel="noreferrer">{project.name}</a></h3><p className="project-kicker">{project.kicker}</p></div>
-                  </div>
-                  <p className="project-description">{project.description}</p>
-                  <ul className="tag-list" aria-label={`Qualità di ${project.name}`}>
-                    {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
-                  </ul>
-                  <div className="project-links">
-                    <button
-                      className="sample-link"
-                      type="button"
-                      data-sample-project={project.name.toLowerCase()}
-                      data-samples={project.samples.join("|")}
-                      data-sample-names={project.sampleNames.join("|")}
-                      data-sample-gains-db={project.sampleGainsDb.join("|")}
-                      aria-label={`Ascolta un esempio di ${project.name}`}
-                      aria-pressed="false"
-                    ><span className="sample-icon" aria-hidden="true">▶</span> Ascolta</button>
-                    <a href={`/guides/${project.name.toLowerCase()}/`} hrefLang="en">Guida (EN)</a>
-                    <a href={project.live} target="_blank" rel="noreferrer">Suona online <span aria-hidden="true">↗</span></a>
-                    {project.vst3Card && (
-                      <a href={project.vst3Card}>Scarica VST3 <span aria-hidden="true">↓</span></a>
-                    )}
-                    <a href={project.code} target="_blank" rel="noreferrer">Codice sorgente <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
+        <BrowserInstruments projects={projects} italian />
         <OfficinaSection italian />
 
         <section id="listen" aria-labelledby="listen-title">
@@ -359,8 +239,8 @@ export default function HomeItaliano() {
             <h2>La curiosità è lo<span>strumento.</span></h2>
             <div className="about-copy">
               <p className="about-lead">Mi affascina creare qualcosa dal nulla.</p>
-              <p>Generare suoni è in parte esperimento, in parte meditazione: un modo per rallentare, seguire i dettagli inattesi e creare strumenti che invitino altre persone a entrare nello stesso processo.</p>
-              <p>I progetti raccolti qui sono aperti, giocosi e fatti per essere usati, non semplicemente osservati.</p>
+              <p>Per me, creare suoni è una via di mezzo tra sperimentazione e meditazione. Mi permette di rallentare, ascoltare e soffermarmi su quello che non mi aspettavo di sentire.</p>
+              <p>Costruisco questi strumenti perché anche altri possano provare la stessa esperienza. Giocaci un po’ e vedi cosa succede.</p>
               <div className="about-links">
                 <a href="https://github.com/bassimatte" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                 <a href="https://freesound.org/people/bassimat/" target="_blank" rel="noreferrer">Freesound <span aria-hidden="true">↗</span></a>
@@ -376,8 +256,7 @@ export default function HomeItaliano() {
             <div className="contact-copy">
               <h2>Scrivimi.</h2>
               <p>
-                Domande, feedback, collaborazioni — o semplicemente una conversazione
-                sul suono. Puoi contattarmi via email, Telegram o WhatsApp.
+                Rispondo volentieri alle domande e mi fa piacere ricevere suggerimenti o proposte di collaborazione. Puoi scrivermi via email, Telegram o WhatsApp anche solo per fare due chiacchiere sul suono.
               </p>
             </div>
             <div className="contact-actions">
