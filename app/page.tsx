@@ -69,43 +69,43 @@ const projects = [
 const archiveSounds = [
   {
     id: "839053",
-    title: "Granular Ambient Landscape in C Major at 120bpm",
+    title: "Granular landscape in C major",
     duration: "04:16",
     preview: "https://cdn.freesound.org/previews/839/839053_15636277-hq.mp3",
   },
   {
     id: "861210",
-    title: "Ambient Drones, Wind and Chimes Growing into your Mind Soundscape",
+    title: "Drones, wind and chimes",
     duration: "03:00",
     preview: "https://cdn.freesound.org/previews/861/861210_15636277-hq.mp3",
   },
   {
     id: "845391",
-    title: "Drone Like Growling Pad for Dark Ambient",
+    title: "A low, growling pad",
     duration: "00:30",
     preview: "https://cdn.freesound.org/previews/845/845391_15636277-hq.mp3",
   },
   {
     id: "859546",
-    title: "Minimal Vintage Relaxing Meditative Ambient Piano Soundscape in C minor",
+    title: "Vintage piano in C minor",
     duration: "43:57",
     preview: "https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3",
   },
   {
     id: "861250",
-    title: "Organic Bouncing Glitches with Shimmering Tones and Background Drone",
+    title: "Glitches over a drone",
     duration: "06:12",
     preview: "https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3",
   },
   {
     id: "884991",
-    title: "Ethereal Piano Ambient Texture with Shimmering High-Frequency Reverb",
+    title: "Piano and shimmering reverb",
     duration: "02:02",
     preview: "https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3",
   },
   {
     id: "880227",
-    title: "Evolving Peaceful and Dreamy Ambient Soundscape over the Sanctuary of Waters in Guaratuba River Valleys",
+    title: "Sanctuary of Waters, Guaratuba",
     duration: "03:30",
     preview: "https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3",
   },
@@ -300,7 +300,7 @@ export default function Home() {
 
       <footer>
         <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Generative instruments · sound transformation · open tools</p></div>
-        <div className="footer-links"><a href="/guides/" hrefLang="en">All guides</a><a href="#about">About</a><a href="/support/">Support</a><a href="#contact">Contact</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+        <div className="footer-links"><a href="/guides/" hrefLang="en">All guides</a><a href="#about">About</a><a href="/support/">Support my work</a><a href="#contact">Contact</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
       </footer>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />

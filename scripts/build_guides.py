@@ -58,7 +58,7 @@ def guide_resources(k,d,faq=None):
     secondary=link(faq,'FAQ') if faq else link(guide(k),'Read the guide')
     resources=[link(d['url'],action[fmt],button=True),secondary]
     if d['manual']:
-        reference={'aliseo':'Support','glorb':'Getting started'}.get(k,'Technical reference')
+        reference={'aliseo':'Aliseo help','glorb':'Getting started'}.get(k,'Technical reference')
         resources.append(link(d['manual'],reference))
     return '\n  '.join(resources)
 
@@ -191,7 +191,7 @@ def page(path,title,description,content,kind='TechArticle',extra=None,*,exercise
 <a class="skip-link" href="#main">Skip to content</a>
 {site_header(path)}
 <div class="guide-library">
-<main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support my work</a></footer></div></body></html>
 ''')
 
 def product_name(k):
@@ -240,7 +240,7 @@ resource_labels = {
     'ui-sound-generator': 'UI sound generator',
 }
 
-index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'
+index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose your instrument or app. Each guide starts with something you can try right away.</p>'
 for fmt in dict.fromkeys(d['format'] for d in data.values()):
     index+=f'<h2>{fmt}</h2><div class="grid">'
     for k,d in data.items():

@@ -19,25 +19,6 @@ body {
   min-height: 76px;
   background: #0b0f10ec;
 }
-.portfolio-header .portfolio-desktop-nav {
-  font: 500 14px var(--sans);
-  letter-spacing: -0.01em;
-  gap: clamp(22px, 2.7vw, 50px);
-}
-.wordmark-handle {
-  color: var(--paper);
-  font-size: 13px;
-  letter-spacing: 0.03em;
-}
-.wordmark-mark {
-  font-size: 12px;
-  width: 37px;
-  height: 37px;
-}
-.portfolio-header .language-switcher {
-  font-size: 13px;
-  letter-spacing: 0;
-}
 .portfolio-header .language-switcher .active {
   color: var(--mint);
   text-decoration: none;
@@ -243,6 +224,7 @@ canvas[data-art] {
 .contact-card i,
 .about-links span,
 .archive-item a span,
+.sound-study-listen a span,
 .text-link span {
   font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
 }
@@ -567,8 +549,6 @@ footer {
 .aliseo-home-card {
   border-radius: 12px;
 }
-footer .footer-links a,
-.sound-study-listen a,
 .about-links a,
 .aliseo-home-link {
   font-size: 12px;
@@ -794,13 +774,6 @@ footer .footer-links a,
   .officina-format > h3 {
     font-size: 25px;
   }
-  .portfolio-header .language-switcher {
-    font-size: 12px;
-  }
-  .portfolio-header .portfolio-mobile-nav {
-    font: 16px var(--sans);
-    letter-spacing: 0;
-  }
 }
 @media (max-width: 420px) {
   .instrument .actions {
@@ -829,15 +802,17 @@ footer .footer-links a,
 .aurora canvas {
   mask-image: linear-gradient(to right, transparent, #000 12%);
 }
-.actions .sample-icon {
+.actions .sample-icon,
+.archive-play .sample-icon {
   display: inline-block;
   font-size: 0;
   width: 10px;
   height: 12px;
-  background: var(--accent);
+  background: var(--accent, var(--mint));
   clip-path: polygon(5% 0, 100% 50%, 5% 100%);
 }
-.actions [aria-pressed="true"] .sample-icon {
+.actions [aria-pressed="true"] .sample-icon,
+.archive-play[aria-pressed="true"] .sample-icon {
   clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%);
 }
 .install summary.button {
@@ -891,4 +866,32 @@ footer .footer-links a,
   .hero .eyebrow {
     line-height: 1.55;
   }
+}
+
+.sound-studies-archive { margin-top: 24px; }
+.sound-study-listen a {
+  font: 13px var(--sans);
+  color: var(--mint);
+}
+.sound-study-listen small { display: block; margin-right: 0; letter-spacing: -.03em; word-spacing: -1px; text-wrap: balance; }
+.archive-item > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  justify-self: start;
+  color: var(--mint);
+}
+.archive-item small { color: var(--muted); font: 14px/1.5 var(--sans); }
+.archive-item small a { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+.archive-item a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.archive-play { border-color: #a8e1cc70; }
+.archive-play:hover, .archive-play[aria-pressed="true"] { border-color: var(--mint); }
+.archive-item :is(button, a):focus-visible, .sound-study-listen a:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+@media (max-width: 360px) {
+  .sound-study-listen { flex-wrap: wrap; }
+  .sound-study-listen > div { flex-basis: 100%; }
 }

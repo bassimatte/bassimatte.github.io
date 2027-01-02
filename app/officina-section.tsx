@@ -162,7 +162,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
               <div className="actions">
-                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica .zip" : "Download .zip"} <HomeIcon icon="download" /></a>
+                <a className="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">{italian ? "Scarica ZIP" : "Download ZIP"} <HomeIcon icon="download" /></a>
                 <a className="button button-secondary" href="/guides/asteroidi/">{guideLabel}</a>
                 <a href={`${catalog}asteroidi/`}>{italian ? "Dettagli" : "Details"} <HomeIcon icon="right" /></a>
               </div>

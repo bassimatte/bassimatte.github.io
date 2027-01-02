@@ -69,43 +69,43 @@ const projects = [
 const archiveSounds = [
   {
     id: "839053",
-    title: "Paesaggio ambient granulare in Do maggiore a 120 BPM",
+    title: "Paesaggio granulare in Do maggiore",
     duration: "04:16",
     preview: "https://cdn.freesound.org/previews/839/839053_15636277-hq.mp3",
   },
   {
     id: "861210",
-    title: "Droni ambient, vento e campane che si espandono nella mente",
+    title: "Droni, vento e campane",
     duration: "03:00",
     preview: "https://cdn.freesound.org/previews/861/861210_15636277-hq.mp3",
   },
   {
     id: "845391",
-    title: "Pad simile a un drone ringhiante per dark ambient",
+    title: "Un pad cupo e ruvido",
     duration: "00:30",
     preview: "https://cdn.freesound.org/previews/845/845391_15636277-hq.mp3",
   },
   {
     id: "859546",
-    title: "Paesaggio sonoro minimale di pianoforte vintage in Do minore",
+    title: "Piano vintage in Do minore",
     duration: "43:57",
     preview: "https://cdn.freesound.org/previews/859/859546_15636277-hq.mp3",
   },
   {
     id: "861250",
-    title: "Glitch organici rimbalzanti con toni scintillanti e un drone di fondo",
+    title: "Glitch su un drone",
     duration: "06:12",
     preview: "https://cdn.freesound.org/previews/861/861250_15636277-hq.mp3",
   },
   {
     id: "884991",
-    title: "Texture di pianoforte etereo con riverbero scintillante sulle alte frequenze",
+    title: "Pianoforte e riverbero",
     duration: "02:02",
     preview: "https://cdn.freesound.org/previews/884/884991_15636277-hq.mp3",
   },
   {
     id: "880227",
-    title: "Paesaggio ambient sognante al Santuario delle Acque, nelle valli del Guaratuba",
+    title: "Il Santuario delle Acque, Guaratuba",
     duration: "03:30",
     preview: "https://cdn.freesound.org/previews/880/880227_15636277-hq.mp3",
   },
@@ -282,7 +282,7 @@ export default function HomeItaliano() {
 
       <footer>
         <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Strumenti generativi · trasformazione sonora · strumenti open source</p></div>
-        <div className="footer-links"><a href="/guides/" hrefLang="en">Tutte le guide (EN)</a><a href="#about">Chi sono</a><a href="/it/support/">Sostieni</a><a href="#contact">Contatti</a><a href="#top">Torna su <span aria-hidden="true">↑</span></a></div>
+        <div className="footer-links"><a href="/guides/" hrefLang="en">Tutte le guide (EN)</a><a href="#about">Chi sono</a><a href="/it/support/">Sostieni il mio lavoro</a><a href="#contact">Contatti</a><a href="#top">Torna su <span aria-hidden="true">↑</span></a></div>
       </footer>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />

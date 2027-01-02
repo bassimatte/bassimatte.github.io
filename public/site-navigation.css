@@ -1,10 +1,12 @@
 .portfolio-header { column-gap: clamp(12px, 1.3vw, 20px); }
 .portfolio-header .wordmark { white-space: nowrap; }
-.portfolio-header .portfolio-desktop-nav { gap: clamp(12px, 1.9vw, 29px); font-size: 11px; }
+.portfolio-header .wordmark-handle { color: var(--paper); font-size: 13px; letter-spacing: 0.03em; }
+.portfolio-header .wordmark-mark { width: 37px; height: 37px; font-size: 12px; }
+.portfolio-header .portfolio-desktop-nav { gap: clamp(22px, 2.7vw, 50px); font: 500 14px var(--sans); letter-spacing: -0.01em; }
 .portfolio-header nav a { display: flex; align-items: center; min-height: 44px; text-transform: none; }
 .portfolio-desktop-nav a { white-space: nowrap; }
-.portfolio-header .language-switcher { align-items: center; gap: 0; font-size: 11px; }
-.portfolio-header .language-switcher a { display: grid; place-items: center; min-width: 44px; min-height: 44px; }
+.portfolio-header .language-switcher { align-items: center; gap: 0; font-size: 13px; letter-spacing: 0; }
+.portfolio-header .language-switcher a { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0 6px; white-space: nowrap; }
 .portfolio-header .language-switcher .active { text-decoration: underline; text-underline-offset: 4px; }
 .portfolio-header :is(a, summary):focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 .portfolio-mobile-menu { display: none; }
@@ -21,7 +23,7 @@
     padding: 0 12px;
     border: 1px solid var(--line-strong);
     list-style: none;
-    font: 11px var(--mono);
+    font: 13px var(--mono);
     letter-spacing: 0.06em;
     text-transform: uppercase;
     cursor: pointer;
@@ -40,8 +42,8 @@
     padding: 6px 16px;
     border: 1px solid var(--line-strong);
     background: var(--panel);
-    font-size: 12px;
-    letter-spacing: 0.07em;
+    font: 16px var(--sans);
+    letter-spacing: 0;
   }
   .portfolio-mobile-nav a + a { border-top: 1px solid var(--line); }
 }
@@ -63,5 +65,51 @@
 
 @media (max-width: 760px) {
   .site-header.portfolio-header { min-height: 68px; }
+  .portfolio-header .language-switcher { font-size: 12px; }
   .portfolio-header .wordmark-handle { display: none; }
+}
+
+/* Shared destinations in guide, product and portfolio footers. */
+footer .footer-links,
+footer .aliseo-help-links,
+.guide-library footer {
+  align-items: center;
+  row-gap: 4px;
+  column-gap: clamp(16px, 2vw, 28px);
+}
+footer .footer-links a,
+footer .aliseo-help-links a,
+.guide-library footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font: 500 14px/1.4 var(--sans);
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--paper);
+}
+footer .footer-name a { display: inline-flex; gap: 7px; align-items: baseline; min-height: 44px; }
+footer a span[aria-hidden="true"] { font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; }
+footer a:hover,
+footer a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+footer a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+
+@media (max-width: 760px) {
+  .guide-library footer,
+  footer .footer-links,
+  footer .aliseo-help-links {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  footer a { justify-self: start; }
+  .guide-library footer p { grid-column: 1 / -1; }
+}
+@media (max-width: 360px) {
+  .portfolio-header.site-header { column-gap: 6px; padding-inline: 16px; }
+  .portfolio-header .wordmark-mark { margin-right: 0; }
 }

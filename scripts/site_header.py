@@ -24,18 +24,18 @@ def site_header(english_path, italian_path=None, *, italian=False):
             href = home + href
         links.append(f'<a href="{escape(href, quote=True)}">{escape(label)}</a>')
 
-    def language_link(code, href, label, title=""):
+    def language_link(code, href, label, title="", text=None):
         active = ' class="active" aria-current="page"' if code == language else ""
         hint = f' title="{escape(title, quote=True)}"' if title else ""
         return (
             f'<a href="{escape(href, quote=True)}" hreflang="{code}" lang="{code}"'
-            f' aria-label="{escape(label, quote=True)}"{hint}{active}>{code.upper()}</a>'
+            f' aria-label="{escape(label, quote=True)}"{hint}{active}>{escape(text or code.upper())}</a>'
         )
 
     english = language_link("en", english_path, "English")
     italian_link = (
         language_link("it", italian_path, "Italiano")
-        if italian_path else language_link("it", "/it/", "Pagina iniziale in italiano", "Pagina iniziale in italiano")
+        if italian_path else language_link("it", "/it/", "Home IT · Pagina iniziale in italiano", "Pagina iniziale in italiano", "Home IT")
     )
     desktop_links = indent("\n".join(links), "    ")
     mobile_links = indent("\n".join(links), "      ")

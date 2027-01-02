@@ -1,6 +1,7 @@
 (function () {
   'use strict';
 
+  const italian = document.documentElement.lang === 'it';
   const player = new Audio();
   player.preload = 'none';
 
@@ -20,14 +21,14 @@
     const icon = iconFor(button);
     if (icon) icon.textContent = '▶';
     button.setAttribute('aria-pressed', 'false');
-    button.setAttribute('aria-label', `Play ${labelFor(button)}`);
+    button.setAttribute('aria-label', `${italian ? 'Ascolta' : 'Play'} ${labelFor(button)}`);
   }
 
   function setPlaying(button) {
     const icon = iconFor(button);
     if (icon) icon.textContent = 'Ⅱ';
     button.setAttribute('aria-pressed', 'true');
-    button.setAttribute('aria-label', `Pause ${labelFor(button)}`);
+    button.setAttribute('aria-label', `${italian ? 'Pausa' : 'Pause'} ${labelFor(button)}`);
   }
 
   function sampleSet(button) {

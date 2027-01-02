@@ -11,7 +11,7 @@
 .aliseo-home-status { margin: 0 0 26px; color: var(--muted); font: 9px var(--mono); letter-spacing: .14em; }
 .aliseo-home-status span { display: inline-block; width: 7px; height: 7px; margin-right: 10px; border-radius: 50%; background: var(--aliseo); box-shadow: 0 0 14px var(--aliseo); animation: aliseo-pulse 2.4s ease-in-out infinite; }
 .aliseo-home-heading h2 { margin: 0; color: var(--aliseo); font-size: clamp(70px, 9vw, 138px); font-weight: 500; letter-spacing: -.075em; line-height: .78; }
-.aliseo-home-heading h2 small { display: block; margin-top: .34em; color: transparent; font-size: .38em; font-weight: 400; letter-spacing: -.045em; line-height: 1; -webkit-text-stroke: 1px rgba(244, 240, 232, .62); }
+.aliseo-home-heading h2 small { display: block; margin-top: .75em; color: #dae6ff; font-size: clamp(23px, 2.7vw, 38px); font-weight: 400; letter-spacing: -.03em; line-height: 1.2; text-wrap: balance; }
 .aliseo-home-card { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(340px, .78fr); min-height: 530px; border: 1px solid var(--line); background: rgba(15, 15, 14, .82); }
 .aliseo-home-art { position: relative; display: block; min-height: 530px; overflow: hidden; border-right: 1px solid var(--line); background: radial-gradient(ellipse at 53% 48%, rgba(130, 169, 255, .18), transparent 34%), linear-gradient(145deg, #070a11, #050607 70%); isolation: isolate; }
 .aliseo-home-grid { position: absolute; inset: 0; opacity: .25; background-image: linear-gradient(rgba(197,215,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(197,215,255,.12) 1px,transparent 1px); background-size: 42px 42px; mask-image: radial-gradient(ellipse, black, transparent 76%); }
