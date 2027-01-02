@@ -27,7 +27,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
               <h4 id="mantice-vst3-title"><a href={`${catalog}mantice-vst3/`}>MANTICE<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Crea droni e texture in lenta evoluzione con livelli di sintesi FM, sottrattiva, granulare e wavetable. Cerca suoni CC0 su Freesound direttamente da un livello granulare. Salva le tue patch in My Presets per ritrovarle anche negli altri progetti." : "Build slowly evolving drones and textures with layers of FM, subtractive, granular, and wavetable synthesis. Search Freesound for CC0 sounds directly in a granular layer. Save your sounds to My Presets for use across projects."}</p>
+              <p className="officina-description">{italian ? "Tieni premuta una nota e ascolta come cambia il drone. Sovrapponi più tipi di sintesi, dalla FM alla sottrattiva, dalla granulare alla wavetable, per creare trame sonore in lenta evoluzione. Dal livello granulare puoi cercare suoni CC0 su Freesound. Salva la patch in My Presets per ritrovarla negli altri progetti." : "Hold a note and listen to the drone change. You can layer FM, subtractive, granular and wavetable synthesis to create slowly evolving textures. Search Freesound for CC0 sounds right from the granular layer, then save your patch in My Presets to use it in other projects."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">{italian ? "macOS 14+ · Apple silicon · Host VST3" : "macOS 14+ · Apple silicon · VST3 host"}</p>
@@ -58,7 +58,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
               <h4 id="dirama-vst3-title"><a href={`${catalog}dirama-vst3/`}>Dirama<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Sovrapponi fino a quattro registrazioni e scegli un motore diverso per ciascuna. Inizia con Radura, uno dei cinque nuovi preset Signature. Unisce la kalimba a due percussioni in legno e al suono di un ruscello nel bosco. Esplora cinque motori e 25 registrazioni acustiche." : "Layer up to four recordings and choose a different engine for each. Start with Radura, one of five new Signature presets. It layers a kalimba with two wooden percussion sounds and a forest stream. Explore five engines and 25 acoustic recordings."}</p>
+              <p className="officina-description">{italian ? "Prova Radura, uno dei cinque nuovi preset Signature. Sentirai una kalimba, due percussioni di legno e un ruscello nel bosco. Dirama offre 25 registrazioni acustiche. Puoi sovrapporne fino a quattro e scegliere per ciascuna uno dei cinque motori di riproduzione." : "Try Radura, one of five new Signature presets. You’ll hear a kalimba, two wooden percussion sounds and a stream in the woods. Dirama comes with 25 acoustic recordings. You can layer up to four at a time and choose one of five playback engines for each."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
@@ -90,7 +90,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Effetto audio" : "Audio effect"}</p>
               <h4 id="emberfield-vst3-title"><a href={`${catalog}emberfield-vst3/`}>Emberfield<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Disegna una curva di ritardo per far risuonare gli acuti di un accordo prima delle note basse. Regola il feedback per frequenza, segui le ripetizioni nello spettrogramma e premi Freeze per trattenere la coda. Include 16 preset e 10 suoni della raccolta Originals." : "Draw a curve to make the high notes of a chord echo before the bass. Shape feedback by frequency, watch the repeats in the spectrogram and press Freeze to hold the tail. Includes 16 presets and 10 more in Originals."}</p>
+              <p className="officina-description">{italian ? "Disegna una curva per far arrivare l’eco delle note acute di un accordo prima di quella dei bassi. Regola il feedback per decidere quali frequenze continuano a ripetersi. Puoi seguire gli echi sullo spettrogramma e premere Freeze per prolungare la coda. Trovi 16 preset e altri 10 nella raccolta Originals." : "Draw a curve to make the high notes of a chord echo before the bass. Adjust the feedback to choose which frequencies keep repeating. You can follow the echoes on the spectrogram and press Freeze to hold the tail. There are 16 presets, plus another 10 in Originals."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
@@ -122,7 +122,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Effetto audio" : "Audio effect"}</p>
               <h4 id="plateau-vst3-title"><a href={`${catalog}plateau-vst3/`}>Plateau<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Un riverbero stereo a piastra con cinque algoritmi e 62 preset. Il grafico mostra quanto a lungo risuonano i bassi e gli acuti. Aggiungi lo shimmer o usa Capture per trattenere la coda. Basato su Plateau di Valley Audio." : "Shape a stereo plate reverb with five algorithms and 62 presets. Use the decay graph to see how long the bass and treble ring. Add shimmer or hold the tail with Capture. Based on Valley Audio’s Plateau."}</p>
+              <p className="officina-description">{italian ? "Plateau è un riverbero stereo a piastra basato su Plateau di Valley Audio. Puoi scegliere fra cinque algoritmi e 62 preset. Il grafico mostra quanto a lungo risuonano i bassi e gli acuti. Puoi aggiungere lo shimmer o usare Capture per prolungare la coda del riverbero." : "Plateau is a stereo plate reverb based on Valley Audio’s Plateau. Choose from five algorithms and 62 presets. The graph shows how long the lows and highs ring out. You can add shimmer or use Capture to hold the reverb tail."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">{italian ? "macOS 13+ · Apple silicon · Host VST3" : "macOS 13+ · Apple silicon · VST3 host"}</p>
@@ -157,7 +157,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             <div>
               <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
               <h4 id="asteroidi-title"><a href="/officina/asteroidi/" hrefLang="en">Asteroidi 2.0<HomeIcon icon="out" /></a></h4>
-              <p className="officina-description">{italian ? "Trasforma i rimbalzi delle particelle in melodie e accordi. Parti da uno degli 86 preset, sposta i pianeti per deviare le traiettorie e cattura fino a 16 battute in una clip MIDI." : "Turn bouncing particles into melodies and chords. Start with one of 86 presets, move the planets to bend the paths and capture up to 16 bars as a MIDI clip."}</p>
+              <p className="officina-description">{italian ? "In Asteroidi i rimbalzi delle particelle diventano melodie e accordi. Scegli uno degli 86 preset e sposta un pianeta. Le traiettorie cambiano e con loro cambia il ritmo. Puoi salvare fino a 16 battute in una clip MIDI." : "In Asteroidi, bouncing particles play melodies and chords. Pick one of the 86 presets and move a planet. Listen to how the rhythm changes as the particles take different paths. You can capture up to 16 bars in a MIDI clip."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>
@@ -178,7 +178,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
             <div>
               <p className="project-kicker">{italian ? "Generatore MIDI" : "MIDI generator"}</p>
               <h4 id="genesi-title"><a href="/officina/genesi/" hrefLang="en">Genesi<HomeIcon icon="out" /></a></h4>
-              <p className="officina-description">{italian ? "Disegna un motivo su una griglia che evolve e trasforma le celle in note MIDI. Imposta velocità e movimento per ciascuna delle quattro voci e scegli una scala per la melodia. Le nuove istanze partono con la regola Brian’s Brain." : "Draw a pattern on an evolving grid and turn its cells into MIDI notes. Give four independent voices their own rates and movement, and shape the melody with a scale. New instances start with the Brian’s Brain rule."}</p>
+              <p className="officina-description">{italian ? "Disegna una figura sulla griglia e scegli una scala. Mentre la figura cambia, quattro voci leggono le celle e le trasformano in note MIDI. Per ogni voce puoi scegliere la velocità e il percorso. All’avvio Genesi usa la regola Brian’s Brain." : "Draw a pattern on the grid and choose a scale. As the pattern changes, four voices read the cells and play MIDI notes. You decide how fast each voice moves and which path it takes. Genesi starts with a rule called Brian’s Brain."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max for Live</p>
@@ -200,7 +200,7 @@ export function OfficinaSection({ italian = false }: { italian?: boolean }) {
               <p className="project-kicker">{italian ? "Strumento" : "Instrument"}</p>
               <h4 id="anello-title"><a href="/officina/anello/" hrefLang="en">Anello<HomeIcon icon="out" /></a></h4>
               <p className="officina-byline">by bassimat</p>
-              <p className="officina-description">{italian ? "Oscillatore stereo Shepard–Risset per glissandi che sembrano salire o scendere all’infinito. Suonalo via MIDI o usalo come drone continuo. Include sei preset." : "A stereo Shepard–Risset oscillator for tones that seem to rise or fall forever. Play it from MIDI or let it run as a drone. Includes six presets."}</p>
+              <p className="officina-description">{italian ? "Tieni premuta una nota e sentirai un suono che sembra salire o scendere all’infinito. Anello crea quest’illusione con un oscillatore stereo Shepard–Risset. Puoi suonarlo via MIDI o lasciarlo suonare come un drone. Hai a disposizione sei preset." : "Hold a note and you’ll hear a tone that seems to rise or fall forever. Anello uses a stereo Shepard–Risset oscillator to create that illusion. You can play it via MIDI or let it run as a drone. It comes with six presets."}</p>
             </div>
             <div className="officina-downloads">
               <p className="officina-requirements">Ableton Live 12 · Max 9</p>

@@ -220,8 +220,8 @@ export default function Home() {
             <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
             <div className="sounds-copy">
               <p className="section-number">04 — FREESOUND ARCHIVE</p>
-              <h3>A public archive of texture.</h3>
-              <p>Field recordings, generated sounds and transformed everyday moments—shared for other people to discover, use and reshape.</p>
+              <h3>Sounds I’ve recorded and made</h3>
+              <p>I share field recordings, sounds I make with synths and everyday noises I’ve reworked. I put them on Freesound so you can find a sound you like and make it your own.</p>
               <div className="sound-topics" aria-label="Sound archive topics">
                 <span>FIELD RECORDING</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVE</span><span>GRANULAR</span>
               </div>

@@ -202,8 +202,8 @@ export default function HomeItaliano() {
             <div className="sounds-orbit" aria-hidden="true"><span /><span /><span /><i /></div>
             <div className="sounds-copy">
               <p className="section-number">04 — ARCHIVIO FREESOUND</p>
-              <h3>Un archivio aperto di texture sonore.</h3>
-              <p>Registrazioni sul campo, suoni generati e frammenti del quotidiano trasformati — condivisi perché altri possano scoprirli, usarli e trasformarli ancora.</p>
+              <h3>I suoni che registro e quelli che creo</h3>
+              <p>Su Freesound pubblico registrazioni sul campo, suoni di sintesi e rumori di tutti i giorni che ho rielaborato. Li condivido perché tu possa usarli nei tuoi progetti e trasformarli a modo tuo.</p>
               <div className="sound-topics" aria-label="Temi dell’archivio sonoro">
                 <span>REGISTRAZIONI</span><span>AMBIENT</span><span>FOLEY</span><span>GENERATIVO</span><span>GRANULARE</span>
               </div>

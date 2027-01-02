@@ -35,18 +35,18 @@ export function AliseoHomeSection({ italian = false }: { italian?: boolean }) {
         <div className="aliseo-home-card">
           <a className="aliseo-home-art" href={href} data-aliseo-action="discover" aria-label={italian ? "Scopri Aliseo" : "Discover Aliseo"}><HomeArt italian={italian} /></a>
           <div className="aliseo-home-copy">
-            <p>{italian ? "Uno spazio di lavoro nativo per iPad con cui preparare, trasferire, registrare e proteggere campioni tra iPad e Digitakt II, senza passare dal computer." : "A native iPad workspace for preparing, transferring, recording and protecting samples between iPad and Digitakt II—without returning to a computer."}</p>
+            <p>{italian ? "Ho creato Aliseo, un’app nativa per iPad, per lavorare con il Digitakt II senza passare dal computer. Puoi preparare i campioni, trasferirli da un dispositivo all’altro, registrare l’uscita del Digitakt e fare un backup dei progetti con i relativi campioni." : "I built Aliseo as a native iPad app for the Digitakt II. You can prepare samples and move them between the two devices, record the Digitakt’s output and back up your projects with their samples. You don’t need a computer."}</p>
             <ol>{verbs.map((verb, index) => <li key={verb}><b>0{index + 1}</b>{verb}</li>)}</ol>
             <div className="aliseo-home-meta"><span>IPADOS 17+</span><span>DIGITAKT II</span></div>
             <a className="aliseo-home-link" href={href} data-aliseo-action="discover">{italian ? "Scopri Aliseo" : "Discover Aliseo"} <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <p className="project-description">
-          {italian ? "Esplora anche il " : "Also explore the "}
+          {italian ? "Curo anche il " : "I also maintain the "}
           <a href="https://bassimatte.github.io/digitakt-mod-index/">Digitakt Mod Index</a>
           {italian
-            ? ", il mio catalogo indipendente di firmware modificati per Elektron Digitakt e Digitakt II, compatibilità del sistema operativo e test su hardware."
-            : ", my independent directory of Elektron Digitakt and Digitakt II firmware mods, OS compatibility and hardware test reports."}
+            ? ", un catalogo indipendente delle modifiche al firmware di Elektron Digitakt e Digitakt II. Ci trovi le versioni compatibili del sistema operativo e i resoconti delle prove fatte direttamente sui due modelli."
+            : ", an independent directory of firmware mods for the Elektron Digitakt and Digitakt II. It lists compatible OS versions and includes reports from tests on the hardware."}
         </p>
       </section>
     </>
