@@ -8,23 +8,23 @@ const site = "https://bassimatte.github.io";
 const entries = [
   {
     product: mantice,
-    en: { type: "Ambient drone synthesizer", summary: "Blend FM, subtractive, granular, and wavetable layers into evolving drones." },
-    it: { type: "Sintetizzatore per droni ambient", summary: "Combina livelli di sintesi FM, sottrattiva, granulare e wavetable per creare droni in evoluzione." },
+    en: { type: "Ambient drone synthesizer", summary: "Hold one note and listen to the drone change. Mix FM, subtractive, granular and wavetable sounds." },
+    it: { type: "Sintetizzatore per droni ambient", summary: "Tieni premuta una nota e ascolta come cambia il drone. Combina suoni FM, sottrattivi, granulari e wavetable." },
   },
   {
     product: dirama,
-    en: { type: "Layered sample instrument", summary: "Layer up to four acoustic recordings and transform each with its own sound engine." },
-    it: { type: "Strumento per campioni a livelli", summary: "Sovrapponi fino a quattro registrazioni acustiche e trasforma ciascuna con il suo motore sonoro." },
+    en: { type: "Layered sample instrument", summary: "Play up to four recordings with one key. Choose a different sound engine for each layer." },
+    it: { type: "Campionatore multistrato", summary: "Suona fino a quattro registrazioni con un solo tasto. Scegli un motore sonoro diverso per ogni campione." },
   },
   {
     product: emberfield,
-    en: { type: "Stereo spectral delay", summary: "Draw delay and feedback curves by frequency, or use Freeze to hold the echoes." },
-    it: { type: "Delay spettrale stereo", summary: "Disegna curve di ritardo e feedback per frequenza oppure usa Freeze per trattenere gli echi." },
+    en: { type: "Stereo spectral delay", summary: "Set different delay times for low and high frequencies. Use Freeze to keep the echoes going." },
+    it: { type: "Delay spettrale stereo", summary: "Imposta tempi di ritardo diversi per le frequenze alte e basse. Usa Freeze per far durare gli echi." },
   },
   {
     product: plateau,
-    en: { type: "Stereo plate reverb", summary: "Choose from five reverb algorithms and see how long the bass and treble ring on the decay graph." },
-    it: { type: "Riverbero stereo a piastra", summary: "Scegli fra cinque algoritmi di riverbero e osserva quanto risuonano bassi e acuti nel grafico del decadimento." },
+    en: { type: "Stereo plate reverb", summary: "Try five types of reverb. The graph shows how long low and high frequencies ring out." },
+    it: { type: "Riverbero stereo a piastra", summary: "Prova cinque tipi di riverbero. Il grafico mostra quanto durano le frequenze basse e alte." },
   },
 ];
 
@@ -34,7 +34,7 @@ const copy = {
     title: "Free VST3 Plug-ins for Apple Silicon Mac",
     description: "Explore four free VST3 plug-ins by Matteo Bassi for Apple silicon Mac. Compare MANTICE, Dirama, Emberfield, and Plateau and find their downloads and installation guides.",
     heading: "Free VST3 plug‑ins for Mac",
-    intro: "Two instruments and two audio effects by Matteo Bassi. Explore the interfaces, compare macOS requirements, and find the download and installation guide for each plug-in.",
+    intro: "I made two instruments and two effects for Mac. Check the macOS version on each card before you download a plug-in.",
     requirements: "Apple silicon · VST3-compatible DAW",
     skip: "Skip to content", navigation: "VST3 catalog navigation", collection: "VST3 plug-ins",
     details: "Details & download", max: "Explore Max for Live", back: "Portfolio",
@@ -44,7 +44,7 @@ const copy = {
     title: "Plug-in VST3 gratuiti per Mac con Apple silicon",
     description: "Scopri quattro plug-in VST3 gratuiti di Matteo Bassi per Mac con Apple silicon. Confronta MANTICE, Dirama, Emberfield e Plateau, con download e istruzioni di installazione.",
     heading: "Plug‑in VST3 gratuiti per Mac",
-    intro: "Due strumenti e due effetti audio di Matteo Bassi. Esplora le interfacce, confronta i requisiti di macOS e trova il download e le istruzioni per installare ogni plug-in.",
+    intro: "Ho creato due strumenti e due effetti per Mac. Prima di scaricare un plug-in, controlla la versione di macOS indicata sulla scheda.",
     requirements: "Apple silicon · DAW compatibile con VST3",
     skip: "Vai al contenuto", navigation: "Navigazione del catalogo VST3", collection: "Plug-in VST3",
     details: "Dettagli e download", max: "Esplora Max for Live", back: "Portfolio",

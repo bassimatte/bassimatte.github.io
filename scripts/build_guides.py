@@ -194,7 +194,7 @@ def page(path,title,description,content,kind='TechArticle',extra=None,*,exercise
 <main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
 ''')
 
-def faq_name(k):
+def product_name(k):
     item=data[k]
     if 'faq' in item:  # GLORB maintains its own FAQ.
         return item['name']
@@ -202,7 +202,7 @@ def faq_name(k):
 
 def faq_page(k,d,path):
     faq=d['answers']
-    name=faq_name(k)
+    name=product_name(k)
     title=name+' FAQ'
     subject={'Browser':'Browser instrument','VST3':d['subject'],
              'Max for Live':'Max for Live','iPad':'iPad · Digitakt II'}[d['format']]
@@ -229,17 +229,23 @@ def faq_page(k,d,path):
         help_links.append(link(d['url']+'#installation','Installation instructions →'))
     help_links.append(link(d['rights'],rights))
     parts.append('<h2>More help</h2><nav aria-label="More help">'+''.join(help_links)+'</nav>')
-    related=''.join(link(guide(j),faq_name(j)+(' · Browser' if data[j]['format']=='Browser' else ''),
+    related=''.join(link(guide(j),product_name(j)+(' · Browser' if data[j]['format']=='Browser' else ''),
                          button=i==0) for i,j in enumerate(d['related']))
     parts.append('<h2>Other instruments</h2><nav aria-label="Other instruments">'+related+'</nav>')
     page(path,title,faq['intro'],'\n'.join(parts),'FAQPage',{'mainEntity':entities})
+
+resource_labels = {
+    'sci-fi-sound-generator': 'Sci-fi sound generator',
+    '8-bit-sound-generator': '8-bit sound generator',
+    'ui-sound-generator': 'UI sound generator',
+}
 
 index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'
 for fmt in dict.fromkeys(d['format'] for d in data.values()):
     index+=f'<h2>{fmt}</h2><div class="grid">'
     for k,d in data.items():
         if d['format']==fmt:
-            index+=f'<a href="{guide(k)}"><b>{esc(d["name"])} ↗</b>{esc(d["subject"])}</a>'
+            index+=f'<a href="{guide(k)}"><b>{esc(product_name(k))} ↗</b>{esc(d["subject"])}</a>'
     index+='</div>'
 page('/guides/','Instrument guides for browser, VST3, Max for Live and iPad','Listen to examples, try a first patch and find workflows and answers for bassimat instruments.',index,'CollectionPage')
 for k,d in data.items():
@@ -266,7 +272,9 @@ for k,d in data.items():
         cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
         guided_exercise(k,d,faq,entry,example)
     if d['further']:
-        cards+=''.join(link('/'+k+'/'+slug+'/',slug.replace('-',' ').capitalize()+' ↗') for slug in d['further'])
+        for slug in d['further']:
+            title = resource_labels.get(slug, slug.replace('-', ' ').capitalize())
+            cards += link('/'+k+'/'+slug+'/', title+' ↗')
     if d.get('support'):
         rights+='<h2>Optional support</h2><p>'+esc(d['support'])+'</p>'+link('/support/','♡ Support '+d['name'])
     overview=main_guide(k,d,faq,example,cards,rights)

@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/app/globals.css?v=homepage-navigation-20261228">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<style>main.device{max-width:1120px;margin:auto;padding:clamp(20px,5vw,68px)}.device h1{font-size:clamp(36px,7vw,80px);line-height:1.04;margin:36px 0 16px}.device h2{font-size:clamp(22px,3vw,34px);margin:24px 0 12px}.device nav{display:flex;flex-wrap:wrap;gap:22px}.device nav a{text-decoration:underline}.device .officina-card{margin:28px 0}.device .recipe{max-width:65ch;line-height:1.65;margin-bottom:40px}</style>
+<link rel="stylesheet" href="/public/mantice-vst3.css">
 <script src="/public/analytics.js" defer></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script>
 <script type="application/ld+json">{
@@ -32,7 +32,9 @@
   "downloadUrl": "https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip",
   "softwareRequirements": "Ableton Live 12 with Max for Live"
 }</script>
-</head><body>
+</head>
+<body>
+<div class="mantice-product">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header portfolio-header">
   <a class="wordmark" href="/" aria-label="Matteo Bassi, home">
@@ -59,28 +61,49 @@
     <a href="/it/officina/asteroidi/" hreflang="it" lang="it" aria-label="Italiano">IT</a>
   </div>
 </header>
-<main id="main" class="device">
-<nav><a href="/">Matteo Bassi / bassimat</a><a href="/#max-for-live">Max for Live</a><a href="/officina/">VST3</a></nav>
-<h1>Asteroidi 2.0</h1><p>Particle MIDI sequencer for Ableton Live · Max for Live</p>
-<article class="officina-card" aria-labelledby="asteroidi-title">
-          <img class="officina-screenshot" src="/public/officina/asteroidi-2.png" width="2976" height="501" loading="eager" decoding="async" alt="Asteroidi 2.0 Play tab with the Tidal Choir preset" >
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">MIDI Effect</p>
-              <h2 id="asteroidi-title">Asteroidi 2.0</h2>
-              <p class="officina-description">Asteroidi sends MIDI notes to another instrument in Live. Put it before a piano and move a planet. The notes change as the particles bounce. You can save up to 16 bars as a MIDI clip.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">Download ZIP <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/asteroidi/" hreflang="en">Guide</a>
-              </div>
-            </div>
-          </div>
-        </article>
-<h2>Try it in Live</h2><p class="recipe">Put Asteroidi before a piano or mallet instrument on a MIDI track. Start with Tidal Choir. Move one planet and listen for changes in the rhythm of collisions. Capture a phrase as a MIDI clip before moving the next planet. <a class="text-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">GitHub tutorial <span aria-hidden="true">↗</span></a></p>
-<nav><a href="/officina/genesi/">Genesi</a> <a href="/officina/anello/">Anello</a> <a href="/support/">Support bassimat</a></nav>
+<nav class="page-section-nav" aria-label="Asteroidi 2.0 navigation">
+  <a href="/#max-for-live">Max for Live</a>
+  <a href="/officina/">VST3 catalog</a>
+</nav>
+<main id="main">
+  <section class="mantice-hero" id="asteroidi" aria-labelledby="asteroidi-title" data-portfolio-project="asteroidi">
+    <div class="mantice-intro">
+      <p class="mantice-byline">Particle MIDI sequencer · Max for Live</p>
+      <h1 id="asteroidi-title">Asteroidi 2.0</h1>
+      <p class="mantice-lead">Asteroidi sends MIDI notes to another instrument in Live. Put it before a piano and move a planet. The notes change as the particles bounce. You can save up to 16 bars as a MIDI clip.</p>
+      <div class="mantice-actions">
+        <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l/raw/refs/heads/main/Asteroidi-2.0-bsl-1.1.zip">Download ZIP <span aria-hidden="true">↓</span></a>
+        <a class="mantice-link" href="/guides/asteroidi/" hreflang="en">Guide</a>
+        <a class="mantice-link" href="#try">Try it in Live <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="mantice-spec">Ableton Live 12 · Max 9</p>
+    </div>
+    <figure class="mantice-preview">
+      <a href="/public/officina/asteroidi-2.png" aria-label="Enlarge Asteroidi 2.0"><img src="/public/officina/asteroidi-2.png" width="2976" height="501" loading="eager" decoding="async" alt="Asteroidi 2.0 Play tab with the Tidal Choir preset"></a>
+      <figcaption>Tidal Choir in the Play tab.</figcaption>
+    </figure>
+  </section>
+  <section class="mantice-section mantice-install" id="try" aria-labelledby="try-title">
+    <h2 id="try-title">Try it in Live</h2>
+    <div>
+      <ol>
+          <li>On a MIDI track, put Asteroidi before a piano or a marimba. Choose <strong>Tidal Choir</strong>.</li>
+          <li>Start playback in Live. Move one planet and listen to how the rhythm changes as the particles bounce.</li>
+          <li>Open <strong>Capture</strong>. After four bars, click <strong>4 bars</strong> to keep the phrase as a MIDI clip.</li>
+      </ol>
+      <a class="mantice-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">GitHub tutorial <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 </main>
-<footer><p class="footer-name">Matteo Bassi <span>/ bassimat</span></p><div class="footer-links"><a href="/guides/" hreflang="en">All guides</a></div></footer>
-</body></html>
+<footer>
+  <p class="footer-name"><a href="/">Matteo Bassi <span>/ bassimat</span></a></p>
+  <div class="footer-links">
+    <a href="/guides/" hreflang="en">All guides</a>
+    <a href="/officina/genesi/">Genesi</a>
+    <a href="/officina/anello/">Anello</a>
+    <a href="/support/">Support bassimat</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

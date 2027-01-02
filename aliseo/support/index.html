@@ -7,36 +7,92 @@
   <meta name="description" content="Get help connecting your Digitakt II, recording USB audio, and transferring samples with Aliseo.">
   <link rel="canonical" href="https://bassimatte.github.io/aliseo/support/">
   <link rel="icon" type="image/png" href="/public/favicon-open-orbit.png">
-  <link rel="stylesheet" href="/public/aliseo.css">
+  <link rel="stylesheet" href="/app/globals.css">
+  <link rel="stylesheet" href="/guides/library.css?v=site-header">
+  <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
+  <script src="/public/home-navigation.js?v=site-header" defer></script>
 </head>
 <body>
-  <main class="aliseo-help" id="main">
-    <a class="aliseo-help-back" href="/aliseo/">Aliseo</a>
-    <h1>Aliseo Support</h1>
-    <p>Aliseo runs on iPadOS 17 or later. Digitakt browsing, transfers, and recording require an Elektron Digitakt II and a USB data connection.</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header portfolio-header">
+  <a class="wordmark" href="/" aria-label="Matteo Bassi, home">
+    <span class="wordmark-mark">MB</span><span class="wordmark-handle">/ bassimat</span>
+  </a>
+  <nav class="portfolio-desktop-nav" aria-label="Primary navigation">
+    <a href="/#instruments">Browser Instruments</a>
+    <a href="/#officina">VST3 &amp; Max for Live</a>
+    <a href="/#listen">Listen</a>
+    <a href="/#aliseo">Aliseo</a>
+  </nav>
+  <details class="portfolio-mobile-menu">
+    <summary>Menu <span aria-hidden="true"></span></summary>
+    <nav class="portfolio-mobile-nav" aria-label="Primary navigation">
+      <a href="/#instruments">Browser Instruments</a>
+      <a href="/#officina">VST3 &amp; Max for Live</a>
+      <a href="/#listen">Listen</a>
+      <a href="/#aliseo">Aliseo</a>
+    </nav>
+  </details>
+  <div class="language-switcher" aria-label="Language selection">
+    <a href="/aliseo/support/" hreflang="en" lang="en" aria-label="English" class="active" aria-current="page">EN</a>
+    <i aria-hidden="true">/</i>
+    <a href="/it/" hreflang="it" lang="it" aria-label="Pagina iniziale in italiano" title="Pagina iniziale in italiano">IT</a>
+  </div>
+</header>
+<div class="guide-library">
+  <main id="main">
+    <small>Aliseo / iPad app</small>
+    <h1>Aliseo support</h1>
+    <p class="lead">You’ll need iPadOS 17 or later. To browse samples, transfer files or record audio, connect your Digitakt II to the iPad with a USB data cable.</p>
+    <nav aria-label="Aliseo">
+      <a class="button button-primary" href="/aliseo/">View Aliseo</a>
+      <a href="/guides/aliseo/">Read the guide</a>
+      <a href="/guides/aliseo/faq/">FAQ</a>
+      <a href="/aliseo/privacy/">Privacy Policy</a>
+    </nav>
 
     <section aria-labelledby="connection">
-      <h2 id="connection">Digitakt II does not appear</h2>
-      <p>On the Digitakt, open <strong>Settings → System → USB Config</strong> and select <strong>USB Audio/MIDI</strong>. Connect it to the iPad with a USB data cable and tap <strong>Refresh</strong> in Aliseo. If you use a hub, try a direct connection to rule out the hub or cable.</p>
+      <h2 id="connection">My Digitakt II doesn’t appear</h2>
+      <ol>
+        <li>On the Digitakt II, go to <strong>Settings → System → USB Config</strong> and select <strong>USB Audio/MIDI</strong>.</li>
+        <li>Connect it to your iPad and tap <strong>Refresh</strong> in Aliseo.</li>
+        <li>If you’re using a hub, try plugging the Digitakt II directly into the iPad. Check that the cable supports data transfer.</li>
+      </ol>
     </section>
 
     <section aria-labelledby="recording">
-      <h2 id="recording">No audio when recording</h2>
-      <p>On the Digitakt, set <strong>Audio Routing → USB OUT</strong> to <strong>MAIN</strong>. Choose a writable folder in Aliseo, allow microphone access in iPad Settings, then open Capture Setup and check for signal while the Digitakt plays.</p>
+      <h2 id="recording">My recording is silent</h2>
+      <ol>
+        <li>On the Digitakt II, set <strong>Audio Routing → USB OUT</strong> to <strong>MAIN</strong>.</li>
+        <li>In iPad Settings, allow Aliseo to use the microphone.</li>
+        <li>In Aliseo, choose a folder you can save files to. Open <strong>Capture Setup</strong> and play a pattern. Check that the meters move.</li>
+      </ol>
     </section>
 
     <section aria-labelledby="transfers">
-      <h2 id="transfers">A transfer stops or a sample will not preview</h2>
-      <p>Stop the active transfer if needed, reconnect, refresh, and try again with a single user sample. If a cloud file is still downloading, let it finish before retrying. Digitakt II restricts downloads of Factory samples, so audition those on the device.</p>
+      <h2 id="transfers">A transfer stops or a sample won’t play</h2>
+      <p>Stop the transfer, reconnect the Digitakt II and tap <strong>Refresh</strong>. Try transferring just one of your own samples.</p>
+      <p>If the file is in cloud storage, wait for it to finish downloading. For Factory samples, listen on the Digitakt II itself. The device restricts downloads of those samples.</p>
     </section>
 
     <section aria-labelledby="contact">
-      <h2 id="contact">Contact support</h2>
-      <p>Email <a href="mailto:bassi.matteo@gmail.com?subject=Aliseo%20support">bassi.matteo@gmail.com</a> or use <strong>Settings → Report a Problem</strong> in Aliseo. Include the iPad model, iPadOS version, Aliseo version and build from About, Digitakt II firmware version, USB connection, and the steps that reproduce the issue.</p>
-      <p>For a connection, transfer, or project issue, you can optionally attach the report from <strong>Settings → Share Diagnostics</strong>. Review it before sharing because it may include project slot names.</p>
+      <h2 id="contact">Still stuck?</h2>
+      <p>Email me at <a href="mailto:bassi.matteo@gmail.com?subject=Aliseo%20support">bassi.matteo@gmail.com</a> or open <strong>Settings → Report a Problem</strong> in Aliseo.</p>
+      <p>Tell me what you did and what happened. Please include the following details.</p>
+      <ul>
+        <li>Your iPad model and iPadOS version</li>
+        <li>The Aliseo version and build number shown in <strong>About</strong></li>
+        <li>Your Digitakt II firmware version and how you connected it to the iPad</li>
+      </ul>
+      <p>For connection, transfer or project issues, you can also attach a report from <strong>Settings → Share Diagnostics</strong>. Check it first, as it may include project slot names.</p>
     </section>
-
-    <div class="aliseo-help-links"><a href="/aliseo/privacy/">Privacy Policy</a></div>
   </main>
+  <footer>
+    <a href="/">Matteo Bassi</a>
+    <a href="/guides/">All guides</a>
+    <a href="/officina/">VST3 catalog</a>
+    <a href="/support/">Support my work</a>
+  </footer>
+</div>
 </body>
 </html>

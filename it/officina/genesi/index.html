@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/app/globals.css?v=homepage-navigation-20261228">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<style>main.device{max-width:1120px;margin:auto;padding:clamp(20px,5vw,68px)}.device h1{font-size:clamp(36px,7vw,80px);line-height:1.04;margin:36px 0 16px}.device h2{font-size:clamp(22px,3vw,34px);margin:24px 0 12px}.device nav{display:flex;flex-wrap:wrap;gap:22px}.device nav a{text-decoration:underline}.device .officina-card{margin:28px 0}.device .recipe{max-width:65ch;line-height:1.65;margin-bottom:40px}</style>
+<link rel="stylesheet" href="/public/mantice-vst3.css">
 <script src="/public/analytics.js" defer></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script>
 <script type="application/ld+json">{
@@ -32,7 +32,9 @@
   "downloadUrl": "https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip",
   "softwareRequirements": "Ableton Live 12 con Max for Live"
 }</script>
-</head><body>
+</head>
+<body>
+<div class="mantice-product">
 <a class="skip-link" href="#main">Vai al contenuto</a>
 <header class="site-header portfolio-header">
   <a class="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale">
@@ -59,28 +61,49 @@
     <a href="/it/officina/genesi/" hreflang="it" lang="it" aria-label="Italiano" class="active" aria-current="page">IT</a>
   </div>
 </header>
-<main id="main" class="device">
-<nav><a href="/it/">Matteo Bassi / bassimat</a><a href="/it/#max-for-live">Max for Live</a><a href="/it/officina/">VST3</a></nav>
-<h1>Genesi</h1><p>Generatore MIDI ad automi cellulari per Ableton Live · Max for Live</p>
-<article class="officina-card" id="genesi" aria-labelledby="genesi-title">
-          <img class="officina-screenshot" src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="eager" decoding="async" alt="Scheda Grid di Genesi in Ableton Live" >
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Effetto MIDI</p>
-              <h2 id="genesi-title">Genesi</h2>
-              <p class="officina-description">Genesi trasforma una griglia che cambia nel tempo in note MIDI. Inseriscilo prima di un sintetizzatore in Live e disegna una figura. Fino a quattro voci possono seguire la griglia a velocità diverse.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">Ableton Live 12 · Max for Live</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/genesi/" hreflang="en">Guida (EN)</a>
-              </div>
-            </div>
-          </div>
-        </article>
-<h2>Provalo in Live</h2><p class="recipe">Inserisci Genesi prima di un sintetizzatore. Disegna un piccolo gruppo di celle e parti con una sola voce. Scegli una scala, poi aggiungi una seconda voce più lenta. Ascolta quali note hanno in comune le due voci mentre la griglia cambia. <a class="text-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Tutorial su GitHub (EN) <span aria-hidden="true">↗</span></a></p>
-<nav><a href="/it/officina/asteroidi/">Asteroidi</a> <a href="/it/officina/anello/">Anello</a> <a href="/it/support/">Sostieni bassimat</a></nav>
+<nav class="page-section-nav" aria-label="Navigazione Genesi">
+  <a href="/it/#max-for-live">Max for Live</a>
+  <a href="/it/officina/">Catalogo VST3</a>
+</nav>
+<main id="main">
+  <section class="mantice-hero" id="genesi" aria-labelledby="genesi-title" data-portfolio-project="genesi">
+    <div class="mantice-intro">
+      <p class="mantice-byline">Generatore MIDI ad automi cellulari · Max for Live</p>
+      <h1 id="genesi-title">Genesi</h1>
+      <p class="mantice-lead">Genesi trasforma una griglia che cambia nel tempo in note MIDI. Inseriscilo prima di un sintetizzatore in Live e disegna una figura. Fino a quattro voci possono seguire la griglia a velocità diverse.</p>
+      <div class="mantice-actions">
+        <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Genesi-bsl-1.1.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
+        <a class="mantice-link" href="/guides/genesi/" hreflang="en">Guida (EN)</a>
+        <a class="mantice-link" href="#try">Provalo in Live <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="mantice-spec">Ableton Live 12 · Max for Live</p>
+    </div>
+    <figure class="mantice-preview">
+      <a href="/public/officina/genesi.svg?rev=vector1" aria-label="Ingrandisci Genesi"><img src="/public/officina/genesi.svg?rev=vector1" width="1700" height="460" loading="eager" decoding="async" alt="Scheda Grid di Genesi in Ableton Live"></a>
+      <figcaption>La scheda Grid con la regola Conway selezionata.</figcaption>
+    </figure>
+  </section>
+  <section class="mantice-section mantice-install" id="try" aria-labelledby="try-title">
+    <h2 id="try-title">Provalo in Live</h2>
+    <div>
+      <ol>
+          <li>Inserisci Genesi prima di un sintetizzatore su una traccia MIDI. Lascia attiva solo <strong>Voice A</strong>.</li>
+          <li>Disegna un piccolo gruppo di celle sulla griglia, scegli una scala e avvia la riproduzione in Live.</li>
+          <li>Attiva una seconda voce e abbassa il suo valore di <strong>Rate</strong>. Ascolta quali note hanno in comune le due voci.</li>
+      </ol>
+      <a class="mantice-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Tutorial su GitHub (EN) <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 </main>
-<footer><p class="footer-name">Matteo Bassi <span>/ bassimat</span></p><div class="footer-links"><a href="/guides/" hreflang="en">Tutte le guide (EN)</a></div></footer>
-</body></html>
+<footer>
+  <p class="footer-name"><a href="/it/">Matteo Bassi <span>/ bassimat</span></a></p>
+  <div class="footer-links">
+    <a href="/guides/" hreflang="en">Tutte le guide (EN)</a>
+    <a href="/it/officina/asteroidi/">Asteroidi</a>
+    <a href="/it/officina/anello/">Anello</a>
+    <a href="/it/support/">Sostieni bassimat</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

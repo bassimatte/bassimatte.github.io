@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/app/globals.css?v=homepage-navigation-20261228">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<style>main.device{max-width:1120px;margin:auto;padding:clamp(20px,5vw,68px)}.device h1{font-size:clamp(36px,7vw,80px);line-height:1.04;margin:36px 0 16px}.device h2{font-size:clamp(22px,3vw,34px);margin:24px 0 12px}.device nav{display:flex;flex-wrap:wrap;gap:22px}.device nav a{text-decoration:underline}.device .officina-card{margin:28px 0}.device .recipe{max-width:65ch;line-height:1.65;margin-bottom:40px}</style>
+<link rel="stylesheet" href="/public/mantice-vst3.css">
 <script src="/public/analytics.js" defer></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script>
 <script type="application/ld+json">{
@@ -32,7 +32,9 @@
   "downloadUrl": "https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip",
   "softwareRequirements": "Ableton Live 12 con Max for Live"
 }</script>
-</head><body>
+</head>
+<body>
+<div class="mantice-product">
 <a class="skip-link" href="#main">Vai al contenuto</a>
 <header class="site-header portfolio-header">
   <a class="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale">
@@ -59,29 +61,49 @@
     <a href="/it/officina/anello/" hreflang="it" lang="it" aria-label="Italiano" class="active" aria-current="page">IT</a>
   </div>
 </header>
-<main id="main" class="device">
-<nav><a href="/it/">Matteo Bassi / bassimat</a><a href="/it/#max-for-live">Max for Live</a><a href="/it/officina/">VST3</a></nav>
-<h1>Anello</h1><p>Oscillatore di Shepard–Risset per Ableton Live · Max for Live</p>
-<article class="officina-card" id="anello" aria-labelledby="anello-title">
-          <img class="officina-screenshot" src="/public/officina/anello.png" width="1422" height="454" loading="eager" decoding="async" alt="Anello in Ableton Live con spettro e forma d’onda in modalità Drone">
-          <div class="officina-card-body">
-            <div>
-              <p class="project-kicker">Strumento</p>
-              <h2 id="anello-title">Anello</h2>
-              <p class="officina-byline">di bassimat</p>
-              <p class="officina-description">Anello genera un suono che sembra salire o scendere all’infinito. Tieni premuta una nota MIDI per suonarlo oppure scegli Drone per lasciarlo suonare da solo.</p>
-            </div>
-            <div class="officina-downloads">
-              <p class="officina-requirements">Ableton Live 12 · Max 9</p>
-              <div class="officina-actions">
-                <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
-                <a class="button button-secondary" href="/guides/anello/" hreflang="en">Guida (EN)</a>
-              </div>
-            </div>
-          </div>
-        </article>
-<h2>Provalo in Live</h2><p class="recipe">Carica Anello su una traccia MIDI. Tieni premuta una nota per sentire come il suono sembra muoversi senza fermarsi. Passa alla modalità Drone e suona un accordo sopra il drone. Tieni lo stesso accordo e confronta il movimento ascendente con quello discendente. <a class="text-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">Codice su GitHub (EN) <span aria-hidden="true">↗</span></a></p>
-<nav><a href="/it/officina/asteroidi/">Asteroidi</a> <a href="/it/officina/genesi/">Genesi</a> <a href="/it/support/">Sostieni bassimat</a></nav>
+<nav class="page-section-nav" aria-label="Navigazione Anello">
+  <a href="/it/#max-for-live">Max for Live</a>
+  <a href="/it/officina/">Catalogo VST3</a>
+</nav>
+<main id="main">
+  <section class="mantice-hero" id="anello" aria-labelledby="anello-title" data-portfolio-project="anello">
+    <div class="mantice-intro">
+      <p class="mantice-byline">Oscillatore di Shepard–Risset · Max for Live</p>
+      <h1 id="anello-title">Anello</h1>
+      <p class="mantice-lead">Anello genera un suono che sembra salire o scendere all’infinito. Tieni premuta una nota MIDI per suonarlo oppure scegli Drone per lasciarlo suonare da solo.</p>
+      <div class="mantice-actions">
+        <a class="button button-primary" href="https://raw.githubusercontent.com/bassimatte/officina-m4l/main/Anello-for-Max-for-Live.zip">Scarica ZIP <span aria-hidden="true">↓</span></a>
+        <a class="mantice-link" href="/guides/anello/" hreflang="en">Guida (EN)</a>
+        <a class="mantice-link" href="#try">Provalo in Live <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="mantice-spec">Ableton Live 12 · Max 9</p>
+    </div>
+    <figure class="mantice-preview">
+      <a href="/public/officina/anello.png" aria-label="Ingrandisci Anello"><img src="/public/officina/anello.png" width="1422" height="454" loading="eager" decoding="async" alt="Anello in Ableton Live con spettro e forma d’onda in modalità Drone"></a>
+      <figcaption>Lo spettro e la forma d’onda in modalità Drone.</figcaption>
+    </figure>
+  </section>
+  <section class="mantice-section mantice-install" id="try" aria-labelledby="try-title">
+    <h2 id="try-title">Provalo in Live</h2>
+    <div>
+      <ol>
+          <li>Abbassa il volume di una traccia MIDI. Carica Anello e tieni premuta una nota in modalità <strong>MIDI</strong>.</li>
+          <li>Passa a <strong>Drone</strong>. Suona un accordo su un’altra traccia e tienilo premuto.</li>
+          <li>Senza cambiare accordo, imposta <strong>Rate</strong> prima su <strong>−1</strong> e poi su <strong>+1</strong>. Ascolta il suono scendere e poi risalire.</li>
+      </ol>
+      <a class="mantice-link" hreflang="en" href="https://github.com/bassimatte/officina-m4l/tree/main/Anello">Codice su GitHub (EN) <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 </main>
-<footer><p class="footer-name">Matteo Bassi <span>/ bassimat</span></p><div class="footer-links"><a href="/guides/" hreflang="en">Tutte le guide (EN)</a></div></footer>
-</body></html>
+<footer>
+  <p class="footer-name"><a href="/it/">Matteo Bassi <span>/ bassimat</span></a></p>
+  <div class="footer-links">
+    <a href="/guides/" hreflang="en">Tutte le guide (EN)</a>
+    <a href="/it/officina/asteroidi/">Asteroidi</a>
+    <a href="/it/officina/genesi/">Genesi</a>
+    <a href="/it/support/">Sostieni bassimat</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>
