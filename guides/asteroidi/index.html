@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Asteroidi 2.0 · Max for Live guide — Particle MIDI sequencer · bassimat</title>
-<meta name="description" content="Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/">
+<title>Asteroidi 2.0 Max for Live guide — Make Asteroidi play a piano · bassimat</title>
+<meta name="description" content="Asteroidi sends MIDI notes to another instrument when particles hit the walls. Start with a piano so you can hear each bounce."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/asteroidi/"><meta property="og:type" content="website">
-<meta property="og:title" content="Asteroidi 2.0 · Max for Live guide — Particle MIDI sequencer"><meta property="og:description" content="Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI.">
+<meta property="og:title" content="Asteroidi 2.0 Max for Live guide — Make Asteroidi play a piano"><meta property="og:description" content="Asteroidi sends MIDI notes to another instrument when particles hit the walls. Start with a piano so you can hear each bounce.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Asteroidi 2.0 · Max for Live guide — Particle MIDI sequencer", "url": "https://bassimatte.github.io/guides/asteroidi/", "description": "Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Asteroidi 2.0 Max for Live guide — Make Asteroidi play a piano", "url": "https://bassimatte.github.io/guides/asteroidi/", "description": "Asteroidi sends MIDI notes to another instrument when particles hit the walls. Start with a piano so you can hear each bounce.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +39,53 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small>Max for Live / Particle MIDI sequencer</small><h1>Asteroidi 2.0</h1><p class="lead">Use bouncing particles and gravity to write a melody, then capture the part as editable MIDI.</p><nav><a class="button button-primary" href="/officina/asteroidi/">Get the device</a> <a href="/guides/asteroidi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Reference</a></nav><figure class="guide-screenshot"><a href="/public/officina/asteroidi-2.png" aria-label="View full-size screenshot: Asteroidi 2.0 showing the particle field and controls on the Play tab"><img src="/public/officina/asteroidi-2.png" alt="Asteroidi 2.0 showing the particle field and controls on the Play tab" width="2976" height="501" loading="lazy" decoding="async"></a><figcaption>Tidal Choir on the Asteroidi 2.0 Play tab in Ableton Live.</figcaption></figure><figure><figcaption>Uneven note spacing played with a simple sine voice · synthesized in this browser as a listening exercise, not a recording of Asteroidi 2.0 · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="asteroidi">Play study</button><span role="status"></span></figure><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Place Asteroidi before a piano. Choose Classic Sparse → Moonlit Keys. Start Live, then press Play in the device if needed.</p><h2>How it works</h2><p>Wall contacts trigger notes using the pitch and rhythm of each wall. Moving a planet bends trajectories, changing which wall is struck next.</p><h2>Workflows</h2><div class="grid"><a href="/guides/asteroidi/physics-based-midi-sequencing/"><b>Physics based MIDI sequencing ↗</b>Hear one planet alter the rhythm.</a><a href="/guides/asteroidi/generative-melodies-in-ableton/"><b>Generative melodies in Ableton ↗</b>Make a short playable answer to a chord.</a></div><h2>Keep your work</h2><p>Capture up to 16 bars as a Session clip. Export .mid when you need separate wall channels.</p><h2>Troubleshooting</h2><p>Check the downstream instrument, Live transport, Density and Hit Chance. Choose Ignore under MIDI Input to play without a controller.</p><a href="/guides/asteroidi/faq/">Frequently asked questions →</a><h2>Usage and credits</h2><p>Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.</p><a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">License or credits</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small>Max for Live / Particle MIDI sequencer</small>
+<h1>Asteroidi 2.0</h1>
+<p class="lead">Asteroidi sends MIDI notes to another instrument when particles hit the walls. Start with a piano so you can hear each bounce.</p>
+<nav aria-label="Asteroidi 2.0 resources">
+  <a class="button button-primary" href="/officina/asteroidi/">Get the device</a>
+  <a href="/guides/asteroidi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. You’ll also need an instrument on the track. Asteroidi only generates MIDI notes.</p>
+
+<h2>Make Asteroidi play a piano</h2>
+<ol>
+  <li>Unzip the download and add a piano to a MIDI track in Live.</li>
+  <li>Drag <strong>Asteroidi 2.0.amxd</strong> onto the track, to the left of the piano.</li>
+  <li>Open the preset menu beside the title and choose <strong>Classic Sparse → Moonlit Keys</strong>.</li>
+  <li>Set <strong>MIDI Input</strong> to <strong>Ignore</strong> to play without a keyboard.</li>
+  <li>Start playback in Live. If the button below the particles says <strong>Play</strong>, click it.</li>
+</ol>
+<p>You should hear piano notes as the particles bounce. The screenshot shows another preset, Tidal Choir.</p>
+<figure class="guide-screenshot"><a href="/public/officina/asteroidi-2.png" aria-label="View full-size screenshot: Asteroidi 2.0 showing the particle field and controls on the Play tab"><img src="/public/officina/asteroidi-2.png" alt="Asteroidi 2.0 showing the particle field and controls on the Play tab" width="2976" height="501" loading="lazy" decoding="async"></a><figcaption>Tidal Choir on the Asteroidi 2.0 Play tab in Ableton Live.</figcaption></figure>
+
+<h2>Change the rhythm</h2>
+<p>Choose <strong>2 Walls</strong> so only the left and right walls play notes. Switch to <strong>4 Walls</strong> to hear the top and bottom walls too. If the notes get too close together, lower <strong>Density</strong>.</p>
+
+<h2>Keep four bars</h2>
+<ol>
+  <li>Open <strong>Capture</strong> and let Asteroidi play for at least four bars.</li>
+  <li>Click <strong>4 bars</strong>. A MIDI clip appears on the same track in Session View.</li>
+  <li>Copy the clip to a second MIDI track with a piano. Stop Asteroidi and launch the clip.</li>
+</ol>
+<p>You can capture up to 16 bars. Use <strong>Export .mid</strong> if you need a separate MIDI channel for each wall.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The particles move but I hear nothing</h3>
+<p>Check that the piano comes after Asteroidi. Raise <strong>Density</strong> and <strong>Hit Chance</strong> and check that Live is playing.</p>
+<h3>There’s no empty clip slot</h3>
+<p>Add an empty scene in Session View and try capturing again.</p>
+<nav aria-label="More help">
+  <a href="/guides/asteroidi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Things to try</h2>
+<div class="grid"><a href="/guides/asteroidi/physics-based-midi-sequencing/"><b>Change the rhythm with one planet ↗</b></a><a href="/guides/asteroidi/generative-melodies-in-ableton/"><b>Make a four-bar MIDI melody ↗</b></a></div>
+
+<h2>Usage and credits</h2><p>Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.</p><a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">License or credits</a>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

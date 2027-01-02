@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Genesi · Max for Live guide — Cellular automata MIDI generator · bassimat</title>
-<meta name="description" content="Draw a pattern on a grid and let four voices read different rhythms from its evolution."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/">
+<title>Genesi Max for Live guide — Make the grid play a synth · bassimat</title>
+<meta name="description" content="Genesi uses a changing grid of cells to play notes on another instrument. You can slow down the grid while the notes keep the same beat."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/genesi/"><meta property="og:type" content="website">
-<meta property="og:title" content="Genesi · Max for Live guide — Cellular automata MIDI generator"><meta property="og:description" content="Draw a pattern on a grid and let four voices read different rhythms from its evolution.">
+<meta property="og:title" content="Genesi Max for Live guide — Make the grid play a synth"><meta property="og:description" content="Genesi uses a changing grid of cells to play notes on another instrument. You can slow down the grid while the notes keep the same beat.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Genesi · Max for Live guide — Cellular automata MIDI generator", "url": "https://bassimatte.github.io/guides/genesi/", "description": "Draw a pattern on a grid and let four voices read different rhythms from its evolution.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Genesi Max for Live guide — Make the grid play a synth", "url": "https://bassimatte.github.io/guides/genesi/", "description": "Genesi uses a changing grid of cells to play notes on another instrument. You can slow down the grid while the notes keep the same beat.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +39,51 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small>Max for Live / Cellular automata MIDI generator</small><h1>Genesi</h1><p class="lead">Draw a pattern on a grid and let four voices read different rhythms from its evolution.</p><nav><a class="button button-primary" href="/officina/genesi/">Get the device</a> <a href="/guides/genesi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Reference</a></nav><figure class="guide-screenshot"><a href="/public/officina/genesi.png" aria-label="View full-size screenshot: Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs"><img src="/public/officina/genesi.png" alt="Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs" width="1700" height="460" loading="lazy" decoding="async"></a><figcaption>The Grid tab in Genesi for Max for Live.</figcaption></figure><figure><figcaption>Hear a rest on step three of each group of four with a sine voice · synthesized in this browser as a listening exercise, not a recording of Genesi · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="genesi">Play study</button><span role="status"></span></figure><p>Ableton Live 12 with Max for Live.</p><h2>First sound</h2><p>Place Genesi before a synth. Start Live and load Glider from Starting Pattern. Begin with Voice A only.</p><h2>How it works</h2><p>The rule updates the cells while each voice reads the grid at its own rate. Evolve Every controls how fast the pattern changes independently of note timing.</p><h2>Workflows</h2><div class="grid"><a href="/guides/genesi/cellular-automata-music/"><b>Cellular automata music ↗</b>Separate the rate of evolution from the beat.</a><a href="/guides/genesi/algorithmic-midi-generation/"><b>Algorithmic MIDI generation ↗</b>Make a four-step phrase with a hole in it.</a></div><h2>Keep your work</h2><p>Record MIDI from the generating track to another MIDI track in Live. Save the Live Set to keep the device settings.</p><h2>Troubleshooting</h2><p>Check that Live is running, at least one voice is enabled and the destination has an instrument. Load Blinker to restore activity.</p><a href="/guides/genesi/faq/">Frequently asked questions →</a><h2>Usage and credits</h2><p>Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.</p><a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">License or credits</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small>Max for Live / Cellular automata MIDI generator</small>
+<h1>Genesi</h1>
+<p class="lead">Genesi uses a changing grid of cells to play notes on another instrument. You can slow down the grid while the notes keep the same beat.</p>
+<nav aria-label="Genesi resources">
+  <a class="button button-primary" href="/officina/genesi/">Get the device</a>
+  <a href="/guides/genesi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live. Add a synth to a MIDI track so you can hear the notes Genesi sends.</p>
+
+<h2>Make the grid play your synth</h2>
+<ol>
+  <li>Drag <strong>Genesi.amxd</strong> onto the MIDI track, to the left of the synth.</li>
+  <li>Leave <strong>Voice A</strong> on and the other voices off.</li>
+  <li>On the <strong>Grid</strong> tab, choose <strong>Glider</strong> under <strong>Starting Pattern</strong>.</li>
+  <li>Click <strong>Load</strong> to put that pattern on the grid.</li>
+  <li>Press Play in Live.</li>
+</ol>
+<p>Watch the cells change as the synth plays. A new device uses the <strong>Brian’s Brain</strong> rule. The screenshot shows <strong>Conway</strong>, which makes the cells move differently.</p>
+<figure class="guide-screenshot"><a href="/public/officina/genesi.png" aria-label="View full-size screenshot: Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs"><img src="/public/officina/genesi.png" alt="Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs" width="1700" height="460" loading="lazy" decoding="async"></a><figcaption>The Grid tab in Genesi for Max for Live.</figcaption></figure>
+
+<h2>Pause the grid and keep the notes playing</h2>
+<ol>
+  <li>Click <strong>Freeze</strong>. Voice A keeps reading the same grid.</li>
+  <li>Click <strong>Next Gen</strong> to move the grid forward one step.</li>
+  <li>Click <strong>Unfreeze</strong> to let it move again.</li>
+</ol>
+<p>Use <strong>Evolve Every</strong> to change how often the grid updates. To change how often the synth plays a note, open <strong>Voice A</strong> and adjust <strong>Rate</strong>.</p>
+
+<h2>Record the notes</h2>
+<p>Save your Live Set to keep the settings. To edit the notes, create a second MIDI track. Under <strong>MIDI From</strong>, choose the Genesi track and select <strong>Post FX</strong> to take the MIDI before the synth. Arm the second track and record a clip.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The grid is empty or silent</h3>
+<p>Choose <strong>Blinker</strong> and click <strong>Load</strong>. Check that Voice A is on, the synth is after Genesi and Live is playing. If the grid stays still, click <strong>Unfreeze</strong>.</p>
+<nav aria-label="More help">
+  <a href="/guides/genesi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Things to try</h2>
+<div class="grid"><a href="/guides/genesi/cellular-automata-music/"><b>Slow down the grid without slowing the beat ↗</b></a><a href="/guides/genesi/algorithmic-midi-generation/"><b>Mute step three in a four-step loop ↗</b></a></div>
+
+<h2>Usage and credits</h2><p>Bassimat Software License. You can release your own original work commercially. Check separate rights for samples, recordings, artwork and other assets before sharing. Permission to release music does not grant permission to redistribute the software or raw assets commercially.</p><a href="https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md">License or credits</a>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

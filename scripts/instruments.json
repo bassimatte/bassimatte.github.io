@@ -77,7 +77,18 @@
       "alt": "Mantice’s browser interface with its preset list, FM depth slider and gold Aurora ribbons",
       "caption": "Amber Horizon in Mantice’s browser instrument."
     },
-    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time.",
+    "overview": {
+      "title": "MANTICE browser guide — Make your first drone",
+      "description": "MANTICE makes a continuous sound called a drone. Start with Amber Horizon and listen to what each layer adds.",
+      "exerciseLabels": {
+        "ambient-drone-generator": "Hear what a second layer adds",
+        "meditation-drone": "Make a quiet drone for meditation",
+        "cinematic-drone": "Change the sound at a film cut",
+        "evolving-ambient-textures": "Move slowly between two sounds",
+        "dark-ambient-generator": "Give a low drone a rougher sound"
+      }
+    }
   },
   "campana": {
     "name": "Campana",
@@ -149,7 +160,16 @@
       "alt": "Campana with the Tempio preset selected, a bell waveform and the Tone controls visible",
       "caption": "The Tempio preset in Campana’s Tone tab."
     },
-    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time.",
+    "overview": {
+      "title": "Campana browser guide — Leave more time between bells",
+      "description": "Campana plays bells and singing bowls in your browser. You can decide how often they strike and how long each sound rings.",
+      "exerciseLabels": {
+        "meditation-bells": "Let each bowl fade before the next strike",
+        "temple-bell-soundscape": "Make a bell sound farther away",
+        "generative-bell-ensemble": "Make a duet with two bell sounds"
+      }
+    }
   },
   "maresono": {
     "name": "Maresono",
@@ -224,7 +244,16 @@
       "alt": "Maresono showing its wave visualizer, four sound worlds and the Intensity control",
       "caption": "Onda Lunga selected in Maresono."
     },
-    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time.",
+    "overview": {
+      "title": "Maresono browser guide — Play a long wave",
+      "description": "Maresono uses the sound of ocean drums to make waves. Choose a preset and let a few waves pass before you change anything.",
+      "exerciseLabels": {
+        "ocean-sounds-for-focus": "Set a quiet background for reading",
+        "ocean-drum-synthesis": "Compare two ocean drum sounds",
+        "procedural-water-for-film": "Time a wave to a scene change"
+      }
+    }
   },
   "filigrana": {
     "name": "Filigrana",
@@ -296,7 +325,16 @@
       "alt": "Filigrana showing three coloured travellers on a bicycle drawing and the Sound panel",
       "caption": "Three voices follow paths in a built-in bicycle drawing."
     },
-    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time.",
+    "overview": {
+      "title": "Filigrana browser guide — Play a drawing",
+      "description": "Filigrana turns a drawing into music. Three voices follow the lines, each taking its own route when the lines meet.",
+      "exerciseLabels": {
+        "turn-drawings-into-music": "Play a line you drew",
+        "image-sonification": "Hear what a zigzag changes",
+        "generative-music-in-the-classroom": "Compare two shapes in class"
+      }
+    }
   },
   "glorb": {
     "name": "GLORB",
@@ -362,7 +400,17 @@
       "alt": "GLORB with sound modes, a yellow waveform and its Generate, Visualize and Save controls",
       "caption": "GLORB’s generator interface with the yellow particles visualizer."
     },
-    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time."
+    "support": "Support is optional. Choose Maybe later to dismiss a reminder or Don’t ask again to turn reminders off for this instrument in this browser. You can still use the ♡ Support link at any time.",
+    "overview": {
+      "title": "GLORB browser guide — Make a short game sound",
+      "description": "GLORB makes short sounds for games, videos and music. Try making a three-second loop, then save the take you like.",
+      "exerciseLabels": {
+        "procedural-foley": "Make three sounds for a repeated movement",
+        "insect-sound-generator": "Make insects sound near and far",
+        "weather-sound-design": "Add thunder to a lightning flash",
+        "glitch-generator": "Make a one-beat drum fill"
+      }
+    }
   },
   "mantice-vst3": {
     "name": "Mantice VST3",
@@ -375,7 +423,8 @@
         "drone-synth-in-ableton-live": "Create an eight-bar drone in Ableton Live",
         "ambient-sound-design-in-a-daw": "Add rain to a drone using Freesound",
         "cinematic-pads": "Use two drones to score a scene"
-      }
+      },
+      "lead": "MANTICE is a synthesizer for creating drones. You can play it with a MIDI keyboard or let it run on its own. Start with a preset and change the sound as you listen."
     },
     "description": "Build evolving drones inside a DAW and recall the patch with the arrangement.",
     "start": "Load Mantice on an instrument track, choose a factory patch and select MIDI. Hold note 60 to hear the preset at its original pitch.",
@@ -515,6 +564,15 @@
       "height": 1160,
       "alt": "Dirama’s Graphite interface showing the four layers in Radura and the kalimba waveform",
       "caption": "The Radura preset in Dirama VST3."
+    },
+    "overview": {
+      "title": "Dirama VST3 guide — Play four recordings with one key",
+      "description": "Dirama lets you play several recordings with one key. In the Radura preset, a kalimba and two wooden percussion sounds play over the sound of a stream.",
+      "exerciseLabels": {
+        "organic-sample-layering": "Balance the sounds in Radura",
+        "experimental-sample-synthesis": "Play the same sample two ways",
+        "acoustic-textures": "Play a melody over a field recording"
+      }
     }
   },
   "emberfield-vst3": {
@@ -581,6 +639,15 @@
       "height": 1328,
       "alt": "Emberfield VST3 showing a live spectrogram and a hand-drawn delay curve",
       "caption": "Emberfield VST3 in the dark theme."
+    },
+    "overview": {
+      "title": "Emberfield VST3 guide — Hear the echo of a piano chord",
+      "description": "Emberfield is a stereo delay. You can make the high notes of a piano chord echo before the low ones by drawing a curve.",
+      "exerciseLabels": {
+        "spectral-delay-for-piano": "Make the high notes echo first",
+        "frequency-dependent-delay": "Make part of a drum hit repeat longer",
+        "experimental-echoes": "Hold the echo of a bell"
+      }
     }
   },
   "plateau-vst3": {
@@ -647,6 +714,15 @@
       "height": 776,
       "alt": "Plateau VST3 in Graphite with its decay-time graph and reverb controls",
       "caption": "Plateau VST3’s decay graph shows how long different frequencies ring."
+    },
+    "overview": {
+      "title": "Plateau VST3 guide — Hear the reverb on a snare",
+      "description": "Plateau adds reverb to a track. A single snare hit makes it easy to hear how long the reverb lasts and how it fades.",
+      "exerciseLabels": {
+        "plate-reverb-on-drums": "Make the reverb end before the next hit",
+        "shimmer-reverb": "Add shimmer to a chord",
+        "infinite-ambient-reverb": "Hold the end of a chord"
+      }
     }
   },
   "asteroidi": {
@@ -707,6 +783,14 @@
       "height": 501,
       "alt": "Asteroidi 2.0 showing the particle field and controls on the Play tab",
       "caption": "Tidal Choir on the Asteroidi 2.0 Play tab in Ableton Live."
+    },
+    "overview": {
+      "title": "Asteroidi 2.0 Max for Live guide — Make Asteroidi play a piano",
+      "description": "Asteroidi sends MIDI notes to another instrument when particles hit the walls. Start with a piano so you can hear each bounce.",
+      "exerciseLabels": {
+        "physics-based-midi-sequencing": "Change the rhythm with one planet",
+        "generative-melodies-in-ableton": "Make a four-bar MIDI melody"
+      }
     }
   },
   "genesi": {
@@ -767,6 +851,14 @@
       "height": 460,
       "alt": "Genesi in Ableton Live showing its note grid, rule and scale controls, and four voice tabs",
       "caption": "The Grid tab in Genesi for Max for Live."
+    },
+    "overview": {
+      "title": "Genesi Max for Live guide — Make the grid play a synth",
+      "description": "Genesi uses a changing grid of cells to play notes on another instrument. You can slow down the grid while the notes keep the same beat.",
+      "exerciseLabels": {
+        "cellular-automata-music": "Slow down the grid without slowing the beat",
+        "algorithmic-midi-generation": "Mute step three in a four-step loop"
+      }
     }
   },
   "anello": {
@@ -827,6 +919,14 @@
       "height": 454,
       "alt": "Anello in Ableton Live showing its oscillator controls, spectrum and waveform",
       "caption": "Anello in Drone mode in Ableton Live."
+    },
+    "overview": {
+      "title": "Anello Max for Live guide — Play a tone that keeps rising",
+      "description": "Anello makes a tone that seems to rise or fall without ever reaching the end of its range. You can let it play on its own or use a MIDI keyboard.",
+      "exerciseLabels": {
+        "shepard-tone-generator": "Compare a rising tone with a steady note",
+        "infinite-falling-tone": "Make a tone fall slowly"
+      }
     }
   },
   "aliseo": {
@@ -892,6 +992,15 @@
       "height": 1334,
       "alt": "Aliseo on iPad showing local files, Digitakt folders, a waveform and a spectrogram",
       "caption": "Aliseo’s Samples view with a Digitakt II connected."
+    },
+    "overview": {
+      "title": "Aliseo for iPad guide — Connect your Digitakt II to your iPad",
+      "description": "Use Aliseo to move samples between your iPad and a Digitakt II. Start by copying one of your own samples to the iPad.",
+      "exerciseLabels": {
+        "digitakt-ii-sample-transfer": "Send one edited sample back to Digitakt II",
+        "digitakt-ii-project-backup": "Back up a project with its samples",
+        "record-digitakt-ii-on-ipad": "Record a pattern on your iPad"
+      }
     }
   },
   "plateau-live": {
@@ -952,6 +1061,14 @@
       "height": 390,
       "alt": "Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls",
       "caption": "The horizontal Plateau device panel in Ableton Live."
+    },
+    "overview": {
+      "title": "Plateau Max for Live guide — Add a room sound to a drum loop",
+      "description": "Plateau adds stereo reverb to a track in Ableton Live. Start with a drum loop and listen to the space between the hits.",
+      "exerciseLabels": {
+        "drum-reverb-in-live": "Keep the snare clear with reverb",
+        "ambient-reverb-return": "Use one reverb for two tracks"
+      }
     }
   },
   "emberfield-live": {
@@ -1012,6 +1129,14 @@
       "height": 684,
       "alt": "Emberfield for Max for Live showing a frequency heat map beside the Stereo Delay and Spectral Tail controls",
       "caption": "The Emberfield for Max for Live device panel."
+    },
+    "overview": {
+      "title": "Emberfield Max for Live guide — Hear an echo on one piano note",
+      "description": "Emberfield adds echoes to a track in Ableton Live. You can keep the first repeat clear and let the later ones blur together.",
+      "exerciseLabels": {
+        "diffusing-echoes-in-live": "Soften the echo of a bell",
+        "stereo-delay-movement": "Move an echo between the speakers"
+      }
     }
   }
 }

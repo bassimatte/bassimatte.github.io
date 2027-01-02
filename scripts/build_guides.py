@@ -44,6 +44,59 @@ def screenshot(image):
         f'</a><figcaption>{esc(image["caption"])}</figcaption></figure>'
     )
 
+def guide_label(k):
+    if k=='mantice-vst3':
+        return 'MANTICE VST3'
+    if k in ('plateau-live','emberfield-live'):
+        return data[k]['name'].removesuffix(' for Live')+' · Max for Live'
+    return label(k)
+
+def main_guide(k,d,faq,example,cards,rights):
+    related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
+    fmt=d['format']
+    title={'mantice':'MANTICE','mantice-vst3':'MANTICE VST3'}.get(k,d['name'])
+    if fmt=='VST3' and not title.endswith(' VST3'):
+        title+=' VST3'
+    action={'Browser':'Play online','iPad':'View Aliseo','VST3':'Download & install',
+            'Max for Live':'View on GitHub' if d['url'].startswith('https://github.com/') else 'Get the device'}
+    resources=[link(d['url'],action[fmt],button=True),link(faq,'FAQ')]
+    if d['manual']:
+        reference={'aliseo':'Support','glorb':'Getting started'}.get(k,'Technical reference')
+        resources.append(link(d['manual'],reference))
+    help_links=[link(faq,'Frequently asked questions →')]
+    if fmt=='VST3':
+        help_links.insert(0,link(d['url']+'#installation','Installation instructions →'))
+    template=(root/'scripts'/'overviews'/(k+'.html')).read_text()
+    content=template.format(
+        requirements=esc(d['requirements']),
+        screenshot=screenshot(d['screenshot']), example=example if 'audio' in d else '',
+    )
+    assert 'data-study=' not in content and 'guide-screenshot' in content,k
+    assert ('<audio ' in content)==('audio' in d),k
+    subject=d['subject'] if k=='mantice-vst3' else fmt+' / '+d['subject']
+    nav_name=title.removesuffix(' VST3')
+    items='\n  '.join(resources)
+    help_items='\n  '.join(help_links)
+    lead=d['overview'].get('lead',d['overview']['description'])
+    return f"""<small>{esc(subject)}</small>
+<h1>{esc(title)}</h1>
+<p class="lead">{esc(lead)}</p>
+<nav aria-label="{esc(nav_name)} resources">
+  {items}
+</nav>
+
+{content}<nav aria-label="More help">
+  {help_items}
+</nav>
+
+<h2>Things to try</h2>
+<div class="grid">{cards}</div>
+
+{rights}
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments">{related}</nav>
+"""
+
 def page(path,title,description,content,kind='TechArticle',extra=None):
     url=base+path
     assert url not in urls
@@ -101,15 +154,12 @@ for k,d in data.items():
         example+='</figure>'
     elif not utility:
         example=f'<figure><figcaption>{esc(d["illustration"])} · synthesized in this browser as a listening exercise, not a recording of {esc(product)}.</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
-    custom=d.get('overview')
+    custom=d['overview']
     cards=''
     for title,goal,steps,test in d['lessons']:
         slug=re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
         href=path+slug+'/'
-        if custom:
-            cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
-        else:
-            cards+=f'<a href="{href}"><b>{esc(title)} ↗</b>{esc(goal)}</a>'
+        cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
         steps=re.split(r'(?<=\.) (?=[A-Z])',steps)
         assert len(steps)>=2
         method='<ol>'+''.join('<li>'+esc(step)+'</li>' for step in steps)+'</ol>'
@@ -119,17 +169,8 @@ for k,d in data.items():
         cards+=''.join(link('/'+k+'/'+slug+'/',slug.replace('-',' ').capitalize()+' ↗') for slug in d['further'])
     if d.get('support'):
         rights+='<h2>Optional support</h2><p>'+esc(d['support'])+'</p>'+link('/support/','♡ Support '+d['name'])
-    if custom:
-        template=(root/'scripts'/'overviews'/(k+'.html')).read_text()
-        overview=template.format(
-            subject=esc(d['subject']), product_url=esc(d['url']), faq=esc(faq),
-            manual=esc(d['manual']), screenshot=screenshot(d['screenshot']),
-            cards=cards, rights=rights, related=related,
-        )
-        page(path,custom['title'],custom['description'],overview)
-    else:
-        overview=f'<small>{esc(d["format"])} / {esc(d["subject"])}</small><h1>{esc(d["name"])}</h1><p class="lead">{esc(d["description"])}</p>'+resources+screenshot(d.get('screenshot'))+example+'<p>'+esc(d['requirements'])+'</p>'+start+'<h2>How it works</h2><p>'+esc(d['mechanism'])+'</p><h2>Workflows</h2><div class="grid">'+cards+'</div><h2>Keep your work</h2><p>'+esc(d['save'])+'</p><h2>Troubleshooting</h2><p>'+esc(d['trouble'])+'</p>'+link(faq,'Frequently asked questions →')+rights+more
-        page(path,product+' guide — '+d['subject'],d['description'],overview)
+    overview=main_guide(k,d,faq,example,cards,rights)
+    page(path,custom['title'],custom['description'],overview)
     if 'faq' not in d:
         q=[('What is '+product,d['description']),('What do I need',d['requirements']),('How do I start',d['start']),('How does it work',d['mechanism']),*d['answers'],('How do I save the result',d['save']),('What should I check if it does not work',d['trouble']),('What rights should I check',d['license'])]
         assert len(q)>=10
@@ -157,11 +198,9 @@ assert not missing, f'Add instrument guides for {sorted(missing)}'
 for key,d in data.items():
     assert d['url'].startswith('https://') or base+d['url'] in all_urls,key
     if d['format']!='iPad' and not d.get('audio'):
-        # A custom overview can omit the simulated study while lessons still use it.
+        # Simulated studies belong only on the exercise pages.
         folder=root/'guides'/key
         study_pages=[p for p in folder.glob('*/index.html') if p.parent.name!='faq']
-        if not d.get('overview'):
-            study_pages.append(folder/'index.html')
         assert d.get('illustration') and study_pages,key
         for p in study_pages:
             assert f'data-study="{key}"' in p.read_text(),p

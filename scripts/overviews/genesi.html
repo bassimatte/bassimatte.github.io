@@ -1,0 +1,28 @@
+<h2>What you need</h2>
+<p>{requirements} Add a synth to a MIDI track so you can hear the notes Genesi sends.</p>
+
+<h2>Make the grid play your synth</h2>
+<ol>
+  <li>Drag <strong>Genesi.amxd</strong> onto the MIDI track, to the left of the synth.</li>
+  <li>Leave <strong>Voice A</strong> on and the other voices off.</li>
+  <li>On the <strong>Grid</strong> tab, choose <strong>Glider</strong> under <strong>Starting Pattern</strong>.</li>
+  <li>Click <strong>Load</strong> to put that pattern on the grid.</li>
+  <li>Press Play in Live.</li>
+</ol>
+<p>Watch the cells change as the synth plays. A new device uses the <strong>Brian’s Brain</strong> rule. The screenshot shows <strong>Conway</strong>, which makes the cells move differently.</p>
+{screenshot}
+
+<h2>Pause the grid and keep the notes playing</h2>
+<ol>
+  <li>Click <strong>Freeze</strong>. Voice A keeps reading the same grid.</li>
+  <li>Click <strong>Next Gen</strong> to move the grid forward one step.</li>
+  <li>Click <strong>Unfreeze</strong> to let it move again.</li>
+</ol>
+<p>Use <strong>Evolve Every</strong> to change how often the grid updates. To change how often the synth plays a note, open <strong>Voice A</strong> and adjust <strong>Rate</strong>.</p>
+
+<h2>Record the notes</h2>
+<p>Save your Live Set to keep the settings. To edit the notes, create a second MIDI track. Under <strong>MIDI From</strong>, choose the Genesi track and select <strong>Post FX</strong> to take the MIDI before the synth. Arm the second track and record a clip.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The grid is empty or silent</h3>
+<p>Choose <strong>Blinker</strong> and click <strong>Load</strong>. Check that Voice A is on, the synth is after Genesi and Live is playing. If the grid stays still, click <strong>Unfreeze</strong>.</p>

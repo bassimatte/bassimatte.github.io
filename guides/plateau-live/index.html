@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Plateau for Live · Max for Live guide — Stereo tank reverb for Live · bassimat</title>
-<meta name="description" content="Move a drum from a small room into a long plate using six Live presets."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/">
+<title>Plateau Max for Live guide — Add a room sound to a drum loop · bassimat</title>
+<meta name="description" content="Plateau adds stereo reverb to a track in Ableton Live. Start with a drum loop and listen to the space between the hits."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/plateau-live/"><meta property="og:type" content="website">
-<meta property="og:title" content="Plateau for Live · Max for Live guide — Stereo tank reverb for Live"><meta property="og:description" content="Move a drum from a small room into a long plate using six Live presets.">
+<meta property="og:title" content="Plateau Max for Live guide — Add a room sound to a drum loop"><meta property="og:description" content="Plateau adds stereo reverb to a track in Ableton Live. Start with a drum loop and listen to the space between the hits.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Plateau for Live · Max for Live guide — Stereo tank reverb for Live", "url": "https://bassimatte.github.io/guides/plateau-live/", "description": "Move a drum from a small room into a long plate using six Live presets.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Plateau Max for Live guide — Add a room sound to a drum loop", "url": "https://bassimatte.github.io/guides/plateau-live/", "description": "Plateau adds stereo reverb to a track in Ableton Live. Start with a drum loop and listen to the space between the hits.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +39,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small>Max for Live / Stereo tank reverb for Live</small><h1>Plateau for Live</h1><p class="lead">Move a drum from a small room into a long plate using six Live presets.</p><nav><a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">Get the device</a> <a href="/guides/plateau-live/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Reference</a></nav><figure class="guide-screenshot"><a href="/public/officina/plateau.png" aria-label="View full-size screenshot: Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls"><img src="/public/officina/plateau.png" alt="Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls" width="1936" height="390" loading="lazy" decoding="async"></a><figcaption>The horizontal Plateau device panel in Ableton Live.</figcaption></figure><figure><figcaption>Compare a dry strike with a diffuse tail · synthesized in this browser as a listening exercise, not a recording of Plateau for Live · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="plateau-live">Play study</button><span role="status"></span></figure><p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac.</p><h2>First sound</h2><p>Install the external following the linked manual and restart Live and Max. Put Plateau.amxd on a stereo audio track. Try Small Room on a dry drum loop.</p><h2>How it works</h2><p>The Valley-derived Dattorro tank recirculates the sound. Diffusion blends individual reflections while Decay sets the persistence of the tail.</p><h2>Workflows</h2><div class="grid"><a href="/guides/plateau-live/drum-reverb-in-live/"><b>Drum reverb in Live ↗</b>Let the snare attack arrive before the room.</a><a href="/guides/plateau-live/ambient-reverb-return/"><b>Ambient reverb return ↗</b>Send two tracks into one shared space.</a></div><h2>Keep your work</h2><p>Save the Live Set with the external installed and record the wet return as audio for transfer to another system.</p><h2>Troubleshooting</h2><p>Confirm that plateau~.mxo is installed in the Max 9 package externals folder. Restart Live and Max after installing it.</p><a href="/guides/plateau-live/faq/">Frequently asked questions →</a><h2>Usage and credits</h2><p>GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.</p><a href="https://github.com/bassimatte/officina-m4l/tree/main/Plateau">License or credits</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small>Max for Live / Stereo tank reverb for Live</small>
+<h1>Plateau for Live</h1>
+<p class="lead">Plateau adds stereo reverb to a track in Ableton Live. Start with a drum loop and listen to the space between the hits.</p>
+<nav aria-label="Plateau for Live resources">
+  <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">View on GitHub</a>
+  <a href="/guides/plateau-live/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac. Download the complete Plateau package. The device needs a second file called <strong>plateau~.mxo</strong> to process audio.</p>
+
+<h2>Install Plateau</h2>
+<ol>
+  <li>Unzip the download and open the <strong>Plateau M4L</strong> folder.</li>
+  <li>In Finder, open your <strong>Documents</strong> folder. Go to <strong>Max 9 → Packages</strong>.</li>
+  <li>Inside Packages, create a folder called <strong>Plateau M4L</strong> and a folder called <strong>externals</strong> inside it.</li>
+  <li>Copy <strong>plateau~.mxo</strong> from the download into <strong>externals</strong>.</li>
+  <li>Restart Live and Max.</li>
+</ol>
+
+<h2>Add a room sound to a drum loop</h2>
+<ol>
+  <li>Put a drum loop on a stereo audio track in Live.</li>
+  <li>From the download, open <strong>Plateau M4L → Presets</strong> and drag <strong>Small Room</strong> onto the track.</li>
+  <li>Start with <strong>Output</strong> low and play the loop.</li>
+  <li>Switch the device off and back on. Listen between the drum hits.</li>
+</ol>
+<p>You should hear the drums ring a little longer with Plateau on.</p>
+<figure class="guide-screenshot"><a href="/public/officina/plateau.png" aria-label="View full-size screenshot: Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls"><img src="/public/officina/plateau.png" alt="Plateau for Max for Live showing its Mix, Input, Reverb Tank, Modulation and Output controls" width="1936" height="390" loading="lazy" decoding="async"></a><figcaption>The horizontal Plateau device panel in Ableton Live.</figcaption></figure>
+
+<h2>Keep the snare clear</h2>
+<p>Raise <strong>PreD</strong> a little to let the snare come through before the reverb starts. Shorten <strong>Decay</strong> if the reverb covers the next hit.</p>
+<p>On a return track, set <strong>Dry</strong> to zero, turn up <strong>Wet</strong> and use the drum track’s send to adjust the amount of reverb.</p>
+
+<h2>Save your sound</h2>
+<p>Save the Live Set. If you’re moving it to a Mac without Plateau installed, record the return to an audio track first.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>I can’t hear the reverb</h3>
+<p>Check that <strong>plateau~.mxo</strong> is in <strong>Documents → Max 9 → Packages → Plateau M4L → externals</strong>. Restart Live and Max, drag <strong>Plateau.amxd</strong> onto the drum track and raise Wet slowly.</p>
+<nav aria-label="More help">
+  <a href="/guides/plateau-live/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Things to try</h2>
+<div class="grid"><a href="/guides/plateau-live/drum-reverb-in-live/"><b>Keep the snare clear with reverb ↗</b></a><a href="/guides/plateau-live/ambient-reverb-return/"><b>Use one reverb for two tracks ↗</b></a></div>
+
+<h2>Usage and credits</h2><p>GPL software based on Valley Audio’s Plateau. Review the supplied source and notices before redistributing software. Use recordings you have permission to publish.</p><a href="https://github.com/bassimatte/officina-m4l/tree/main/Plateau">License or credits</a>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
