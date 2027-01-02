@@ -1,0 +1,49 @@
+.guide-library main > small span {
+  white-space: nowrap;
+}
+
+.guide-library .exercise-symbol {
+  font-family: "DejaVu Sans", "Segoe UI Symbol", "Apple Symbols", sans-serif;
+}
+
+.bar-diagram .bar-ruler,
+.bar-diagram .bar-row {
+  display: flex;
+  font: 600 0.9rem/1.5 var(--mono);
+}
+
+.bar-diagram .bar-ruler {
+  justify-content: space-between;
+  margin-inline: -0.5ch;
+  color: var(--muted);
+}
+
+.bar-diagram .bar-row {
+  margin-top: 8px;
+  background: linear-gradient(to right, var(--line-strong) 1px, transparent 1px) 0 0 / 12.5% 100%;
+  box-shadow: inset -1px 0 var(--line-strong);
+}
+
+.bar-diagram .bar-row span {
+  flex: 1;
+  padding-block: 9px;
+  text-align: center;
+  background: rgba(255, 102, 51, 0.12);
+  border-top: 3px solid var(--orange);
+}
+
+.bar-diagram .bar-row span + span {
+  box-shadow: -2px 0 var(--ink);
+  background: var(--line);
+  border-color: var(--paper);
+}
+
+.bar-diagram figcaption {
+  margin: 16px 0 0;
+  max-width: 66ch;
+  font-size: 0.95rem;
+}
+
+.guide-library details figure {
+  margin-bottom: 0;
+}

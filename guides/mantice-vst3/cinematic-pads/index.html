@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cinematic pads with Mantice VST3 · VST3 · bassimat</title>
-<meta name="description" content="Keep a harmonic anchor beneath a moving top line. Start with a sustained preset."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice-vst3/cinematic-pads/">
+<title>Use two drones to score a scene with MANTICE VST3 · bassimat</title>
+<meta name="description" content="Keep one low note playing through a scene cut. Change only the higher note and listen to how the same bass sounds under it."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice-vst3/cinematic-pads/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/mantice-vst3/cinematic-pads/"><meta property="og:type" content="website">
-<meta property="og:title" content="Cinematic pads with Mantice VST3 · VST3"><meta property="og:description" content="Keep a harmonic anchor beneath a moving top line. Start with a sustained preset.">
+<meta property="og:title" content="Use two drones to score a scene with MANTICE VST3"><meta property="og:description" content="Keep one low note playing through a scene cut. Change only the higher note and listen to how the same bass sounds under it.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Cinematic pads with Mantice VST3 · VST3", "url": "https://bassimatte.github.io/guides/mantice-vst3/cinematic-pads/", "description": "Keep a harmonic anchor beneath a moving top line. Start with a sustained preset.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Use two drones to score a scene with MANTICE VST3", "url": "https://bassimatte.github.io/guides/mantice-vst3/cinematic-pads/", "description": "Keep one low note playing through a scene cut. Change only the higher note and listen to how the same bass sounds under it.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,60 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/mantice-vst3/">Mantice VST3 · VST3</a></small><h1>Cinematic pads</h1><p class="lead">Keep a harmonic anchor beneath a moving top line.</p><nav><a class="button button-primary" href="/officina/mantice-vst3/">Get the device</a> <a href="/guides/mantice-vst3/faq/">FAQ</a> <a href="https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md">Reference</a></nav><p>Apple silicon, macOS 14 or later and a VST3 host. Freesound searches and new downloads require an internet connection.</p><h2>First sound</h2><p>Load Mantice on an instrument track, choose a factory patch and select MIDI. Hold note 60 to hear the preset at its original pitch.</p><h2>In practice</h2><ol><li>Start with a sustained preset.</li><li>Record a single long note on one instance.</li><li>On a second track, leave only a quieter upper texture and change notes at scene boundaries.</li></ol><aside><b>Listen for</b><br>Solo the upper track to check timing, then lower it until the bass still carries the harmony.</aside><figure><figcaption>Hear sustained tones slowly beat against one another · synthesized in this browser as a listening exercise, not a recording of Mantice VST3 · VST3.</figcaption><button class="button button-primary" type="button" data-study="mantice-vst3">Play study</button><span role="status"></span></figure><p>Save a patch in My Presets to use it across projects. Save the DAW session for recall and bounce the track to keep the actual performance.</p><a href="/guides/mantice-vst3/">All Mantice VST3 · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/dirama-vst3/">Dirama · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/mantice-vst3/">MANTICE VST3</a> <span>· Exercise 3 of 3</span></small>
+<h1>Use two drones to score a scene</h1>
+<p class="lead">Keep one low note playing through a scene cut. Change only the higher note and listen to how the same bass sounds under it.</p>
+<nav aria-label="MANTICE VST3 resources">
+  <a class="button button-primary" href="/officina/mantice-vst3/">Download &amp; install</a>
+  <a href="/guides/mantice-vst3/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live and MANTICE VST3 on a Mac with Apple silicon running macOS 14 or later. Imagine a cut at the start of bar 5. You can try this without a video.</p>
+
+<h2>Start with the low note</h2>
+<ol>
+  <li>In Arrangement View, load <strong>MANTICE VST3</strong> on a MIDI track. Name the track <strong>Low</strong>.</li>
+  <li>Choose <strong>Official → Essentials → Harmonic Lantern</strong> and set playback to <strong>MIDI</strong>.</li>
+  <li>Create an eight-bar clip and draw one <strong>C3</strong> from <strong>1.1.1</strong> to <strong>9.1.1</strong>.</li>
+  <li>Click the track name and duplicate the track with <strong>Cmd + D</strong>. Name the copy <strong>High</strong> and turn its volume down.</li>
+</ol>
+
+<h2>Change the high note at the cut</h2>
+<ol>
+  <li>In MANTICE on the <strong>Low</strong> track, click <strong>Edit</strong>. Select <strong>Lantern Overtones</strong> and press <strong>M</strong> to mute that layer.</li>
+  <li>On the <strong>High</strong> track, mute <strong>Low Ember</strong> instead. Leave <strong>Lantern Overtones</strong> on.</li>
+  <li>Open the High clip and delete its C3. Draw <strong>G3</strong> from bar 1 to bar 5, then <strong>C4</strong> from bar 5 to bar 9.</li>
+  <li>Play both tracks from bar 1. Slowly bring up the High track until you hear the change.</li>
+</ol>
+<figure class="bar-diagram">
+  <div aria-hidden="true">
+    <div class="bar-ruler"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+    <div class="bar-row"><span>G3</span><span>C4</span></div><div class="bar-row"><span>C3</span></div>
+  </div>
+  <figcaption>The lower track holds C3 for eight bars. The upper track changes from G3 to C4 at the cut on bar 5.</figcaption>
+</figure>
+<aside><strong>Listen across the cut.</strong> The high note should change while the low note carries on. Mute the High track and play the same few seconds again. The bass should sound continuous.</aside>
+
+<h2>Fit the change to your scene</h2>
+<p>Move the end of G3 and the start of C4 together to match the cut in your video. Keep the low note in one piece. Save the Live Set so you can adjust the timing later.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The bass changes pitch too</h3>
+<p>Check that the Low clip contains only C3. Use a separate instance of MANTICE on each track. If both notes go to one instance, the last note you play sets the pitch.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Hear sustained tones slowly beat against one another. Your browser generates these tones independently of MANTICE VST3.</figcaption><button class="button button-primary" type="button" data-study="mantice-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/mantice-vst3/">MANTICE VST3 guide →</a>
+  <a href="/guides/mantice-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/mantice-vst3/drone-synth-in-ableton-live/"><b>Create an eight-bar drone in Ableton Live&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice-vst3/ambient-sound-design-in-a-daw/"><b>Add rain to a drone using Freesound&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/dirama-vst3/">Dirama · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

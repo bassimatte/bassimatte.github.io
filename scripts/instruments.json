@@ -437,24 +437,34 @@
     ],
     "rights": "https://github.com/bassimatte/mantice-vst3/blob/main/LICENSE",
     "lessons": [
-      [
-        "Drone synth in Ableton Live",
-        "Hold one note for eight bars.",
-        "Set Live to 80 BPM in 4/4. Put Mantice on a MIDI track in MIDI mode. Draw C3 from 1.1.1 to 9.1.1 and start playback.",
-        "The note lasts 24 seconds. Leave space after bar eight so you can hear the release before bouncing."
-      ],
-      [
-        "Ambient sound design in a DAW",
-        "Separate the drone from the rhythm of the project.",
-        "Choose Transport and begin at bar one. In version 1.5.0, open the magnifying glass in a granular layer and search Freesound for rain. Preview a CC0 recording and click the checkmark to import it. Bounce one pass with rain and another with the granular layer muted.",
-        "Crossfade the passes. Lower the granular layer until you can hear the rain in the gaps between notes without losing the drone."
-      ],
-      [
-        "Cinematic pads",
-        "Keep a harmonic anchor beneath a moving top line.",
-        "Start with a sustained preset. Record a single long note on one instance. On a second track, leave only a quieter upper texture and change notes at scene boundaries.",
-        "Solo the upper track to check timing, then lower it until the bass still carries the harmony."
-      ]
+      {
+        "slug": "drone-synth-in-ableton-live",
+        "lead": "Draw one long note in Ableton Live and let MANTICE play for 24 seconds. Listen to how the sound changes while the note stays the same.",
+        "diagram": {
+          "drone": "C3",
+          "caption": "Hold C3 for all eight bars, from the start of bar 1 to the start of bar 9."
+        }
+      },
+      {
+        "slug": "ambient-sound-design-in-a-daw",
+        "lead": "Start with a steady drone. Halfway through, bring in a recording of rain and find the point where you can just hear it.",
+        "diagram": {
+          "drone": "Drone",
+          "first": "Muted",
+          "second": "Rain",
+          "caption": "The drone plays for eight bars. Unmute the rain at the start of bar 5."
+        }
+      },
+      {
+        "slug": "cinematic-pads",
+        "lead": "Keep one low note playing through a scene cut. Change only the higher note and listen to how the same bass sounds under it.",
+        "diagram": {
+          "drone": "C3",
+          "first": "G3",
+          "second": "C4",
+          "caption": "The lower track holds C3 for eight bars. The upper track changes from G3 to C4 at the cut on bar 5."
+        }
+      }
     ],
     "answers": [
       [

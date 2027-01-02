@@ -51,18 +51,23 @@ def guide_label(k):
         return data[k]['name'].removesuffix(' for Live')+' · Max for Live'
     return label(k)
 
-def main_guide(k,d,faq,example,cards,rights):
-    related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
+def guide_resources(k,d,faq):
     fmt=d['format']
-    title={'mantice':'MANTICE','mantice-vst3':'MANTICE VST3'}.get(k,d['name'])
-    if fmt=='VST3' and not title.endswith(' VST3'):
-        title+=' VST3'
     action={'Browser':'Play online','iPad':'View Aliseo','VST3':'Download & install',
             'Max for Live':'View on GitHub' if d['url'].startswith('https://github.com/') else 'Get the device'}
     resources=[link(d['url'],action[fmt],button=True),link(faq,'FAQ')]
     if d['manual']:
         reference={'aliseo':'Support','glorb':'Getting started'}.get(k,'Technical reference')
         resources.append(link(d['manual'],reference))
+    return '\n  '.join(resources)
+
+def main_guide(k,d,faq,example,cards,rights):
+    related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
+    fmt=d['format']
+    title={'mantice':'MANTICE','mantice-vst3':'MANTICE VST3'}.get(k,d['name'])
+    if fmt=='VST3' and not title.endswith(' VST3'):
+        title+=' VST3'
+    items=guide_resources(k,d,faq)
     help_links=[link(faq,'Frequently asked questions →')]
     if fmt=='VST3':
         help_links.insert(0,link(d['url']+'#installation','Installation instructions →'))
@@ -75,7 +80,6 @@ def main_guide(k,d,faq,example,cards,rights):
     assert ('<audio ' in content)==('audio' in d),k
     subject=d['subject'] if k=='mantice-vst3' else fmt+' / '+d['subject']
     nav_name=title.removesuffix(' VST3')
-    items='\n  '.join(resources)
     help_items='\n  '.join(help_links)
     lead=d['overview'].get('lead',d['overview']['description'])
     return f"""<small>{esc(subject)}</small>
@@ -97,7 +101,57 @@ def main_guide(k,d,faq,example,cards,rights):
 <nav aria-label="Other instruments">{related}</nav>
 """
 
-def page(path,title,description,content,kind='TechArticle',extra=None):
+def bar_diagram(diagram):
+    ticks=''.join(f'<span>{n}</span>' for n in range(1,10))
+    upper=''
+    if 'first' in diagram:
+        upper=f'<div class="bar-row"><span>{esc(diagram["first"])}</span><span>{esc(diagram["second"])}</span></div>'
+    return f"""<figure class="bar-diagram">
+  <div aria-hidden="true">
+    <div class="bar-ruler">{ticks}</div>
+    {upper}<div class="bar-row"><span>{esc(diagram['drone'])}</span></div>
+  </div>
+  <figcaption>{esc(diagram['caption'])}</figcaption>
+</figure>"""
+
+def guided_exercise(k,d,faq,entry,example):
+    path=guide(k)
+    product=guide_label(k)
+    labels=d['overview']['exerciseLabels']
+    slug=entry['slug']
+    position=list(labels).index(slug)+1
+    title=labels[slug]
+    template=(root/'scripts'/'exercises'/k/(slug+'.html')).read_text()
+    content=template.format(diagram=bar_diagram(entry['diagram']))
+    others=''.join(f'<a href="{path}{key}/"><b>{esc(name)}&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a>'
+                   for key,name in labels.items() if key!=slug)
+    related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
+    lesson=f"""<small>{link(path,product)} <span>· Exercise {position} of {len(labels)}</span></small>
+<h1>{esc(title)}</h1>
+<p class="lead">{esc(entry['lead'])}</p>
+<nav aria-label="{esc(product)} resources">
+  {guide_resources(k,d,faq)}
+</nav>
+
+{content}
+<details>
+  <summary>Optional listening exercise</summary>
+  {example}
+</details>
+<nav aria-label="More help">
+  {link(path,product+' guide →')}
+  {link(faq,'Frequently asked questions →')}
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid">{others}</div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments">{related}</nav>
+"""
+    page(path+slug+'/',title+' with '+product,entry['lead'],lesson,exercise=True)
+
+def page(path,title,description,content,kind='TechArticle',extra=None,*,exercise=False):
+    style='<link rel="stylesheet" href="/guides/exercises.css">\n' if exercise else ''
     url=base+path
     assert url not in urls
     urls.append(url)
@@ -111,7 +165,7 @@ def page(path,title,description,content,kind='TechArticle',extra=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
-{STYLESHEET}
+{style}{STYLESHEET}
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','&lt;')}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 {SCRIPT}</head>
@@ -153,13 +207,23 @@ for k,d in data.items():
             example+=link('https://freesound.org/people/bassimat/sounds/'+('855297' if k=='campana' else '860122')+'/','Listen on Freesound')
         example+='</figure>'
     elif not utility:
-        example=f'<figure><figcaption>{esc(d["illustration"])} · synthesized in this browser as a listening exercise, not a recording of {esc(product)}.</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
+        if isinstance(d['lessons'][0],dict):
+            caption=f'{d["illustration"]}. Your browser generates these tones independently of {guide_label(k)}.'
+        else:
+            caption=f'{d["illustration"]} · synthesized in this browser as a listening exercise, not a recording of {product}.'
+        example=f'<figure><figcaption>{esc(caption)}</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
     custom=d['overview']
+    if isinstance(d['lessons'][0],dict):
+        assert [e['slug'] for e in d['lessons']]==list(custom['exerciseLabels']),k
     cards=''
-    for title,goal,steps,test in d['lessons']:
-        slug=re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
+    for entry in d['lessons']:
+        slug=entry['slug'] if isinstance(entry,dict) else re.sub('[^a-z0-9]+','-',entry[0].lower()).strip('-')
         href=path+slug+'/'
         cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
+        if isinstance(entry,dict):
+            guided_exercise(k,d,faq,entry,example)
+            continue
+        title,goal,steps,test=entry
         steps=re.split(r'(?<=\.) (?=[A-Z])',steps)
         assert len(steps)>=2
         method='<ol>'+''.join('<li>'+esc(step)+'</li>' for step in steps)+'</ol>'
