@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import "@/guides/library.css";
-import "@/public/site-navigation.css";
-import "@/public/support.css";
+import { SiteHeader } from "../../site-header";
+import "../../../guides/library.css";
 
 export const metadata: Metadata = {
   title: "Sostieni il mio lavoro · Matteo Bassi",
@@ -20,33 +19,9 @@ export const metadata: Metadata = {
 export default function SupportPage() {
   return (
     <div lang="it">
-      <script src="/home-navigation.js" defer />
+      <link rel="stylesheet" href="/support.css" precedence="default" />
       <a className="skip-link" href="#main">Vai al contenuto</a>
-      <header className="site-header portfolio-header">
-        <a className="wordmark" href="/it/" aria-label="Matteo Bassi, pagina iniziale">
-          <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>
-        </a>
-        <nav className="portfolio-desktop-nav" aria-label="Navigazione principale">
-          <a href="/it/#instruments">Strumenti nel Browser</a>
-          <a href="/it/#officina">VST3 &amp; Max for Live</a>
-          <a href="/it/#listen">Ascolta</a>
-          <a href="/it/#aliseo">Aliseo</a>
-        </nav>
-        <details className="portfolio-mobile-menu">
-          <summary>Menu <span aria-hidden="true"></span></summary>
-          <nav className="portfolio-mobile-nav" aria-label="Navigazione principale">
-            <a href="/it/#instruments">Strumenti nel Browser</a>
-            <a href="/it/#officina">VST3 &amp; Max for Live</a>
-            <a href="/it/#listen">Ascolta</a>
-            <a href="/it/#aliseo">Aliseo</a>
-          </nav>
-        </details>
-        <div className="language-switcher" aria-label="Selezione lingua">
-          <a href="/support/" hrefLang="en" lang="en" aria-label="English">EN</a>
-          <i aria-hidden="true">/</i>
-          <a href="/it/support/" hrefLang="it" lang="it" aria-label="Italiano" className="active" aria-current="page">IT</a>
-        </div>
-      </header>
+      <SiteHeader path="/support/" italian />
       <div className="guide-library">
         <main id="main">
           <small>Matteo Bassi / bassimat</small>

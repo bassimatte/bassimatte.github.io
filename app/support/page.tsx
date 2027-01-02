@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import "@/guides/library.css";
-import "@/public/site-navigation.css";
-import "@/public/support.css";
+import { SiteHeader } from "../site-header";
+import "../../guides/library.css";
 
 export const metadata: Metadata = {
   title: "Support my work · Matteo Bassi",
@@ -20,33 +19,9 @@ export const metadata: Metadata = {
 export default function SupportPage() {
   return (
     <div lang="en">
-      <script src="/home-navigation.js" defer />
+      <link rel="stylesheet" href="/support.css" precedence="default" />
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className="site-header portfolio-header">
-        <a className="wordmark" href="/" aria-label="Matteo Bassi, home">
-          <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>
-        </a>
-        <nav className="portfolio-desktop-nav" aria-label="Primary navigation">
-          <a href="/#instruments">Browser Instruments</a>
-          <a href="/#officina">VST3 &amp; Max for Live</a>
-          <a href="/#listen">Listen</a>
-          <a href="/#aliseo">Aliseo</a>
-        </nav>
-        <details className="portfolio-mobile-menu">
-          <summary>Menu <span aria-hidden="true"></span></summary>
-          <nav className="portfolio-mobile-nav" aria-label="Primary navigation">
-            <a href="/#instruments">Browser Instruments</a>
-            <a href="/#officina">VST3 &amp; Max for Live</a>
-            <a href="/#listen">Listen</a>
-            <a href="/#aliseo">Aliseo</a>
-          </nav>
-        </details>
-        <div className="language-switcher" aria-label="Language selection">
-          <a href="/support/" hrefLang="en" lang="en" aria-label="English" className="active" aria-current="page">EN</a>
-          <i aria-hidden="true">/</i>
-          <a href="/it/support/" hrefLang="it" lang="it" aria-label="Italiano">IT</a>
-        </div>
-      </header>
+      <SiteHeader path="/support/" />
       <div className="guide-library">
         <main id="main">
           <small>Matteo Bassi / bassimat</small>

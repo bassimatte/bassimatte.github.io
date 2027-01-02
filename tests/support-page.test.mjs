@@ -47,8 +47,10 @@ test("both implementations explain voluntary support and hosting costs", () => {
 test("support destination is stable, bilingual and discoverable", () => {
   assert.match(home, /href="\/support\/"/);
   assert.match(homeItalian, /href="\/it\/support\/"/);
-  assert.match(english, /href="\/it\/support\/"/);
-  assert.match(italian, /href="\/support\/"/);
+  assert.match(english, /<SiteHeader path="\/support\/" \/>/);
+  assert.match(staticEnglish, /href="\/it\/support\/"/);
+  assert.match(italian, /<SiteHeader path="\/support\/" italian \/>/);
+  assert.match(staticItalian, /href="\/support\/"/);
   assert.match(sitemap, /https:\/\/bassimatte\.github\.io\/support\//);
   assert.match(sitemap, /https:\/\/bassimatte\.github\.io\/it\/support\//);
 });
