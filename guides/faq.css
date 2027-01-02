@@ -1,0 +1,25 @@
+.guide-library .faq-group details {
+  padding: 0;
+}
+.guide-library .faq-group summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 0;
+  gap: 20px;
+  min-height: 48px;
+  line-height: 1.4;
+}
+.faq-group summary::-webkit-details-marker {display: none}
+.faq-group summary::after {
+  content: "";
+  flex: 0 0 14px;
+  height: 14px;
+  background: linear-gradient(var(--orange),var(--orange)) center / 100% 2px no-repeat,
+              linear-gradient(var(--orange),var(--orange)) center / 2px 100% no-repeat;
+}
+.faq-group details[open] summary::after {background-size: 100% 2px,0 0}
+.faq-group details[open] summary, .faq-group summary:hover {color: var(--orange)}
+.guide-library .faq-group p {margin: 0 0 20px}
+.faq-group details:last-child {border-bottom:1px solid var(--line)}

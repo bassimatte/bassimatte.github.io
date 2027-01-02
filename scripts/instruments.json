@@ -112,24 +112,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Can a patch change on its own",
-        "Use automation or a preset journey for gradual movement."
-      ],
-      [
-        "How do I start without designing a patch",
-        "Pick a mood and press Generate. Keep a render before trying another variation."
-      ],
-      [
-        "Which layer should carry the pitch",
-        "Try a quiet subtractive layer as a reference and add granular movement above it."
-      ],
-      [
-        "Can I work in a DAW",
-        "Use Mantice VST3 on a compatible Mac or drag an exported WAV into an audio track."
-      ]
-    ],
+    "answers": {
+      "name": "MANTICE",
+      "intro": "Play a drone in your browser, change one layer at a time and save a WAV for your next track.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does MANTICE do?",
+            "It builds a long, continuous sound from several layers. You can keep a low note steady while the higher sounds change."
+          ],
+          [
+            "Do I need to install anything?",
+            "No. Open MANTICE in a recent browser with sound enabled. Click or tap *Play* to start the audio."
+          ],
+          [
+            "Which preset should I try first?",
+            "Choose *Official → Cinematic → Amber Horizon* and press *Play*. Move *FM depth* slowly to hear the low note get rougher."
+          ],
+          [
+            "Why can’t I hear anything?",
+            "Unmute the tab, check your device’s audio output and press *Play* again. If you’ve changed several layers, reload Amber Horizon."
+          ]
+        ],
+        "Changing the sound": [
+          [
+            "Can MANTICE make a sound for me?",
+            "Yes. Choose a mood and press *Generate*. Use *Download preset* to keep a version you like before trying another."
+          ],
+          [
+            "What do the different layer types do?",
+            "*FM* adds overtones. *Subtractive* uses a filter to soften a sound. *Granular* plays small pieces of a recording. *Wavetable* moves between different wave shapes."
+          ],
+          [
+            "How do I keep the pitch steady?",
+            "Start with a quiet *Subtractive* layer. Leave its tuning alone and add a softer *Granular* layer for movement."
+          ],
+          [
+            "Can the sound change on its own?",
+            "Yes. Use automation to move a control over time. To fade between two official presets, open *Edit → Morphing* and add both presets."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I save a sound I can edit later?",
+            "Choose *Download preset*. To hear it again, use *Import preset*. For an audio file, choose *Export Audio → WAV*. Depending on your version, you may also see FLAC, MP3 or OGG."
+          ],
+          [
+            "Can I use MANTICE in my DAW?",
+            "Drag the exported WAV onto an audio track. If you want to play MANTICE inside the DAW, use the separate VST3 plug-in on a compatible Mac."
+          ],
+          [
+            "Can I release music I make with MANTICE?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/mantice/",
     "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
     "manual": "https://github.com/bassimatte/mantice#readme",
@@ -228,24 +266,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Can I repeat a pattern",
-        "Lock the seed and keep the same settings in the same browser build."
-      ],
-      [
-        "How do I match a piece",
-        "Set key and scale first, then compare the ringing overtones against the chord."
-      ],
-      [
-        "How many starting sounds are there",
-        "Eight worlds draw on six bell textures including bowls, glass and bronze."
-      ],
-      [
-        "Which control changes the distance between strikes",
-        "Adjust density and timing under Rhythm before adjusting the reverb."
-      ]
-    ],
+    "answers": {
+      "name": "Campana",
+      "intro": "Choose a bell, leave more space between strikes and save a pattern you like.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Campana do?",
+            "It plays patterns of bells and singing bowls in your browser. You can change the sound of each strike and how long it rings."
+          ],
+          [
+            "Do I need an app or a keyboard?",
+            "No. Use a recent browser with sound enabled. Click or tap *Play* to start."
+          ],
+          [
+            "Which sound should I try first?",
+            "Choose *Tempio* and press *Play*. Wait for a few strikes, then try *Cristallo* at the same volume."
+          ],
+          [
+            "Why have the bells stopped?",
+            "Raise *Rhythm → Density* briefly. You may be hearing a long pause. If it’s still quiet, unmute the tab and check the volume."
+          ]
+        ],
+        "Tone and rhythm": [
+          [
+            "How many bell sounds can I choose from?",
+            "There are eight presets and six bell types. Open *Tone* to try a singing bowl, crystal or bronze bell."
+          ],
+          [
+            "How do I leave more time between strikes?",
+            "Lower *Density* under *Rhythm*. If the notes still overlap, shorten *Decay* under *Tone* or lower *Wet* under *Space*."
+          ],
+          [
+            "What’s the difference between Tone and Space?",
+            "*Tone* changes the bell itself, including how it starts and fades. *Space* adds reverb and echoes around it."
+          ],
+          [
+            "How do I match the bells to a song?",
+            "Set the key and scale under *Rhythm*. Play the bells over a chord from the song and listen to the higher notes that keep ringing after each strike."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "Can I play the same pattern again?",
+            "Yes. Lock the seed, the number Campana uses to choose the pattern. Keep the same seed, settings and browser version of Campana. Save the audio if you want the exact take."
+          ],
+          [
+            "How do I download the audio?",
+            "Open *Export*, choose a length from 30 seconds to four minutes, pick WAV, FLAC or MP3 and press *Download*. All three formats are stereo at 48 kHz."
+          ],
+          [
+            "Can I release music I make with Campana?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/campana/",
     "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
     "manual": "https://github.com/bassimatte/campana#readme",
@@ -346,28 +422,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "How do I report a playback or export issue",
-        "Select the info button in Maresono. Choose Report a problem if available. Describe what you tried and what happened. Sentry receives your text and the app version without any attached files. Leave out personal information. Do Not Track and Global Privacy Control disable reporting."
-      ],
-      [
-        "Which world has the least surge",
-        "Start with Calma for gentle lapping. Onda Lunga has a longer rise and fall."
-      ],
-      [
-        "How do I get deeper water",
-        "Try Profondo for low rumble or Tempesta for storm surf."
-      ],
-      [
-        "Does export capture the exact last wave",
-        "Export generates a new performance. Keep the resulting file if timing matters."
-      ],
-      [
-        "How big is a long WAV",
-        "At 44.1 kHz and 16-bit stereo, allow about 635 MB per hour plus working space."
-      ]
-    ],
+    "answers": {
+      "name": "Maresono",
+      "intro": "Choose a sea sound for listening or export a new set of waves as a WAV file.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Maresono do?",
+            "It makes ocean waves from the sound of hand-played ocean drums. Each wave builds and fades a little differently."
+          ],
+          [
+            "What do I need to play it?",
+            "A recent browser with sound enabled. Start at a low volume, choose *Onda Lunga* and press *Play*. Let a whole wave pass before adjusting *Intensity*."
+          ],
+          [
+            "Which preset is the quietest?",
+            "Try *Calma* for gentle ripples. For a longer rise and fall, choose *Onda Lunga* and lower *Intensity*."
+          ],
+          [
+            "How do I get a deeper sound?",
+            "Choose *Profondo* for a low rumble or *Tempesta* for the sound of waves breaking in a storm."
+          ],
+          [
+            "Does the same wave repeat?",
+            "Maresono uses the mix of frequencies in ocean drum recordings to make new waves as it plays. You won’t hear a short recording looping over and over."
+          ]
+        ],
+        "Downloading a WAV": [
+          [
+            "How long can my recording be?",
+            "From five minutes to two hours. Open *Export*, choose a length and press *Export WAV*. Keep the tab open until the file is ready."
+          ],
+          [
+            "Will the file contain the wave I just heard?",
+            "No. Each export creates new waves using your settings. If a wave fits a scene perfectly, keep that WAV file."
+          ],
+          [
+            "How much space do I need?",
+            "Allow about 635 MB per hour for a 44.1 kHz, 16-bit stereo WAV. Leave extra space on the device while it creates the file."
+          ],
+          [
+            "Why didn’t my file download?",
+            "Try a five-minute export with the tab in front. Check that you have enough free space and that your browser allows downloads from this site."
+          ]
+        ],
+        "Help and sharing": [
+          [
+            "Why is playback silent?",
+            "Check the tab isn’t muted and the right speakers or headphones are selected. Tap *Play* and raise the volume gradually."
+          ],
+          [
+            "How do I report a problem?",
+            "Open the info panel in Maresono. Choose *Report a problem* if available. Sentry receives your description and the app version without attached files. Leave out personal details. Do Not Track and Global Privacy Control disable reporting."
+          ],
+          [
+            "Can I release music I make with Maresono?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/maresono/",
     "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
     "manual": "https://github.com/bassimatte/maresono#readme",
@@ -467,28 +581,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "How do I report a playback or export issue",
-        "Open Settings and scroll to About in Filigrana. Choose Report a problem if available. Describe what you tried and what happened. Sentry receives your text and the app version without any attached files. Leave out personal information. Do Not Track and Global Privacy Control disable reporting."
-      ],
-      [
-        "Can I use my own drawing",
-        "Upload artwork you have permission to use. Begin with a single dark line on a light background."
-      ],
-      [
-        "Where do I change movement",
-        "Open Journey. Use Sound to change the instrument while leaving the paths intact."
-      ],
-      [
-        "Can the same picture produce different music",
-        "Change the start points or tuning and compare the two openings."
-      ],
-      [
-        "Can I share the animation",
-        "Export MP4 and check your rights in the picture as well as the soundtrack."
-      ]
-    ],
+    "answers": {
+      "name": "Filigrana",
+      "intro": "Turn a drawing into music. Find out how to change the route, save the composition or make a video.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Filigrana do?",
+            "Three voices follow the lines of a drawing. The length and shape of each line affect the notes. At a crossing, each voice can take a different route."
+          ],
+          [
+            "Do I need to bring a drawing?",
+            "No. Open Filigrana in a recent browser with sound enabled. It picks a drawing for you. Choose *Sound → Floating* and press *Listen*."
+          ],
+          [
+            "Can I use my own drawing?",
+            "Yes. Choose *Upload drawing* and select a JPEG, PNG, BMP or WebP file you have permission to use. Try a single dark line on white paper. Filigrana reads it in your browser."
+          ],
+          [
+            "Why is my drawing silent?",
+            "Try a built-in drawing first. If that works, open *Path preview* and look for broken lines. Darken faint marks or adjust *Line sensitivity*, then press *Rebuild paths*."
+          ]
+        ],
+        "Following the lines": [
+          [
+            "Where do I change the speed?",
+            "Open *Journey* and adjust *Pace*. To change the instrument while keeping the same lines, open *Sound*."
+          ],
+          [
+            "Can the same drawing play different music?",
+            "Yes. Move a voice’s starting point and press *Restart*. Listen to the first few notes. You can also change the tuning."
+          ],
+          [
+            "Can I repeat the same route?",
+            "Keep the drawing, starting points, settings and *Journey seed* the same. Press *Restart* to repeat the route choices."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I edit the drawing’s music again later?",
+            "Choose *Save composition*. The file keeps the drawing and musical settings together. Use *Load composition* to reopen it."
+          ],
+          [
+            "How do I save just the audio?",
+            "In *Settings*, choose WAV or MP3 under *Render as*. Choose *Media only* if you don’t want a separate file with the drawing. Press *Render*."
+          ],
+          [
+            "Can I make a video with sound?",
+            "Yes. Use *Video* to record as you listen, or choose MP4 in *Settings* and press *Render*. Check you have permission to share both the picture and the sound."
+          ],
+          [
+            "How do I report a problem?",
+            "Open *Settings → About*. Choose *Report a problem* if available. Sentry receives your description and the app version without attached files. Leave out personal details. Do Not Track and Global Privacy Control disable reporting."
+          ],
+          [
+            "Can I release music I make with Filigrana?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/filigrana/",
     "requirements": "A recent browser with audio enabled. Start playback with a click or tap.",
     "manual": "/filigrana/documentation.html",
@@ -704,36 +856,80 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Which note preserves the preset tuning",
-        "MIDI note 60, labeled C3 in Ableton Live."
-      ],
-      [
-        "Can the drone play without MIDI",
-        "Use Transport for timeline playback or Free Run while the host processes the track."
-      ],
-      [
-        "Will an incoming note interrupt a journey",
-        "During a journey an incoming pitch applies to the next transition. Try a static patch to hear note changes directly."
-      ],
-      [
-        "Where is the preset library",
-        "My Presets is local to the Mac. Save a separate project archive when moving between machines."
-      ],
-      [
-        "Do I need a Freesound account to search",
-        "Mantice VST3 1.5.0 uses hosted search by default. It sends search terms and sound IDs to Mantice’s service and Freesound. A personal API key in the DAW environment is optional. Version 1.4.0 requires a personal key."
-      ],
-      [
-        "Can I reopen a recording offline",
-        "Yes. Import with the checkmark or load a sound by ID, then save the DAW project. The project embeds the imported audio it uses, up to 32 MB in total. Previewing alone leaves the patch unchanged."
-      ],
-      [
-        "Why is Freesound search unavailable",
-        "The first search may take a few seconds. Check your connection and retry later if the service has reached its limit. You can keep playing saved patches offline."
-      ]
-    ],
+    "answers": {
+      "name": "MANTICE VST3",
+      "intro": "Start a drone, play it from a MIDI clip or add a recording from Freesound.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does MANTICE do?",
+            "MANTICE makes a continuous sound called a drone. Pick a preset and let it run, or play it with a MIDI keyboard."
+          ],
+          [
+            "Will it work on my Mac?",
+            "You need a Mac with Apple silicon, macOS 14 or later and a DAW that supports VST3 plug-ins, such as Ableton Live."
+          ],
+          [
+            "How do I play my first drone?",
+            "Load *MANTICE VST3* on an instrument track. In Live, use a MIDI track. Choose *Official → Essentials → Harmonic Lantern*, select *Free Run* and press *Play* in MANTICE."
+          ],
+          [
+            "Why can’t I hear anything?",
+            "Check the track isn’t muted and turn up MANTICE’s volume a little. In *MIDI* mode, hold a note. In *Transport* mode, start playback in your DAW. Try *Free Run* to check the sound without either."
+          ]
+        ],
+        "Playing a drone": [
+          [
+            "Can I play without a keyboard?",
+            "Yes. Choose *Free Run* to let the drone play on its own while your DAW processes the track. Use *Transport* to start the drone and its automation when you press Play in your DAW."
+          ],
+          [
+            "Which note plays the preset at its original pitch?",
+            "Play *C3* in Ableton Live. That’s MIDI note 60. Other DAWs may give the same note a different octave number."
+          ],
+          [
+            "What happens if I hold two notes?",
+            "In *MIDI* mode, the last key you press sets the pitch and velocity. To hear two pitches together, put MANTICE on two tracks."
+          ],
+          [
+            "Why doesn’t the pitch change straight away during a journey?",
+            "The new pitch takes effect at the next transition. Choose a single preset if you want to hear each note as soon as you play it."
+          ]
+        ],
+        "Freesound": [
+          [
+            "Do I need a Freesound account?",
+            "No. In version 1.5.0, you can search without an account or a personal API key. MANTICE sends search terms and sound IDs to its service and Freesound. Version 1.4.0 needs your own key."
+          ],
+          [
+            "How do I add rain to a drone?",
+            "Open *Edit*, click *+* and set the new layer’s *Type* to *Granular*. Click the magnifying glass beside *Source* and search for rain. Preview a sound, then click the checkmark to import it."
+          ],
+          [
+            "Why aren’t any search results appearing?",
+            "The first search can take a few seconds. Check your connection and try again later if the service has reached its limit. You can still play saved sounds offline."
+          ],
+          [
+            "Can I use a recording offline?",
+            "Yes. Import it with the checkmark or load it by ID, then save the DAW project. It can store up to 32 MB of imported audio. Previewing a sound alone won’t save it."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "Where do my presets go?",
+            "Choose *Presets → Save Preset*, give it a name and click *Save*. It appears under *My Presets* on this Mac. Export a copy of the preset before moving to another Mac."
+          ],
+          [
+            "How do I keep the exact sound I heard?",
+            "Record the track as audio while it plays. Save the DAW project too, so you can edit the layers and automation later."
+          ],
+          [
+            "Can I release music I make with MANTICE VST3?",
+            "Yes. The Bassimat Software License v1.1 lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets. Freesound search in MANTICE offers recordings marked CC0."
+          ]
+        ]
+      }
+    },
     "url": "/officina/mantice-vst3/",
     "requirements": "Apple silicon, macOS 14 or later and a VST3 host. Freesound searches and new downloads require an internet connection.",
     "manual": "https://github.com/bassimatte/mantice-vst3/blob/main/vst3/README.md",
@@ -819,24 +1015,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "How many sounds can play together",
-        "Layer combines up to four mapped recordings."
-      ],
-      [
-        "Can one layer stay natural",
-        "Choose Independent on that slot and use One Shot while another slot uses Granular."
-      ],
-      [
-        "Can I return to shared settings",
-        "Select Follow Global. Switch back to Independent to recover local edits unless you replaced them."
-      ],
-      [
-        "Where do I balance the layers",
-        "Use Edit → Map for slot gain, pan, trim and mapping before increasing master volume."
-      ]
-    ],
+    "answers": {
+      "name": "Dirama VST3",
+      "intro": "Play several recordings with one key, balance the layers and keep your own samples with the project.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Dirama do?",
+            "It lets you play up to four recordings together. Each recording has its own slot, labelled A to D."
+          ],
+          [
+            "What do I need on my Mac?",
+            "A Mac with Apple silicon, macOS 13 or later and a DAW that supports VST3 plug-ins."
+          ],
+          [
+            "How do I play my first note?",
+            "Load *Dirama VST3* on an instrument track, choose *Presets → Radura* and select *MIDI*. Hold a key near the middle of Dirama’s keyboard."
+          ],
+          [
+            "Why can’t I hear my MIDI keyboard?",
+            "Try a key on Dirama’s own keyboard. If you hear that, check your DAW’s MIDI input and arm the track. In Ableton Live, use a MIDI track."
+          ]
+        ],
+        "Working with layers": [
+          [
+            "How do I play all four sounds with one key?",
+            "Choose *Layer*. In *Edit → Map*, check that the key you want to play falls within the range of all four slots."
+          ],
+          [
+            "How do I turn down the stream in Radura?",
+            "Open *Edit → Map* and lower the gain for *D · Forest Stream*. You can also adjust the stereo position, trim the recording and choose which keys play it."
+          ],
+          [
+            "Why is one sound missing?",
+            "Check that slot’s *M* button, gain and key range. If a file you added is silent, try Radura to check the track first."
+          ],
+          [
+            "Can I keep the original pluck and add a softer tail?",
+            "Yes. Load the pluck in two slots and set both to *Independent*. Choose *One Shot* in the first and *Granular* in the second. Bring the second slot up slowly."
+          ],
+          [
+            "How do I use the same settings for several slots?",
+            "Choose *Follow Global* for each of those slots. Switch back to *Independent* to recall a slot’s own settings unless you’ve replaced them."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I move a project to another computer?",
+            "Save the DAW project and keep copies of any recordings you imported. Export the track as audio too, so you have the exact sound even without the plug-in."
+          ],
+          [
+            "Can I release music I make with Dirama VST3?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/officina/dirama-vst3/",
     "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
     "manual": null,
@@ -935,24 +1169,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Which preset suits a bell",
-        "Try Prism Rain. Its high harmonics arrive early and fall through the registers."
-      ],
-      [
-        "Can I use a return track",
-        "Choose a Returns preset and check that dry audio is coming only from the source track."
-      ],
-      [
-        "Why did a saved preset lose Freeze",
-        "User presets start with Freeze off. Record the held texture as audio if you need it again."
-      ],
-      [
-        "Where are the earlier sounds",
-        "Find the ten earlier patches in Originals with a v1 suffix."
-      ]
-    ],
+    "answers": {
+      "name": "Emberfield VST3",
+      "intro": "Set different echo times for high and low sounds, control the repeats and record a frozen echo.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Emberfield do?",
+            "It adds stereo echoes. You can make the high notes of a chord echo before the bass, or let just one part of a drum hit keep repeating."
+          ],
+          [
+            "What do I need on my Mac?",
+            "A Mac with Apple silicon, macOS 13 or later and a DAW that supports VST3 plug-ins."
+          ],
+          [
+            "Where do I put Emberfield on the track?",
+            "Put it after the instrument or on an audio track. Choose *Copper Trails*, play a short piano chord and leave a bar of silence."
+          ],
+          [
+            "Why do I hear the piano but no echo?",
+            "Check that the piano feeds into Emberfield. Turn off *Freeze*, raise *Dry / Wet* a little and play the chord again."
+          ]
+        ],
+        "Shaping the echoes": [
+          [
+            "What do the two graphs show?",
+            "On the left, *Wet Spectrum* shows the echoes, with low sounds at the bottom. On the right, draw a curve from bass on the left to treble on the right."
+          ],
+          [
+            "How do I make high notes echo first?",
+            "Select *Delay*. Draw a line that starts high on the left and ends lower on the right. To change how long the repeats last, select *Feedback* instead."
+          ],
+          [
+            "Which preset should I try on bells?",
+            "Try *Prism Rain*. Play a single bell and listen for the high tones to come back before the lower ones."
+          ],
+          [
+            "Can I use a return track?",
+            "Yes. Choose a preset from *Returns*. Keep the original sound on the source track and send just the echoes back from the return."
+          ],
+          [
+            "Where are the older presets?",
+            "Look in *Originals*. The ten earlier presets have *v1* at the end of their names."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "Why didn’t my preset save the frozen sound?",
+            "*Save* keeps the curves, but user presets open with Freeze off. Record the echo to an audio track while Freeze is on if you want to keep that exact moment."
+          ],
+          [
+            "Can I release music I make with Emberfield VST3?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/officina/emberfield-vst3/",
     "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
     "manual": null,
@@ -1047,24 +1319,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Is this the Max for Live device",
-        "This edition runs as a VST3. Classic is related to the Max tank but does not import its presets."
-      ],
-      [
-        "How can I change the engine without losing my settings",
-        "Use the Algorithm selector instead of loading another complete preset."
-      ],
-      [
-        "How can I keep the dry attack clear",
-        "Reduce Wet or use a separate return and try ducking."
-      ],
-      [
-        "What does Capture hold",
-        "It uses the chosen Freeze mode. Hold repeats a short crossfaded section while Evolve changes its spectrum."
-      ]
-    ],
+    "answers": {
+      "name": "Plateau VST3",
+      "intro": "Set the length of the reverb, keep the first hit clear and hold a sound with Capture.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Plateau do?",
+            "It adds stereo reverb. You can make a snare sound as if it’s in a small room or let a chord ring for several seconds."
+          ],
+          [
+            "What do I need on my Mac?",
+            "A Mac with Apple silicon, macOS 13 or later and a DAW that supports VST3 plug-ins."
+          ],
+          [
+            "Which preset should I try first?",
+            "Put Plateau on a stereo drum track. Choose *Chamber → Wood Room*, start with *Output* low and play one snare hit. Try *Hall → Silk* on keys."
+          ],
+          [
+            "Why can’t I hear the reverb?",
+            "Check that audio reaches Plateau. Turn off *Capture* and slowly raise *Wet*. In an older project, save a copy before changing the *Legacy* balance."
+          ],
+          [
+            "Can I load my Max for Live presets?",
+            "No. The *Classic* algorithm is based on the same reverb design, but the VST3 plug-in can’t load the Max for Live presets."
+          ]
+        ],
+        "Adjusting the reverb": [
+          [
+            "How do I change the room without resetting my settings?",
+            "Use the *Algorithm* menu to switch between the five reverb types. Loading a complete preset changes the other controls too."
+          ],
+          [
+            "What does the graph show?",
+            "It estimates how long each part of the sound rings. Read from bass on the left to treble on the right. A higher point means a longer decay."
+          ],
+          [
+            "How do I keep the snare clear?",
+            "Lower *Wet* to hear more of the original hit. If the reverb covers the next hit, shorten *Decay*. On a return track, try ducking to reduce the reverb while the snare plays."
+          ],
+          [
+            "What’s the difference between Hold and Evolve?",
+            "Both use *Capture*. *Hold* loops a short section of the fading sound. *Evolve* gradually changes its tone as it plays."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I keep the end of a chord?",
+            "Save the DAW project. When you export, leave a few seconds after the last chord so the reverb can fade. Record the return separately if you use Capture."
+          ],
+          [
+            "Can I share my recordings or the plug-in?",
+            "Use recordings you have permission to publish. Plateau is based on Valley Audio’s Plateau. If you redistribute the software, follow the GPL and the notices included with the source code."
+          ]
+        ]
+      }
+    },
     "url": "/officina/plateau-vst3/",
     "requirements": "Apple silicon, macOS 13 or later and a VST3 host.",
     "manual": null,
@@ -1138,24 +1448,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Does Asteroidi produce audio",
-        "It sends MIDI to the instrument after it."
-      ],
-      [
-        "How do I keep notes close to C3",
-        "Set Pitch to C3 and Spread to seven semitones either side. Choose C and Minor Pent."
-      ],
-      [
-        "Why does it wait for a note",
-        "Hold to Play expects a held key. Ignore removes that dependency."
-      ],
-      [
-        "How do I edit a phrase",
-        "Copy the captured clip to another MIDI track with an instrument and stop the generator."
-      ]
-    ],
+    "answers": {
+      "name": "Asteroidi 2.0",
+      "intro": "Set up a piano in Live, start the particles and turn the notes into an editable MIDI clip.",
+      "groups": {
+        "Getting started": [
+          [
+            "Does Asteroidi make sound on its own?",
+            "No. It sends MIDI notes to the instrument that comes after it on the track. Try a piano so you can hear each bounce clearly."
+          ],
+          [
+            "Which version of Live do I need?",
+            "Ableton Live 12 with Max for Live and Max 9."
+          ],
+          [
+            "How do I start a melody?",
+            "Put *Asteroidi 2.0.amxd* before the piano on a MIDI track. Choose *Classic Sparse → Moonlit Keys*. Start Live and click *Play* in Asteroidi if the button appears."
+          ],
+          [
+            "Why is it waiting for a note?",
+            "Under *MIDI Input*, *Hold to Play* needs a held key. Choose *Ignore* to play without a keyboard."
+          ],
+          [
+            "Why are the particles moving but the piano is silent?",
+            "Check that the piano is after Asteroidi and that Live is playing. Raise *Density* and *Hit Chance* a little."
+          ]
+        ],
+        "Changing the melody": [
+          [
+            "What makes a note play?",
+            "A particle can trigger a note when it hits an active wall. Move a planet to bend its path and change when it reaches the next wall."
+          ],
+          [
+            "How do I keep the notes close to C3?",
+            "Set *Pitch* to C3 and *Spread* to ±7 semitones. Choose C as the root and *Minor Pent.* as the scale. Check the wall transpositions too."
+          ]
+        ],
+        "Saving and editing": [
+          [
+            "How do I keep four bars?",
+            "Open *Capture* and let Asteroidi play for at least four bars. Click *4 bars* to create a Session clip. You can capture up to 16 bars."
+          ],
+          [
+            "How do I edit the notes without hearing new ones?",
+            "Copy the clip to a second MIDI track with a piano, stop Asteroidi and launch the copy. Edit the notes in Live’s clip editor."
+          ],
+          [
+            "Can I keep each wall on a different MIDI channel?",
+            "Yes. Use *Export .mid*. A Session clip leaves out the channel information."
+          ],
+          [
+            "Why can’t I create a clip?",
+            "Add an empty scene in Session View so the track has a free clip slot. Try capturing again."
+          ],
+          [
+            "Can I release music I make with Asteroidi 2.0?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/officina/asteroidi/",
     "requirements": "Ableton Live 12 with Max for Live and Max 9.",
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md",
@@ -1244,24 +1596,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "What does a new instance play",
-        "Voice A starts with quarter notes in C major pentatonic using Brian’s Brain."
-      ],
-      [
-        "How many voices can I run",
-        "Four. Enable them separately to hear how their rates interact."
-      ],
-      [
-        "Can voices play different instruments",
-        "Choose a Bus in Settings. On each target track put a Voice Receiver before the instrument and match Source bus and Voice."
-      ],
-      [
-        "How do I draw my own pattern",
-        "Click or drag across the grid to paint cells and watch them evolve."
-      ]
-    ],
+    "answers": {
+      "name": "Genesi",
+      "intro": "Get the grid playing, change the beat and send different voices to different instruments.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Genesi do?",
+            "It turns a changing grid of cells into MIDI notes. Each voice reads the grid at its own speed and sends notes to an instrument in Live."
+          ],
+          [
+            "Which version of Live do I need?",
+            "Ableton Live 12 with Max for Live."
+          ],
+          [
+            "How do I get the first notes playing?",
+            "Put *Genesi.amxd* before a synth on a MIDI track. Leave *Voice A* on. Choose *Starting Pattern → Glider*, click *Load* and press Play in Live."
+          ],
+          [
+            "What does Genesi play when I first load it?",
+            "Voice A plays quarter notes using the C major pentatonic scale. The grid starts with the *Brian’s Brain* rule. The other three voices are off."
+          ],
+          [
+            "Why is the grid empty or silent?",
+            "Choose *Blinker* and click *Load*. Check that Live is playing, Voice A is on and the synth follows Genesi. If the grid is still, click *Unfreeze*."
+          ]
+        ],
+        "Patterns and voices": [
+          [
+            "Can I draw my own pattern?",
+            "Yes. Click *Freeze* and drag across the grid to paint cells. Click *Next Gen* to advance one step or *Unfreeze* to let the grid change on its own."
+          ],
+          [
+            "How do I slow down the grid without slowing the beat?",
+            "Set *Evolve Every* to a longer interval. Leave the voice’s *Rate* alone. Try 1/2 for the grid and 1/4 for Voice A."
+          ],
+          [
+            "How many voices can I use?",
+            "Up to four. Turn them on one at a time to hear how their rhythms fit together."
+          ],
+          [
+            "Can each voice play a different instrument?",
+            "Yes. In *Settings*, set *Voice Output* to a bus. Put a *Genesi Voice Receiver* before each destination instrument. Match *Source bus* and choose the voice for that track."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I record the notes?",
+            "Create a second MIDI track. Under *MIDI From*, choose the Genesi track and *Post FX*. Arm the second track and record a clip. Save the Live Set to keep your settings."
+          ],
+          [
+            "Can I release music I make with Genesi?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "/officina/genesi/",
     "requirements": "Ableton Live 12 with Max for Live.",
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md",
@@ -1320,24 +1710,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "What makes the pitch descend",
-        "Set Rate below zero or load Redshift."
-      ],
-      [
-        "How can I stop the movement without silence",
-        "Set Rate to zero. The current pitch stack remains audible."
-      ],
-      [
-        "How is Rate measured",
-        "Semitones per second. A larger absolute value makes the sweep faster."
-      ],
-      [
-        "Where is the centre of Drone mode",
-        "Register zero centres the oscillator bank on A at 220 Hz."
-      ]
-    ],
+    "answers": {
+      "name": "Anello",
+      "intro": "Play a rising or falling tone in Ableton Live, change its speed and record the sweep.",
+      "groups": {
+        "Getting started": [
+          [
+            "Why does the pitch seem to rise forever?",
+            "Anello plays several tones an octave apart. As one fades out, another fades in. Together they sound like one continuous rise or fall."
+          ],
+          [
+            "Which version of Live do I need?",
+            "Ableton Live 12 with Max for Live and Max 9."
+          ],
+          [
+            "Can I play without a keyboard?",
+            "Yes. Load *Slow Aperture* on a MIDI track. It uses *Drone* mode, so start with the volume low and bring it up slowly."
+          ],
+          [
+            "Why can’t I hear Open Circle?",
+            "It uses *MIDI* mode. Arm the track and hold a key, or play a MIDI clip. Check *Level* in Anello and the track volume."
+          ],
+          [
+            "Why won’t a preset load?",
+            "Copy the complete *Anello* folder into *User Library → Max for Live*. Check that Anello.amxd is inside that folder."
+          ]
+        ],
+        "Pitch and speed": [
+          [
+            "How do I make the pitch fall?",
+            "Set *Rate* below zero or load *Redshift*. Move Rate closer to zero for a slower fall."
+          ],
+          [
+            "Can I stop the movement and keep the sound?",
+            "Yes. Set *Rate* to zero. In MIDI mode, keep holding the key."
+          ],
+          [
+            "What does Rate measure?",
+            "Semitones per second. At *+1* the pitch rises an octave in 12 seconds. At *−1* it falls an octave in the same time."
+          ],
+          [
+            "What does Span change?",
+            "It controls how many octaves the tones spread across. Try a wider Span if one octave stands out too clearly."
+          ],
+          [
+            "Which pitch is Drone mode centred on?",
+            "With *Register* at zero, it’s A at 220 Hz."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I keep a sweep?",
+            "Save the Live Set to keep your settings. To record a particular sweep, choose the Anello track under *Audio From* on an audio track, arm it and record."
+          ],
+          [
+            "What does the MIT License cover?",
+            "It covers Anello’s original code. Include the licence notice when you distribute copies. Check the terms of any recordings or other material you use separately."
+          ]
+        ]
+      }
+    },
     "url": "/officina/anello/",
     "requirements": "Ableton Live 12 with Max for Live and Max 9.",
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md",
@@ -1439,24 +1871,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Why is a Factory sample unavailable",
-        "Digitakt II restricts downloads of Factory samples. Audition those on the device."
-      ],
-      [
-        "What should I check if recording is silent",
-        "Set Audio Routing → USB OUT to MAIN, allow microphone access and check the Capture Setup meters."
-      ],
-      [
-        "Can I trim a sound before sending it",
-        "Preview the waveform, trim the range and apply a short fade before transfer."
-      ],
-      [
-        "Does a backup cover the entire drive",
-        "It gathers a project and its referenced samples. Keep unrelated recordings backed up separately."
-      ]
-    ],
+    "answers": {
+      "name": "Aliseo",
+      "intro": "Connect your Digitakt II to an iPad, move samples, record a pattern or back up a project.",
+      "groups": {
+        "Connecting your Digitakt II": [
+          [
+            "What can I do with Aliseo?",
+            "Edit and transfer samples, record the stereo output of your Digitakt II or back up a project with its samples."
+          ],
+          [
+            "What do I need?",
+            "An iPad running iPadOS 17 or later. To work with the Digitakt II, use a USB cable that carries data. A charging-only cable won’t work."
+          ],
+          [
+            "How do I connect the two devices?",
+            "On the Digitakt II, open *Settings → System → USB Config* and select *USB Audio/MIDI*. Connect the iPad, open Aliseo and tap *Refresh*."
+          ],
+          [
+            "Why isn’t my Digitakt II showing up?",
+            "Connect it directly without a hub. Check the USB setting and try a different data cable. Tap *Refresh* again and look for *Connected*."
+          ]
+        ],
+        "Samples and recording": [
+          [
+            "How do I copy a sample to my iPad?",
+            "Open *Samples*. Choose a folder you can save to under *Local*. Drag a user sample from *Digitakt Samples* into that folder. Wait for the transfer to finish and play the copy."
+          ],
+          [
+            "Why won’t a sample transfer?",
+            "Digitakt II restricts downloads of Factory samples. Try one you added yourself. For a cloud file, wait for the download to finish before transferring it."
+          ],
+          [
+            "Can I trim a sample before sending it back?",
+            "Yes. Trim the local copy, add a short fade if needed and play it back. Give it a new filename and drag it to the Digitakt folder you want to use."
+          ],
+          [
+            "Should I transfer a sample or record a pattern?",
+            "Transfer the file if you want a copy of one sample. Record the Digitakt’s USB output if you want to hear the entire pattern as it plays."
+          ],
+          [
+            "Why is my recording silent?",
+            "On the Digitakt II, set *Audio Routing → USB OUT* to *MAIN*. Allow microphone access for Aliseo in iPad Settings. Open *Capture Setup* and check the meters while a pattern plays."
+          ]
+        ],
+        "Backups and privacy": [
+          [
+            "Does a project backup include the whole drive?",
+            "No. It contains the project and the samples it uses. Back up other recordings separately."
+          ],
+          [
+            "How do I check my backup?",
+            "Confirm the package contains the project and the samples you expect. Keep a second copy. If you test a restore, use an unused destination and stop if asked to overwrite a working project."
+          ],
+          [
+            "Where are my files stored?",
+            "Aliseo uses local storage and the folders you choose in Files. Check each sample’s original terms before publishing it. Transferring a file doesn’t change your rights to it."
+          ]
+        ]
+      }
+    },
     "url": "/aliseo/",
     "requirements": "iPadOS 17 or later, a Digitakt II and a USB data connection for hardware functions.",
     "manual": "/aliseo/support/",
@@ -1533,24 +2007,66 @@
         }
       }
     ],
-    "answers": [
-      [
-        "Is the amxd enough",
-        "No. Install the Apple silicon external from the full package as well."
-      ],
-      [
-        "Which preset suits a snare",
-        "Start with Drum Bloom and compare it with Bright Plate."
-      ],
-      [
-        "How do I avoid doubling the dry signal",
-        "Set Dry to zero on a dedicated return."
-      ],
-      [
-        "How do I empty the reverb",
-        "Clear fades and empties the tank."
-      ]
-    ],
+    "answers": {
+      "name": "Plateau for Live",
+      "intro": "Install the extra Max file, add reverb to drums and use a return track without doubling the original sound.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Plateau do?",
+            "It adds stereo reverb to audio in Ableton Live. Try a short room on a snare or let a piano chord ring out."
+          ],
+          [
+            "Which version of Live do I need?",
+            "Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac."
+          ],
+          [
+            "Is Plateau.amxd enough to run the device?",
+            "No. Download the complete package. Copy *plateau~.mxo* into *Documents → Max 9 → Packages → Plateau M4L → externals* in your home folder. Create any missing folders and restart Live and Max."
+          ],
+          [
+            "How do I hear it on a drum loop?",
+            "Drag *Small Room* from *Plateau M4L → Presets* onto a stereo drum track. Start with *Output* low. Play the loop and switch the device off and back on."
+          ],
+          [
+            "Why can’t I hear the reverb?",
+            "Check the location of plateau~.mxo and restart Live and Max. Play audio through the device and raise *Wet* a little."
+          ]
+        ],
+        "Adjusting the room": [
+          [
+            "Which preset works well on a snare?",
+            "Try *Drum Bloom*, then *Bright Plate* on the same loop. Both are in the folder of six Live presets."
+          ],
+          [
+            "How do I keep the first hit clear?",
+            "Raise *PreD* slightly to delay the start of the reverb. If the snare sounds like two hits, shorten PreD."
+          ],
+          [
+            "How do I make the reverb fade sooner?",
+            "Shorten *Decay*. Use *Diffusion* to change how quickly the separate reflections blend into one sound."
+          ],
+          [
+            "Why does my return track make the original sound louder?",
+            "Set *Dry* to zero on the return. Raise *Wet* and use the send on the instrument track to control the amount of reverb."
+          ],
+          [
+            "How do I stop a long reverb tail?",
+            "Click *Clear*. The sound fades out and the device clears the remaining reverb."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "Can I take my Live Set to another Mac?",
+            "Yes. Install the external on the other compatible Mac too. Record the return as audio before moving the project if you want to play it without Plateau."
+          ],
+          [
+            "Can I share my recordings or the plug-in?",
+            "Use recordings you have permission to publish. Plateau is based on Valley Audio’s Plateau. If you redistribute the software, follow the GPL and the notices included with the source code."
+          ]
+        ]
+      }
+    },
     "url": "https://github.com/bassimatte/officina-m4l#plateau",
     "requirements": "Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac.",
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md",
@@ -1631,24 +2147,62 @@
         }
       }
     ],
-    "answers": [
-      [
-        "How many presets are included",
-        "The complete Max for Live download contains eight Live presets."
-      ],
-      [
-        "What does the heat map show",
-        "Approximately two seconds of the wet spectrum, with low frequencies at the bottom."
-      ],
-      [
-        "What moves echoes across the stereo field",
-        "Crossfeed rotates the returning signal between channels."
-      ],
-      [
-        "Can I use the device without the preset folder",
-        "The frozen amxd includes the DSP and display. Use the complete folder for preset recall."
-      ]
-    ],
+    "answers": {
+      "name": "Emberfield for Live",
+      "intro": "Set up the delay in Live, soften the repeats and move the echoes between the speakers.",
+      "groups": {
+        "Getting started": [
+          [
+            "What does Emberfield do?",
+            "It adds stereo echoes. The first repeat keeps the shape of the original note. Raise *Diffusion* to make the later repeats blur together."
+          ],
+          [
+            "Which version of Live do I need?",
+            "Ableton Live 12 with Max for Live and Max 9. Use a Mac with Apple silicon or an Intel processor."
+          ],
+          [
+            "Where do I install it?",
+            "Unzip the download. Copy the complete *Emberfield* folder into *User Library → Max for Live*. Search for Emberfield in Live’s browser."
+          ],
+          [
+            "Can I use Emberfield.amxd on its own?",
+            "Yes. The standalone file includes the sound processing and display. Install the full folder if you want Live’s presets to find the device."
+          ],
+          [
+            "How many presets are there?",
+            "The full download includes eight Live presets. Try *Factory* first to hear a few clear stereo repeats."
+          ]
+        ],
+        "Listening to the repeats": [
+          [
+            "Where do I put the device on a piano track?",
+            "Drag Emberfield after the piano. Play a short note and leave a few seconds of silence. Bring up *Dry / Wet* until you hear the echo."
+          ],
+          [
+            "Why can’t I hear new echoes?",
+            "If *Freeze* is on, press it again to release the held sound. Check that the device is receiving audio. Lower *Feedback* if the last note covers the next one."
+          ],
+          [
+            "What does the coloured display show?",
+            "About two seconds of echoes. New sounds enter from the right. Low notes appear at the bottom and high notes at the top."
+          ],
+          [
+            "How do I move the echoes between speakers?",
+            "Try a little *Spread* to give the two sides different timings. Raise *Crossfeed* to send some of each repeat to the other side."
+          ]
+        ],
+        "Saving and sharing": [
+          [
+            "How do I record just the echoes?",
+            "Put Emberfield on a return track and set *Dry / Wet* to 100%. Record the return onto a separate audio track. Save your Live Set to keep the settings."
+          ],
+          [
+            "Can I release music I make with Emberfield for Live?",
+            "Yes. The Bassimat Software License lets you release your own music commercially. Check the rights to samples, recordings and artwork separately. This permission doesn’t cover selling the software or its raw assets."
+          ]
+        ]
+      }
+    },
     "url": "https://github.com/bassimatte/officina-m4l#emberfield",
     "requirements": "Ableton Live 12 with Max for Live and Max 9.",
     "manual": "https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md",

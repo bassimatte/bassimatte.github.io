@@ -51,11 +51,12 @@ def guide_label(k):
         return data[k]['name'].removesuffix(' for Live')+' · Max for Live'
     return label(k)
 
-def guide_resources(k,d,faq):
+def guide_resources(k,d,faq=None):
     fmt=d['format']
     action={'Browser':'Play online','iPad':'View Aliseo','VST3':'Download & install',
             'Max for Live':'View on GitHub' if d['url'].startswith('https://github.com/') else 'Get the device'}
-    resources=[link(d['url'],action[fmt],button=True),link(faq,'FAQ')]
+    secondary=link(faq,'FAQ') if faq else link(guide(k),'Read the guide')
+    resources=[link(d['url'],action[fmt],button=True),secondary]
     if d['manual']:
         reference={'aliseo':'Support','glorb':'Getting started'}.get(k,'Technical reference')
         resources.append(link(d['manual'],reference))
@@ -167,6 +168,8 @@ def guided_exercise(k,d,faq,entry,example):
 
 def page(path,title,description,content,kind='TechArticle',extra=None,*,exercise=False):
     style='<link rel="stylesheet" href="/guides/exercises.css">\n' if exercise else ''
+    if kind=='FAQPage':
+        style='<link rel="stylesheet" href="/guides/faq.css">\n'
     url=base+path
     assert url not in urls
     urls.append(url)
@@ -191,6 +194,46 @@ def page(path,title,description,content,kind='TechArticle',extra=None,*,exercise
 <main id="main">{content}</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
 ''')
 
+def faq_name(k):
+    item=data[k]
+    if 'faq' in item:  # GLORB maintains its own FAQ.
+        return item['name']
+    return item['answers']['name']
+
+def faq_page(k,d,path):
+    faq=d['answers']
+    name=faq_name(k)
+    title=name+' FAQ'
+    subject={'Browser':'Browser instrument','VST3':d['subject'],
+             'Max for Live':'Max for Live','iPad':'iPad · Digitakt II'}[d['format']]
+    parts=[f'<small>{esc(subject)}</small><h1>{esc(title)}</h1>',
+           f'<p class="lead">{esc(faq["intro"])}</p>',
+           f'<nav aria-label="Resources">{guide_resources(k,d)}</nav>']
+    entities=[]
+    for topic,rows in faq['groups'].items():
+        parts.append(f'<section class="faq-group"><h2>{esc(topic)}</h2>')
+        for question,answer in rows:
+            # Mark control names in the HTML, keeping the schema plain text.
+            assert question.endswith('?') and answer and answer.count('*')%2==0,question
+            text=re.sub(r'\*([^*]+)\*',r'<strong>\1</strong>',esc(answer))
+            parts.append(f'<details><summary>{esc(question)}</summary><p>{text}</p></details>')
+            entities.append({'@type':'Question','name':question,
+                             'acceptedAnswer':{'@type':'Answer','text':answer.replace('*','')}})
+        parts.append('</section>')
+    assert len(entities)>=10,k
+    rights={'aliseo':'Privacy','plateau-vst3':'Source and licence (ZIP)',
+            'plateau-live':'Source and licence','mantice':'Audio credits',
+            'filigrana':'Licences','maresono':'Recording rights'}.get(k,'Licence')
+    help_links=[link(guide(k),name+' guide →')]
+    if d['format']=='VST3':
+        help_links.append(link(d['url']+'#installation','Installation instructions →'))
+    help_links.append(link(d['rights'],rights))
+    parts.append('<h2>More help</h2><nav aria-label="More help">'+''.join(help_links)+'</nav>')
+    related=''.join(link(guide(j),faq_name(j)+(' · Browser' if data[j]['format']=='Browser' else ''),
+                         button=i==0) for i,j in enumerate(d['related']))
+    parts.append('<h2>Other instruments</h2><nav aria-label="Other instruments">'+related+'</nav>')
+    page(path,title,faq['intro'],'\n'.join(parts),'FAQPage',{'mainEntity':entities})
+
 index='<small>Sound making / Matteo Bassi</small><h1>Instrument guides</h1><p class="lead">Choose a sound to work on. Start with one change, then listen for what it does.</p>'
 for fmt in dict.fromkeys(d['format'] for d in data.values()):
     index+=f'<h2>{fmt}</h2><div class="grid">'
@@ -201,15 +244,10 @@ for fmt in dict.fromkeys(d['format'] for d in data.values()):
 page('/guides/','Instrument guides for browser, VST3, Max for Live and iPad','Listen to examples, try a first patch and find workflows and answers for bassimat instruments.',index,'CollectionPage')
 for k,d in data.items():
     path=guide(k)
-    product=label(k)
     utility=d['format']=='iPad'
     faq=d.get('faq',path+'faq/')
     assert len(d['lessons'])>=2 and len(d['related'])>=2
-    action=link(d['url'],{'Browser':'Play online','iPad':'View Aliseo'}.get(d['format'],'Get the device'),button=True)
-    top='<small>'+link(path,product)+'</small>'
     rights='<h2>Usage and credits</h2><p>'+esc(d['license'])+'</p>'+link(d['rights'],'Privacy' if utility else 'License or credits')
-    related=''.join(link(guide(j),label(j),button=i==0) for i,j in enumerate(d['related']))
-    more='<h2>Try next</h2><nav>'+related+'</nav>'
     example=''
     if 'audio' in d:
         example=f'<figure><figcaption>{esc(d["caption"])}</figcaption><audio controls preload="none" src="{esc(d["audio"])}"></audio>'
@@ -234,10 +272,7 @@ for k,d in data.items():
     overview=main_guide(k,d,faq,example,cards,rights)
     page(path,custom['title'],custom['description'],overview)
     if 'faq' not in d:
-        q=[('What is '+product,d['description']),('What do I need',d['requirements']),('How do I start',d['start']),('How does it work',d['mechanism']),*d['answers'],('How do I save the result',d['save']),('What should I check if it does not work',d['trouble']),('What rights should I check',d['license'])]
-        assert len(q)>=10
-        answers=''.join(f'<details><summary>{esc(question)}?</summary><p>{esc(answer)}</p></details>' for question,answer in q)
-        page(faq,product+' FAQ','Setup, troubleshooting and usage questions for '+product+'. '+d['answers'][0][0]+'?',top+'<h1>Questions about '+esc(product)+'</h1>'+answers+'<nav>'+action+link(path,'Guide and workflows')+link(d['rights'],'Privacy' if utility else 'Terms and credits')+'</nav>'+more,'FAQPage',{'mainEntity':[{'@type':'Question','name':x+'?','acceptedAnswer':{'@type':'Answer','text':y}} for x,y in q]})
+        faq_page(k,d,faq)
 xml=(root/'sitemap.xml').read_text()
 xml=re.sub(r'\s*<!-- guides:start -->.*?<!-- guides:end -->','',xml,flags=re.S)
 xml=xml.rstrip().removesuffix('</urlset>').rstrip()+'\n  <!-- guides:start -->\n'+''.join('  <url><loc>'+u+'</loc></url>\n' for u in urls)+'  <!-- guides:end -->\n</urlset>\n'
