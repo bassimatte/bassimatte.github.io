@@ -139,7 +139,16 @@ def guided_exercise(k,d,faq,entry,example):
                    for key,name in labels.items() if key!=slug)
     related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
     listening=''
-    if example:
+    if 'audio' in entry:
+        src=entry['audio']
+        assert src.startswith('/public/audio/') and (root/src[1:]).is_file(),src
+        content=f"""<figure>
+  <figcaption id="example-caption">{esc(entry['caption'])}</figcaption>
+  <audio controls preload="metadata" src="{esc(src)}" aria-label="{esc(d['name']+' · '+title)}" aria-describedby="example-caption"></audio>
+</figure>
+
+{content}"""
+    elif example:
         summary='Listen to an example' if d.get('audio') else 'Optional listening exercise'
         listening=f"""<details>
   <summary>{summary}</summary>

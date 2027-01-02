@@ -683,6 +683,8 @@
     "lessons": [
       {
         "slug": "procedural-foley",
+        "audio": "/public/audio/glorb/procedural-foley.mp3",
+        "caption": "First, the same step repeats three times. Then each step sounds different. Listen for the heavier landing in the middle.",
         "lead": "Give three footsteps slightly different sounds so they follow the way someone walks.",
         "diagram": {
           "columns": [
@@ -704,6 +706,8 @@
       },
       {
         "slug": "insect-sound-generator",
+        "audio": "/public/audio/glorb/insect-sound-generator.mp3",
+        "caption": "The same calls play twice. The second time, listen for a quieter group answering in the gaps.",
         "lead": "Make one group of insects sound close and another sound farther away. Use two different recordings and adjust their levels.",
         "diagram": {
           "columns": [
@@ -721,6 +725,8 @@
       },
       {
         "slug": "weather-sound-design",
+        "audio": "/public/audio/glorb/weather-sound-design.mp3",
+        "caption": "A bell marks each flash. The first time, thunder follows half a second later. The next time, the gap is two seconds. The rain keeps falling throughout.",
         "lead": "Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot.",
         "diagram": {
           "columns": [
@@ -742,6 +748,8 @@
       },
       {
         "slug": "glitch-generator",
+        "audio": "/public/audio/glorb/glitch-generator.mp3",
+        "caption": "The first two bars repeat with one change. At 5.5 seconds, a glitch replaces beat four. Listen for the kick at 6 seconds.",
         "lead": "Replace the last beat of a drum loop with a short burst of glitch. Leave the first hit of the next bar clear.",
         "diagram": {
           "columns": [
