@@ -198,3 +198,25 @@
   outline: 3px solid var(--orange);
   outline-offset: 4px;
 }
+
+.guide-library .playback-modes {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.playback-modes th,
+.playback-modes td {
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.8em;
+  vertical-align: top;
+}
+
+.playback-modes th[scope="row"] {
+  white-space: nowrap;
+  padding-right: clamp(14px, 4vw, 40px);
+}
+
+.playback-modes thead {
+  color: var(--orange);
+}

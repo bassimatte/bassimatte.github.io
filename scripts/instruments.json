@@ -368,6 +368,15 @@
     "name": "Mantice VST3",
     "format": "VST3",
     "subject": "Ambient drone synth for Mac",
+    "overview": {
+      "title": "MANTICE VST3 guide — Play your first drone",
+      "description": "Play Harmonic Lantern, adjust Brightness, choose between Free Run, MIDI and Transport, and save your own MANTICE VST3 preset on Mac.",
+      "exerciseLabels": {
+        "drone-synth-in-ableton-live": "Create an eight-bar drone in Ableton Live",
+        "ambient-sound-design-in-a-daw": "Add rain to a drone using Freesound",
+        "cinematic-pads": "Use two drones to score a scene"
+      }
+    },
     "description": "Build evolving drones inside a DAW and recall the patch with the arrangement.",
     "start": "Load Mantice on an instrument track, choose a factory patch and select MIDI. Hold note 60 to hear the preset at its original pitch.",
     "mechanism": "FM, subtractive, granular and wavetable layers can move independently. In MIDI mode the most recent held note controls pitch and velocity. Transport starts the drone and automation with the host.",

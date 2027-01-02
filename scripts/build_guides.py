@@ -91,7 +91,8 @@ for k,d in data.items():
     resources='<nav>'+resources+'</nav>'
     start='<h2>'+('First connection' if utility else 'First sound')+'</h2><p>'+esc(d['start'])+'</p>'
     rights='<h2>Usage and credits</h2><p>'+esc(d['license'])+'</p>'+link(d['rights'],'Privacy' if utility else 'License or credits')
-    more='<h2>Try next</h2><nav>'+''.join(link(guide(j),label(j),button=i==0) for i,j in enumerate(d['related']))+'</nav>'
+    related=''.join(link(guide(j),label(j),button=i==0) for i,j in enumerate(d['related']))
+    more='<h2>Try next</h2><nav>'+related+'</nav>'
     example=''
     if 'audio' in d:
         example=f'<figure><figcaption>{esc(d["caption"])}</figcaption><audio controls preload="none" src="{esc(d["audio"])}"></audio>'
@@ -100,11 +101,15 @@ for k,d in data.items():
         example+='</figure>'
     elif not utility:
         example=f'<figure><figcaption>{esc(d["illustration"])} · synthesized in this browser as a listening exercise, not a recording of {esc(product)}.</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
+    custom=d.get('overview')
     cards=''
     for title,goal,steps,test in d['lessons']:
         slug=re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
         href=path+slug+'/'
-        cards+=f'<a href="{href}"><b>{esc(title)} ↗</b>{esc(goal)}</a>'
+        if custom:
+            cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
+        else:
+            cards+=f'<a href="{href}"><b>{esc(title)} ↗</b>{esc(goal)}</a>'
         steps=re.split(r'(?<=\.) (?=[A-Z])',steps)
         assert len(steps)>=2
         method='<ol>'+''.join('<li>'+esc(step)+'</li>' for step in steps)+'</ol>'
@@ -114,8 +119,17 @@ for k,d in data.items():
         cards+=''.join(link('/'+k+'/'+slug+'/',slug.replace('-',' ').capitalize()+' ↗') for slug in d['further'])
     if d.get('support'):
         rights+='<h2>Optional support</h2><p>'+esc(d['support'])+'</p>'+link('/support/','♡ Support '+d['name'])
-    overview=f'<small>{esc(d["format"])} / {esc(d["subject"])}</small><h1>{esc(d["name"])}</h1><p class="lead">{esc(d["description"])}</p>'+resources+screenshot(d.get('screenshot'))+example+'<p>'+esc(d['requirements'])+'</p>'+start+'<h2>How it works</h2><p>'+esc(d['mechanism'])+'</p><h2>Workflows</h2><div class="grid">'+cards+'</div><h2>Keep your work</h2><p>'+esc(d['save'])+'</p><h2>Troubleshooting</h2><p>'+esc(d['trouble'])+'</p>'+link(faq,'Frequently asked questions →')+rights+more
-    page(path,product+' guide — '+d['subject'],d['description'],overview)
+    if custom:
+        template=(root/'scripts'/'overviews'/(k+'.html')).read_text()
+        overview=template.format(
+            subject=esc(d['subject']), product_url=esc(d['url']), faq=esc(faq),
+            manual=esc(d['manual']), screenshot=screenshot(d['screenshot']),
+            cards=cards, rights=rights, related=related,
+        )
+        page(path,custom['title'],custom['description'],overview)
+    else:
+        overview=f'<small>{esc(d["format"])} / {esc(d["subject"])}</small><h1>{esc(d["name"])}</h1><p class="lead">{esc(d["description"])}</p>'+resources+screenshot(d.get('screenshot'))+example+'<p>'+esc(d['requirements'])+'</p>'+start+'<h2>How it works</h2><p>'+esc(d['mechanism'])+'</p><h2>Workflows</h2><div class="grid">'+cards+'</div><h2>Keep your work</h2><p>'+esc(d['save'])+'</p><h2>Troubleshooting</h2><p>'+esc(d['trouble'])+'</p>'+link(faq,'Frequently asked questions →')+rights+more
+        page(path,product+' guide — '+d['subject'],d['description'],overview)
     if 'faq' not in d:
         q=[('What is '+product,d['description']),('What do I need',d['requirements']),('How do I start',d['start']),('How does it work',d['mechanism']),*d['answers'],('How do I save the result',d['save']),('What should I check if it does not work',d['trouble']),('What rights should I check',d['license'])]
         assert len(q)>=10
@@ -142,7 +156,15 @@ missing=published-{d['url'] for d in data.values()}
 assert not missing, f'Add instrument guides for {sorted(missing)}'
 for key,d in data.items():
     assert d['url'].startswith('https://') or base+d['url'] in all_urls,key
-    assert d['format']=='iPad' or d.get('audio') or ('data-study' in (root/'guides'/key/'index.html').read_text() and d.get('illustration')),key
+    if d['format']!='iPad' and not d.get('audio'):
+        # A custom overview can omit the simulated study while lessons still use it.
+        folder=root/'guides'/key
+        study_pages=[p for p in folder.glob('*/index.html') if p.parent.name!='faq']
+        if not d.get('overview'):
+            study_pages.append(folder/'index.html')
+        assert d.get('illustration') and study_pages,key
+        for p in study_pages:
+            assert f'data-study="{key}"' in p.read_text(),p
     if d.get('faq'):
         assert base+d['faq'] in all_urls
     for slug in d['further']:
