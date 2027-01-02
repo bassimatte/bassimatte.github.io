@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ambient reverb return with Plateau for Live · Max for Live · bassimat</title>
-<meta name="description" content="Send two tracks into one shared space. Load Ambient Wash on a return and set Dry to zero."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/ambient-reverb-return/">
+<title>Use one reverb for two tracks with Plateau · Max for Live · bassimat</title>
+<meta name="description" content="Use one return track for piano and percussion. Give the piano a longer wash of sound while the drums stay clear."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/ambient-reverb-return/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/plateau-live/ambient-reverb-return/"><meta property="og:type" content="website">
-<meta property="og:title" content="Ambient reverb return with Plateau for Live · Max for Live"><meta property="og:description" content="Send two tracks into one shared space. Load Ambient Wash on a return and set Dry to zero.">
+<meta property="og:title" content="Use one reverb for two tracks with Plateau · Max for Live"><meta property="og:description" content="Use one return track for piano and percussion. Give the piano a longer wash of sound while the drums stay clear.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Ambient reverb return with Plateau for Live · Max for Live", "url": "https://bassimatte.github.io/guides/plateau-live/ambient-reverb-return/", "description": "Send two tracks into one shared space. Load Ambient Wash on a return and set Dry to zero.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Use one reverb for two tracks with Plateau · Max for Live", "url": "https://bassimatte.github.io/guides/plateau-live/ambient-reverb-return/", "description": "Use one return track for piano and percussion. Give the piano a longer wash of sound while the drums stay clear.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/plateau-live/">Plateau for Live · Max for Live</a></small><h1>Ambient reverb return</h1><p class="lead">Send two tracks into one shared space.</p><nav><a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">Get the device</a> <a href="/guides/plateau-live/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac.</p><h2>First sound</h2><p>Install the external following the linked manual and restart Live and Max. Put Plateau.amxd on a stereo audio track. Try Small Room on a dry drum loop.</p><h2>In practice</h2><ol><li>Load Ambient Wash on a return and set Dry to zero.</li><li>Send a little piano, then a smaller amount of percussion.</li><li>Darken Tank High gradually.</li></ol><aside><b>Listen for</b><br>Mute both sends and listen to the remaining tail. Shorten it if it covers the next phrase.</aside><figure><figcaption>Compare a dry strike with a diffuse tail · synthesized in this browser as a listening exercise, not a recording of Plateau for Live · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="plateau-live">Play study</button><span role="status"></span></figure><p>Save the Live Set with the external installed and record the wet return as audio for transfer to another system.</p><a href="/guides/plateau-live/">All Plateau for Live · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/plateau-live/">Plateau · Max for Live</a> <span>· Exercise 2 of 2</span></small>
+<h1>Use one reverb for two tracks</h1>
+<p class="lead">Use one return track for piano and percussion. Give the piano a longer wash of sound while the drums stay clear.</p>
+<nav aria-label="Plateau · Max for Live resources">
+  <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">View on GitHub</a>
+  <a href="/guides/plateau-live/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac. You’ll need Plateau installed, a piano track and a percussion track.</p>
+
+<h2>Set up the return</h2>
+<ol>
+  <li>In Live, choose <strong>Create → Insert Return Track</strong>. Name it Room and note its letter.</li>
+  <li>Drag <strong>Ambient Wash</strong> from the Plateau presets onto Room. Start with <strong>Output</strong> low.</li>
+  <li>Set <strong>Dry</strong> to zero and bring up <strong>Wet</strong>. Leave the original instruments playing through their own tracks.</li>
+</ol>
+
+<h2>Send both instruments</h2>
+<ol>
+  <li>On the piano track, raise the send with the same letter as Room. Stop when the piano has a soft tail.</li>
+  <li>Raise the matching send on the percussion track by a smaller amount.</li>
+  <li>Lower <strong>Tank High</strong> gradually to soften the top of the reverb. Keep the two original track levels unchanged.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Piano</span><strong>More send</strong></div><div><span>Drums</span><strong>Less send</strong></div></div>
+  <figcaption>Both sends feed the same Room return. Only the reverb comes back from that track.</figcaption>
+</figure>
+<aside><strong>Turn both sends down.</strong> The instruments should carry on while the last bit of reverb fades away. Shorten Decay if it covers the next phrase.</aside>
+
+<h2>Keep the room</h2>
+<p>Restore the send levels and save your Live Set. To keep just the room sound, record the return to a separate audio track.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The piano gets louder but I hear little reverb</h3>
+<p>Check Dry is at zero on the return and Wet is up. Confirm that the piano send letter matches the return you created.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a dry strike with a diffuse tail. Your browser generates these tones independently of Plateau · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="plateau-live">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/plateau-live/">Plateau · Max for Live guide →</a>
+  <a href="/guides/plateau-live/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/plateau-live/drum-reverb-in-live/"><b>Keep the snare clear with reverb&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

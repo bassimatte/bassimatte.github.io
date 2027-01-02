@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generative melodies in Ableton with Asteroidi 2.0 · Max for Live · bassimat</title>
-<meta name="description" content="Make a short playable answer to a chord. Choose C minor pentatonic and a narrow Spread."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/generative-melodies-in-ableton/">
+<title>Make a four-bar MIDI melody with Asteroidi 2.0 · Max for Live · bassimat</title>
+<meta name="description" content="Turn a few wall hits into a four-bar piano part you can edit in Live. Let one wall answer the other an octave lower."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/generative-melodies-in-ableton/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/asteroidi/generative-melodies-in-ableton/"><meta property="og:type" content="website">
-<meta property="og:title" content="Generative melodies in Ableton with Asteroidi 2.0 · Max for Live"><meta property="og:description" content="Make a short playable answer to a chord. Choose C minor pentatonic and a narrow Spread.">
+<meta property="og:title" content="Make a four-bar MIDI melody with Asteroidi 2.0 · Max for Live"><meta property="og:description" content="Turn a few wall hits into a four-bar piano part you can edit in Live. Let one wall answer the other an octave lower.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Generative melodies in Ableton with Asteroidi 2.0 · Max for Live", "url": "https://bassimatte.github.io/guides/asteroidi/generative-melodies-in-ableton/", "description": "Make a short playable answer to a chord. Choose C minor pentatonic and a narrow Spread.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Make a four-bar MIDI melody with Asteroidi 2.0 · Max for Live", "url": "https://bassimatte.github.io/guides/asteroidi/generative-melodies-in-ableton/", "description": "Turn a few wall hits into a four-bar piano part you can edit in Live. Let one wall answer the other an octave lower.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></small><h1>Generative melodies in Ableton</h1><p class="lead">Make a short playable answer to a chord.</p><nav><a class="button button-primary" href="/officina/asteroidi/">Get the device</a> <a href="/guides/asteroidi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Place Asteroidi before a piano. Choose Classic Sparse → Moonlit Keys. Start Live, then press Play in the device if needed.</p><h2>In practice</h2><ol><li>Choose C minor pentatonic and a narrow Spread.</li><li>Set different pitches on opposing walls.</li><li>Capture four bars and move them to a piano track.</li></ol><aside><b>Listen for</b><br>Mute Asteroidi before playback. Delete the final note of one phrase to leave room for a reply.</aside><figure><figcaption>Uneven note spacing played with a simple sine voice · synthesized in this browser as a listening exercise, not a recording of Asteroidi 2.0 · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="asteroidi">Play study</button><span role="status"></span></figure><p>Capture up to 16 bars as a Session clip. Export .mid when you need separate wall channels.</p><a href="/guides/asteroidi/">All Asteroidi 2.0 · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a> <span>· Exercise 2 of 2</span></small>
+<h1>Make a four-bar MIDI melody</h1>
+<p class="lead">Turn a few wall hits into a four-bar piano part you can edit in Live. Let one wall answer the other an octave lower.</p>
+<nav aria-label="Asteroidi 2.0 · Max for Live resources">
+  <a class="button button-primary" href="/officina/asteroidi/">Get the device</a>
+  <a href="/guides/asteroidi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. Add a piano to a MIDI track and leave an empty slot in Session View.</p>
+
+<h2>Choose the notes</h2>
+<ol>
+  <li>Place <strong>Asteroidi 2.0.amxd</strong> before the piano. Load <strong>Classic Sparse → Moonlit Keys</strong>.</li>
+  <li>Under <strong>Play</strong>, set <strong>Pitch</strong> to C3 and <strong>Spread</strong> to ±7 semitones. Choose C as the root and <strong>Minor Pent.</strong> as the scale.</li>
+  <li>Select <strong>2 Walls</strong>. Click the left edge and set its transposition to −12 semitones. Leave the right edge at 0.</li>
+</ol>
+
+<h2>Capture a phrase</h2>
+<ol>
+  <li>Set <strong>MIDI Input</strong> to <strong>Ignore</strong>. Start Live and click <strong>Play</strong> in Asteroidi if needed.</li>
+  <li>Open <strong>Capture</strong>. Listen for at least four bars, then click <strong>4 bars</strong>.</li>
+  <li>Copy the new Session clip to a second MIDI track with a piano. Stop Asteroidi and launch the copy.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Left wall</span><strong>−12 st</strong></div><div><span>Right wall</span><strong>0 st</strong></div></div>
+  <figcaption>A hit on the left plays an octave below its usual pitch. A hit on the right keeps its pitch.</figcaption>
+</figure>
+<aside><strong>Listen for a question and an answer.</strong> Find a gap near the middle of the clip. Try deleting the note just before it to give the reply more space.</aside>
+
+<h2>Keep the original phrase</h2>
+<p>Save the Live Set with both clips. Use <strong>Export .mid</strong> in Asteroidi if you also want the wall parts on separate MIDI channels.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Capture can’t create a clip</h3>
+<p>Add an empty scene in Session View and try again. If the clip is empty, check Density and Hit Chance while you watch the walls.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Uneven note spacing played with a simple sine voice. Your browser generates these tones independently of Asteroidi 2.0 · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="asteroidi">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live guide →</a>
+  <a href="/guides/asteroidi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/asteroidi/physics-based-midi-sequencing/"><b>Change the rhythm with one planet&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

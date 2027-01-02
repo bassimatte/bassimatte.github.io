@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dark ambient generator with Mantice · Browser · bassimat</title>
-<meta name="description" content="Introduce tension with a quiet rough edge. Start from a low, simple layer."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice/dark-ambient-generator/">
+<title>Give a low drone a rougher sound with Mantice · Browser · bassimat</title>
+<meta name="description" content="Add just enough edge to a bass note to hear it on a small speaker."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice/dark-ambient-generator/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/mantice/dark-ambient-generator/"><meta property="og:type" content="website">
-<meta property="og:title" content="Dark ambient generator with Mantice · Browser"><meta property="og:description" content="Introduce tension with a quiet rough edge. Start from a low, simple layer.">
+<meta property="og:title" content="Give a low drone a rougher sound with Mantice · Browser"><meta property="og:description" content="Add just enough edge to a bass note to hear it on a small speaker.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Dark ambient generator with Mantice · Browser", "url": "https://bassimatte.github.io/guides/mantice/dark-ambient-generator/", "description": "Introduce tension with a quiet rough edge. Start from a low, simple layer.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Give a low drone a rougher sound with Mantice · Browser", "url": "https://bassimatte.github.io/guides/mantice/dark-ambient-generator/", "description": "Add just enough edge to a bass note to hear it on a small speaker.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/mantice/">Mantice · Browser</a></small><h1>Dark ambient generator</h1><p class="lead">Introduce tension with a quiet rough edge.</p><nav><a class="button button-primary" href="/mantice/">Play online</a> <a href="/guides/mantice/faq/">FAQ</a> <a href="https://github.com/bassimatte/mantice#readme">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Select Amber Horizon. Press Play and listen through one swell. Lower one layer, then bring it back until you can just hear it.</p><h2>In practice</h2><ol><li>Start from a low, simple layer.</li><li>Add a little FM and reduce the high end.</li><li>Print a short passage and compare on small speakers.</li></ol><aside><b>Listen for</b><br>Retain enough upper harmonics to hear the note without relying on deep bass.</aside><figure><figcaption>Expanding drone · follow the slow change in brightness</figcaption><audio controls preload="none" src="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/860122/">Listen on Freesound</a></figure><p>Export a WAV for editing. FLAC, MP3 and OGG availability depends on the build. Keep the patch as well as the render.</p><a href="/guides/mantice/">All Mantice · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/campana/">Campana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/mantice/">Mantice · Browser</a> <span>· Exercise 5 of 5</span></small>
+<h1>Give a low drone a rougher sound</h1>
+<p class="lead">Add just enough edge to a bass note to hear it on a small speaker.</p>
+<nav aria-label="Mantice · Browser resources">
+  <a class="button button-primary" href="/mantice/">Play online</a>
+  <a href="/guides/mantice/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/mantice#readme">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open Mantice in a recent browser with sound enabled. Use headphones or speakers with good bass for the first pass, then try a phone or laptop speaker.</p>
+
+<h2>Start with one layer</h2>
+<ol>
+  <li>Choose <strong>Official → Cinematic → Amber Horizon</strong>. Press <strong>Play</strong> and open <strong>Edit</strong>.</li>
+  <li>Keep <strong>F1 Foundation</strong> and mute the other layers with <strong>M</strong>.</li>
+  <li>Listen at a low volume. Export a short WAV so you can compare it later.</li>
+</ol>
+
+<h2>Add a little FM</h2>
+<ol>
+  <li>Return to the preset’s Play view. Move <strong>FM depth</strong> slowly to the right.</li>
+  <li>Stop as soon as the low note develops a buzz. Back off slightly.</li>
+  <li>If the top of the sound is sharp, open the layer’s filter and lower the cutoff on a low-pass filter just a little.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Less FM</span><strong>Round</strong></div><div><span>More FM</span><strong>Rough</strong></div></div>
+  <figcaption>Compare the same note at two FM settings. Match the volume before you decide.</figcaption>
+</figure>
+<aside><strong>Try the small speaker.</strong> Can you follow the pitch of the second version even when the deep bass is hard to hear?</aside>
+
+<h2>Compare two files</h2>
+<p>Export another WAV of the same length. Play the files in turn on the smaller speaker and save the preset you prefer.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>I can hear only a buzz</h3>
+<p>Reduce FM depth. If the note disappears on the small speaker, open the filter a little before increasing the bass.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Expanding drone · follow the slow change in brightness</figcaption><audio controls preload="none" src="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/860122/">Listen on Freesound</a></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/mantice/">Mantice · Browser guide →</a>
+  <a href="/guides/mantice/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/mantice/ambient-drone-generator/"><b>Hear what a second layer adds&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/meditation-drone/"><b>Make a quiet drone for meditation&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/cinematic-drone/"><b>Change the sound at a film cut&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/evolving-ambient-textures/"><b>Move slowly between two sounds&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/campana/">Campana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

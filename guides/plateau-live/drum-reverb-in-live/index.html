@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Drum reverb in Live with Plateau for Live · Max for Live · bassimat</title>
-<meta name="description" content="Let the snare attack arrive before the room. Load Drum Bloom on a stereo loop."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/drum-reverb-in-live/">
+<title>Keep the snare clear with reverb with Plateau · Max for Live · bassimat</title>
+<meta name="description" content="Give the snare a clear start before the reverb comes in. Use the gap between hits to decide how long the room should ring."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-live/drum-reverb-in-live/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/plateau-live/drum-reverb-in-live/"><meta property="og:type" content="website">
-<meta property="og:title" content="Drum reverb in Live with Plateau for Live · Max for Live"><meta property="og:description" content="Let the snare attack arrive before the room. Load Drum Bloom on a stereo loop.">
+<meta property="og:title" content="Keep the snare clear with reverb with Plateau · Max for Live"><meta property="og:description" content="Give the snare a clear start before the reverb comes in. Use the gap between hits to decide how long the room should ring.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Drum reverb in Live with Plateau for Live · Max for Live", "url": "https://bassimatte.github.io/guides/plateau-live/drum-reverb-in-live/", "description": "Let the snare attack arrive before the room. Load Drum Bloom on a stereo loop.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Keep the snare clear with reverb with Plateau · Max for Live", "url": "https://bassimatte.github.io/guides/plateau-live/drum-reverb-in-live/", "description": "Give the snare a clear start before the reverb comes in. Use the gap between hits to decide how long the room should ring.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/plateau-live/">Plateau for Live · Max for Live</a></small><h1>Drum reverb in Live</h1><p class="lead">Let the snare attack arrive before the room.</p><nav><a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">Get the device</a> <a href="/guides/plateau-live/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac.</p><h2>First sound</h2><p>Install the external following the linked manual and restart Live and Max. Put Plateau.amxd on a stereo audio track. Try Small Room on a dry drum loop.</p><h2>In practice</h2><ol><li>Load Drum Bloom on a stereo loop.</li><li>Increase PreD slowly, then shorten Decay until the next hit has space.</li><li>Compare with Small Room.</li></ol><aside><b>Listen for</b><br>Listen for one attack followed by a bloom. If it feels like a second drum hit, shorten PreD.</aside><figure><figcaption>Compare a dry strike with a diffuse tail · synthesized in this browser as a listening exercise, not a recording of Plateau for Live · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="plateau-live">Play study</button><span role="status"></span></figure><p>Save the Live Set with the external installed and record the wet return as audio for transfer to another system.</p><a href="/guides/plateau-live/">All Plateau for Live · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/plateau-live/">Plateau · Max for Live</a> <span>· Exercise 1 of 2</span></small>
+<h1>Keep the snare clear with reverb</h1>
+<p class="lead">Give the snare a clear start before the reverb comes in. Use the gap between hits to decide how long the room should ring.</p>
+<nav aria-label="Plateau · Max for Live resources">
+  <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#plateau">View on GitHub</a>
+  <a href="/guides/plateau-live/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/plateau-guide.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9 on an Apple silicon Mac. Install Plateau’s <strong>plateau~.mxo</strong> external first. Choose a stereo drum loop with a clear snare.</p>
+
+<h2>Find the start of the reverb</h2>
+<ol>
+  <li>Drag <strong>Drum Bloom</strong> from <strong>Plateau M4L → Presets</strong> onto the drum track. Keep <strong>Output</strong> low.</li>
+  <li>Play the loop. Raise <strong>Wet</strong> until you can hear the room behind the snare.</li>
+  <li>Turn <strong>PreD</strong> down. Listen to how closely the reverb follows the strike.</li>
+</ol>
+
+<h2>Give the hit some space</h2>
+<ol>
+  <li>Raise <strong>PreD</strong> slowly. Stop when you hear the stick hit the drum clearly before the room fills in.</li>
+  <li>Shorten <strong>Decay</strong> until the reverb fades before the next snare. Bring Wet back down.</li>
+  <li>Save this version. Try <strong>Small Room</strong> on the same loop and compare at a similar volume.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Start</span><strong>Snare</strong></div><div><span>PreD</span><strong>Gap</strong></div><div><span>Decay</span><strong>Tail</strong></div></div>
+  <figcaption>PreD delays the start of the reverb. Decay controls how long it lasts.</figcaption>
+</figure>
+<aside><strong>Count the hits.</strong> You should hear a single strike with a room behind it. If you hear what sounds like a second drum, shorten PreD.</aside>
+
+<h2>Keep the better room</h2>
+<p>Save your Live Set with the preset and settings you prefer. Play the full kit once more to check the space between hits.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The controls move but the sound stays dry</h3>
+<p>Check that plateau~.mxo is in Documents → Max 9 → Packages → Plateau M4L → externals. Restart Live and Max after installing it.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a dry strike with a diffuse tail. Your browser generates these tones independently of Plateau · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="plateau-live">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/plateau-live/">Plateau · Max for Live guide →</a>
+  <a href="/guides/plateau-live/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/plateau-live/ambient-reverb-return/"><b>Use one reverb for two tracks&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

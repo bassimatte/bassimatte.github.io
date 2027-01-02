@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Procedural water for film with Maresono · Browser · bassimat</title>
-<meta name="description" content="Make a distant shoreline follow a scene change. Export the same duration of Onda Lunga and Tempesta."><link rel="canonical" href="https://bassimatte.github.io/guides/maresono/procedural-water-for-film/">
+<title>Time a wave to a scene change with Maresono · Browser · bassimat</title>
+<meta name="description" content="Let a wave break as the picture cuts from one shot to the next. Keep the dialogue clear through the change."><link rel="canonical" href="https://bassimatte.github.io/guides/maresono/procedural-water-for-film/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/maresono/procedural-water-for-film/"><meta property="og:type" content="website">
-<meta property="og:title" content="Procedural water for film with Maresono · Browser"><meta property="og:description" content="Make a distant shoreline follow a scene change. Export the same duration of Onda Lunga and Tempesta.">
+<meta property="og:title" content="Time a wave to a scene change with Maresono · Browser"><meta property="og:description" content="Let a wave break as the picture cuts from one shot to the next. Keep the dialogue clear through the change.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Procedural water for film with Maresono · Browser", "url": "https://bassimatte.github.io/guides/maresono/procedural-water-for-film/", "description": "Make a distant shoreline follow a scene change. Export the same duration of Onda Lunga and Tempesta.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Time a wave to a scene change with Maresono · Browser", "url": "https://bassimatte.github.io/guides/maresono/procedural-water-for-film/", "description": "Let a wave break as the picture cuts from one shot to the next. Keep the dialogue clear through the change.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/maresono/">Maresono · Browser</a></small><h1>Procedural water for film</h1><p class="lead">Make a distant shoreline follow a scene change.</p><nav><a class="button button-primary" href="/maresono/">Play online</a> <a href="/guides/maresono/faq/">FAQ</a> <a href="https://github.com/bassimatte/maresono#readme">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Choose Onda Lunga, press Play and bring intensity up slowly. Switch to Calma after a complete swell.</p><h2>In practice</h2><ol><li>Export the same duration of Onda Lunga and Tempesta.</li><li>Align a crest from Tempesta with the scene change.</li><li>Crossfade the two in an editor.</li></ol><aside><b>Listen for</b><br>Check that the foreground dialogue survives the transition, especially at the loudest crest.</aside><figure><figcaption>Onda Lunga · listen through a full swell</figcaption><audio controls preload="none" src="/public/audio/maresono-onda-lunga-sample.mp3"></audio></figure><p>Export a new 44.1 kHz, 16-bit stereo WAV from five minutes to two hours. Check free space first.</p><a href="/guides/maresono/">All Maresono · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/glorb/">GLORB · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/maresono/">Maresono · Browser</a> <span>· Exercise 3 of 3</span></small>
+<h1>Time a wave to a scene change</h1>
+<p class="lead">Let a wave break as the picture cuts from one shot to the next. Keep the dialogue clear through the change.</p>
+<nav aria-label="Maresono · Browser resources">
+  <a class="button button-primary" href="/maresono/">Play online</a>
+  <a href="/guides/maresono/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/maresono#readme">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open Maresono in a recent browser with sound enabled. Use a video editor with two audio tracks and a scene with a clear cut.</p>
+
+<h2>Find the wave</h2>
+<ol>
+  <li>Choose <strong>Onda Lunga</strong> and export a five-minute WAV. Do the same with <strong>Tempesta</strong>.</li>
+  <li>Bring both files into your editor. Listen to Tempesta and mark one strong crest with a clear rise before it.</li>
+  <li>Mark the frame where the picture changes.</li>
+</ol>
+
+<h2>Line up the crest</h2>
+<ol>
+  <li>Put Onda Lunga under the first shot. Place Tempesta on another track with the crest on the marker.</li>
+  <li>Start fading Tempesta in before the cut and fade Onda Lunga out over the same stretch.</li>
+  <li>Play a few seconds on either side of the cut with the dialogue on.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Before</span><strong>Swell</strong></div><div><span>Cut</span><strong>Crest</strong></div><div><span>After</span><strong>Storm</strong></div></div>
+  <figcaption>Line up the loudest part of the wave with the cut. Allow time for it to build.</figcaption>
+</figure>
+<aside><strong>Listen to the words.</strong> Can you hear the last word before the cut and the first one after it?</aside>
+
+<h2>Keep the timing</h2>
+<p>Save the project with both source WAVs. Keep the exact Tempesta file you used because a new export will put the crests in different places.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The wave seems late</h3>
+<p>Move Tempesta a little earlier. Use your ears to find the start of the crash if the tallest peak comes after it.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Onda Lunga · listen through a full swell</figcaption><audio controls preload="none" src="/public/audio/maresono-onda-lunga-sample.mp3"></audio></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/maresono/">Maresono · Browser guide →</a>
+  <a href="/guides/maresono/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/maresono/ocean-sounds-for-focus/"><b>Set a quiet background for reading&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/maresono/ocean-drum-synthesis/"><b>Compare two ocean drum sounds&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/glorb/">GLORB · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Procedural Foley with GLORB · Browser · bassimat</title>
-<meta name="description" content="Build a set of small impacts for animation. Choose Foley and Continuous."><link rel="canonical" href="https://bassimatte.github.io/guides/glorb/procedural-foley/">
+<title>Make three sounds for a repeated movement with GLORB · Browser · bassimat</title>
+<meta name="description" content="Give three footsteps slightly different sounds so they follow the way someone walks."><link rel="canonical" href="https://bassimatte.github.io/guides/glorb/procedural-foley/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/glorb/procedural-foley/"><meta property="og:type" content="website">
-<meta property="og:title" content="Procedural Foley with GLORB · Browser"><meta property="og:description" content="Build a set of small impacts for animation. Choose Foley and Continuous.">
+<meta property="og:title" content="Make three sounds for a repeated movement with GLORB · Browser"><meta property="og:description" content="Give three footsteps slightly different sounds so they follow the way someone walks.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Procedural Foley with GLORB · Browser", "url": "https://bassimatte.github.io/guides/glorb/procedural-foley/", "description": "Build a set of small impacts for animation. Choose Foley and Continuous.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Make three sounds for a repeated movement with GLORB · Browser", "url": "https://bassimatte.github.io/guides/glorb/procedural-foley/", "description": "Give three footsteps slightly different sounds so they follow the way someone walks.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/glorb/">GLORB · Browser</a></small><h1>Procedural Foley</h1><p class="lead">Build a set of small impacts for animation.</p><nav><a class="button button-primary" href="/glorb/">Play online</a> <a href="/glorb/faq/">FAQ</a> <a href="/glorb/getting-started/">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Choose Retro and Groove. Press Generate. Switch to Underwater and Continuous for an unmetered contrast.</p><h2>In practice</h2><ol><li>Choose Foley and Continuous.</li><li>Generate several takes, save the clearest and isolate three different attacks in an editor.</li><li>Leave a short lead-in on each.</li></ol><aside><b>Listen for</b><br>Alternate the three under repeated movements. Avoid a mechanical stamp by matching each attack to the weight of the gesture.</aside><figure><figcaption>Game sound example · compare the attacks</figcaption><audio controls preload="none" src="/glorb/examples/game-sound-generator.mp3"></audio></figure><p>Save the WAV when you hear a take you like. A new generation can change the performance.</p><a href="/guides/glorb/">All GLORB · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/maresono/">Maresono · Browser</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/glorb/">GLORB · Browser</a> <span>· Exercise 1 of 4</span></small>
+<h1>Make three sounds for a repeated movement</h1>
+<p class="lead">Give three footsteps slightly different sounds so they follow the way someone walks.</p>
+<nav aria-label="GLORB · Browser resources">
+  <a class="button button-primary" href="/glorb/">Play online</a>
+  <a href="/glorb/faq/">FAQ</a>
+  <a href="/glorb/getting-started/">Getting started</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open GLORB in a recent browser with sound enabled. Use an audio or video editor and a short sequence with three visible steps.</p>
+
+<h2>Find three hits</h2>
+<ol>
+  <li>Choose <strong>Foley</strong> and <strong>Continuous</strong>. Start at a low volume and press <strong>Generate</strong>.</li>
+  <li>Listen for separate hits with quiet space between them. When you find a take you like, press <strong>Save</strong> before you generate another one.</li>
+  <li>Open the WAV in your editor. Pick three hits that sound related but differ a little in weight.</li>
+</ol>
+
+<h2>Match the movement</h2>
+<ol>
+  <li>Cut out each hit with a little silence before it. Keep the end of each sound intact.</li>
+  <li>Put one clip under each step. Line up the first sharp sound with the foot touching the ground.</li>
+  <li>Try the heaviest hit on the step where the person puts down the most weight.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Step 1</span><strong>Light</strong></div><div><span>Step 2</span><strong>Firm</strong></div><div><span>Step 3</span><strong>Light</strong></div></div>
+  <figcaption>Line up the sound inside each clip with the footfall. The clip itself can start a little earlier.</figcaption>
+</figure>
+<aside><strong>Watch the feet.</strong> Play the same hit three times, then try the three different hits. Which version follows the movement better?</aside>
+
+<h2>Keep a small set</h2>
+<p>Save each hit as a separate WAV and name them by sound or weight so you can reuse them later.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Every step sounds late</h3>
+<p>Zoom in on the waveform. Move the first peak closer to the frame where the shoe lands, keeping the lead-in.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Game sound example · compare the attacks</figcaption><audio controls preload="none" src="/glorb/examples/game-sound-generator.mp3"></audio></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/glorb/">GLORB · Browser guide →</a>
+  <a href="/glorb/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/glorb/insect-sound-generator/"><b>Make insects sound near and far&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/glorb/weather-sound-design/"><b>Add thunder to a lightning flash&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/glorb/glitch-generator/"><b>Make a one-beat drum fill&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/maresono/">Maresono · Browser</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

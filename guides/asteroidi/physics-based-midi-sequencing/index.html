@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Physics based MIDI sequencing with Asteroidi 2.0 · Max for Live · bassimat</title>
-<meta name="description" content="Hear one planet alter the rhythm. Select Moonlit Keys and listen for four bars."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/physics-based-midi-sequencing/">
+<title>Change the rhythm with one planet with Asteroidi 2.0 · Max for Live · bassimat</title>
+<meta name="description" content="Move one planet into the path of a group of particles. Compare four bars of piano notes before and after the move."><link rel="canonical" href="https://bassimatte.github.io/guides/asteroidi/physics-based-midi-sequencing/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/asteroidi/physics-based-midi-sequencing/"><meta property="og:type" content="website">
-<meta property="og:title" content="Physics based MIDI sequencing with Asteroidi 2.0 · Max for Live"><meta property="og:description" content="Hear one planet alter the rhythm. Select Moonlit Keys and listen for four bars.">
+<meta property="og:title" content="Change the rhythm with one planet with Asteroidi 2.0 · Max for Live"><meta property="og:description" content="Move one planet into the path of a group of particles. Compare four bars of piano notes before and after the move.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Physics based MIDI sequencing with Asteroidi 2.0 · Max for Live", "url": "https://bassimatte.github.io/guides/asteroidi/physics-based-midi-sequencing/", "description": "Hear one planet alter the rhythm. Select Moonlit Keys and listen for four bars.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Change the rhythm with one planet with Asteroidi 2.0 · Max for Live", "url": "https://bassimatte.github.io/guides/asteroidi/physics-based-midi-sequencing/", "description": "Move one planet into the path of a group of particles. Compare four bars of piano notes before and after the move.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></small><h1>Physics based MIDI sequencing</h1><p class="lead">Hear one planet alter the rhythm.</p><nav><a class="button button-primary" href="/officina/asteroidi/">Get the device</a> <a href="/guides/asteroidi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Place Asteroidi before a piano. Choose Classic Sparse → Moonlit Keys. Start Live, then press Play in the device if needed.</p><h2>In practice</h2><ol><li>Select Moonlit Keys and listen for four bars.</li><li>Drag one planet toward a busy trajectory.</li><li>Record another four bars without changing Pitch or Spread.</li></ol><aside><b>Listen for</b><br>Compare the spacing of notes in the two clips. Keep the second take if the new accents work against your beat.</aside><figure><figcaption>Uneven note spacing played with a simple sine voice · synthesized in this browser as a listening exercise, not a recording of Asteroidi 2.0 · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="asteroidi">Play study</button><span role="status"></span></figure><p>Capture up to 16 bars as a Session clip. Export .mid when you need separate wall channels.</p><a href="/guides/asteroidi/">All Asteroidi 2.0 · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a> <span>· Exercise 1 of 2</span></small>
+<h1>Change the rhythm with one planet</h1>
+<p class="lead">Move one planet into the path of a group of particles. Compare four bars of piano notes before and after the move.</p>
+<nav aria-label="Asteroidi 2.0 · Max for Live resources">
+  <a class="button button-primary" href="/officina/asteroidi/">Get the device</a>
+  <a href="/guides/asteroidi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/asteroidi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. Use a MIDI track with a piano and leave two empty clip slots in Session View.</p>
+
+<h2>Record the first four bars</h2>
+<ol>
+  <li>Place <strong>Asteroidi 2.0.amxd</strong> before the piano. Choose <strong>Classic Sparse → Moonlit Keys</strong> and set <strong>MIDI Input</strong> to <strong>Ignore</strong>.</li>
+  <li>Start Live. If the button under the field says <strong>Play</strong>, click it. Watch where the particles travel most often.</li>
+  <li>Open <strong>Capture</strong>, wait at least four bars and click <strong>4 bars</strong>. Name the new clip Before.</li>
+</ol>
+
+<h2>Move a planet</h2>
+<ol>
+  <li>On <strong>Play</strong>, drag a planet towards a busy path. If there isn’t one, click an empty spot to add one.</li>
+  <li>Under <strong>Planets</strong>, try <strong>Force → Attract</strong>. Raise <strong>Gravity</strong> until the paths bend. Leave Pitch and Spread alone.</li>
+  <li>Let another four bars go by. Use <strong>Capture → 4 bars</strong> again and name the clip After.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Before</span><strong>4 bars</strong></div><div><span>After</span><strong>4 bars</strong></div></div>
+  <figcaption>Use the same tempo for both clips. Compare the spaces between the notes as well as the number of notes.</figcaption>
+</figure>
+<aside><strong>Tap a steady beat.</strong> Do the notes bunch up around a particular beat after the move? Open both clips to see where the gaps have changed.</aside>
+
+<h2>Play the clips on their own</h2>
+<p>Copy both clips to another MIDI track with a piano. Stop Asteroidi and launch one clip at a time. Save the Live Set with both versions.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The notes stop when I add the planet</h3>
+<p>Lower Gravity and move the planet away from the busiest path. Check that the particles can still reach the walls.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Uneven note spacing played with a simple sine voice. Your browser generates these tones independently of Asteroidi 2.0 · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="asteroidi">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live guide →</a>
+  <a href="/guides/asteroidi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/asteroidi/generative-melodies-in-ableton/"><b>Make a four-bar MIDI melody&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/anello/">Anello · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

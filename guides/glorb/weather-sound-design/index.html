@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Weather sound design with GLORB · Browser · bassimat</title>
-<meta name="description" content="Build a storm around one lightning cue. Generate Weather and save a take with a clear burst."><link rel="canonical" href="https://bassimatte.github.io/guides/glorb/weather-sound-design/">
+<title>Add thunder to a lightning flash with GLORB · Browser · bassimat</title>
+<meta name="description" content="Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot."><link rel="canonical" href="https://bassimatte.github.io/guides/glorb/weather-sound-design/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/glorb/weather-sound-design/"><meta property="og:type" content="website">
-<meta property="og:title" content="Weather sound design with GLORB · Browser"><meta property="og:description" content="Build a storm around one lightning cue. Generate Weather and save a take with a clear burst.">
+<meta property="og:title" content="Add thunder to a lightning flash with GLORB · Browser"><meta property="og:description" content="Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Weather sound design with GLORB · Browser", "url": "https://bassimatte.github.io/guides/glorb/weather-sound-design/", "description": "Build a storm around one lightning cue. Generate Weather and save a take with a clear burst.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Add thunder to a lightning flash with GLORB · Browser", "url": "https://bassimatte.github.io/guides/glorb/weather-sound-design/", "description": "Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/glorb/">GLORB · Browser</a></small><h1>Weather sound design</h1><p class="lead">Build a storm around one lightning cue.</p><nav><a class="button button-primary" href="/glorb/">Play online</a> <a href="/glorb/faq/">FAQ</a> <a href="/glorb/getting-started/">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Choose Retro and Groove. Press Generate. Switch to Underwater and Continuous for an unmetered contrast.</p><h2>In practice</h2><ol><li>Generate Weather and save a take with a clear burst.</li><li>Generate Nature separately for a quieter bed.</li><li>Place the burst after a visual flash in your editor.</li></ol><aside><b>Listen for</b><br>Listen through the transition with the picture hidden. The rain bed should stay continuous.</aside><figure><figcaption>Game sound example · compare the attacks</figcaption><audio controls preload="none" src="/glorb/examples/game-sound-generator.mp3"></audio></figure><p>Save the WAV when you hear a take you like. A new generation can change the performance.</p><a href="/guides/glorb/">All GLORB · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/maresono/">Maresono · Browser</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/glorb/">GLORB · Browser</a> <span>· Exercise 3 of 4</span></small>
+<h1>Add thunder to a lightning flash</h1>
+<p class="lead">Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot.</p>
+<nav aria-label="GLORB · Browser resources">
+  <a class="button button-primary" href="/glorb/">Play online</a>
+  <a href="/glorb/faq/">FAQ</a>
+  <a href="/glorb/getting-started/">Getting started</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open GLORB in a recent browser with sound enabled. You’ll need a video editor and a clip with a flash or a sudden change in light.</p>
+
+<h2>Make the storm sounds</h2>
+<ol>
+  <li>Choose <strong>Weather</strong> in <strong>Continuous</strong> mode. Press <strong>Generate</strong> and listen for a clear burst of thunder.</li>
+  <li>Press <strong>Save</strong> to keep that WAV. Mark the beginning of the burst in your editor.</li>
+  <li>Choose <strong>Nature</strong> and <strong>Rain</strong>. Generate a quieter take and save it separately.</li>
+</ol>
+
+<h2>Time the thunder</h2>
+<ol>
+  <li>Put the rain under the whole shot. Mark the first bright frame of the flash.</li>
+  <li>Place the thunder on a second track. Start the burst half a second after the flash.</li>
+  <li>Try a longer gap of two seconds. Watch the scene again and choose the distance that fits.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Picture</span><strong>Flash</strong></div><div><span>Wait</span><strong>0.5 s</strong></div><div><span>Sound</span><strong>Thunder</strong></div></div>
+  <figcaption>Start with half a second between flash and thunder. Leave the rain running through all three stages.</figcaption>
+</figure>
+<aside><strong>Close your eyes.</strong> Listen for any break in the rain when the thunder comes in. The background should carry on as the thunder fades.</aside>
+
+<h2>Save the scene</h2>
+<p>Keep the two original WAVs and save the edit with a marker at the flash. Export a short clip to check the timing.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The thunder feels disconnected</h3>
+<p>Shorten the gap and check for silence at the start of the Weather file. Align the burst itself with your chosen delay.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Game sound example · compare the attacks</figcaption><audio controls preload="none" src="/glorb/examples/game-sound-generator.mp3"></audio></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/glorb/">GLORB · Browser guide →</a>
+  <a href="/glorb/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/glorb/procedural-foley/"><b>Make three sounds for a repeated movement&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/glorb/insect-sound-generator/"><b>Make insects sound near and far&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/glorb/glitch-generator/"><b>Make a one-beat drum fill&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/maresono/">Maresono · Browser</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

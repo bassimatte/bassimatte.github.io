@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shimmer reverb with Plateau · VST3 · bassimat</title>
-<meta name="description" content="Add a pitched halo to a sparse chord. Begin with Prism / Fifth Light."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-vst3/shimmer-reverb/">
+<title>Add shimmer to a chord with Plateau · VST3 · bassimat</title>
+<meta name="description" content="Let a higher note appear as a chord fades. Check it against the next chord before you turn it up."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-vst3/shimmer-reverb/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/plateau-vst3/shimmer-reverb/"><meta property="og:type" content="website">
-<meta property="og:title" content="Shimmer reverb with Plateau · VST3"><meta property="og:description" content="Add a pitched halo to a sparse chord. Begin with Prism / Fifth Light.">
+<meta property="og:title" content="Add shimmer to a chord with Plateau · VST3"><meta property="og:description" content="Let a higher note appear as a chord fades. Check it against the next chord before you turn it up.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Shimmer reverb with Plateau · VST3", "url": "https://bassimatte.github.io/guides/plateau-vst3/shimmer-reverb/", "description": "Add a pitched halo to a sparse chord. Begin with Prism / Fifth Light.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Add shimmer to a chord with Plateau · VST3", "url": "https://bassimatte.github.io/guides/plateau-vst3/shimmer-reverb/", "description": "Let a higher note appear as a chord fades. Check it against the next chord before you turn it up.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/plateau-vst3/">Plateau · VST3</a></small><h1>Shimmer reverb</h1><p class="lead">Add a pitched halo to a sparse chord.</p><nav><a class="button button-primary" href="/officina/plateau-vst3/">Get the device</a> <a href="/guides/plateau-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Insert Plateau on a stereo track. Start with Chamber / Wood Room on percussion or Hall / Silk on keys. Play one note and wait for silence.</p><h2>In practice</h2><ol><li>Begin with Prism / Fifth Light.</li><li>Play a single interval before a full chord.</li><li>Raise the return gently and watch the high end of the decay graph.</li></ol><aside><b>Listen for</b><br>Listen against the next chord. If the upper notes clash, shorten the tail or lower the pitched return.</aside><figure><figcaption>Compare a short tone with a wash of reflections · synthesized in this browser as a listening exercise, not a recording of Plateau · VST3.</figcaption><button class="button button-primary" type="button" data-study="plateau-vst3">Play study</button><span role="status"></span></figure><p>Save the host session. Print a separate return with enough time for the tail to decay, especially when using Capture.</p><a href="/guides/plateau-vst3/">All Plateau · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-live/">Plateau for Live · Max for Live</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/plateau-vst3/">Plateau · VST3</a> <span>· Exercise 2 of 3</span></small>
+<h1>Add shimmer to a chord</h1>
+<p class="lead">Let a higher note appear as a chord fades. Check it against the next chord before you turn it up.</p>
+<nav aria-label="Plateau · VST3 resources">
+  <a class="button button-primary" href="/officina/plateau-vst3/">Download &amp; install</a>
+  <a href="/guides/plateau-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. Use a piano or synth with a short release so you can hear the reverb after you let go.</p>
+
+<h2>Start with two notes</h2>
+<ol>
+  <li>Add <strong>Plateau VST3</strong> after the instrument and choose <strong>Prism → Fifth Light</strong>. Start with <strong>Output</strong> low.</li>
+  <li>Play C and G together. Let go and listen to the sound above the original notes.</li>
+  <li>Open <strong>Shimmer</strong>. Compare the sound with the pitched reflections turned down and with them brought back in gradually.</li>
+</ol>
+
+<h2>Try a chord change</h2>
+<ol>
+  <li>Play C, E and G together. Wait two beats, then play F, A and C.</li>
+  <li>Watch the high end of the decay graph. Listen for any bright notes that linger into the second chord.</li>
+  <li>Shorten <strong>Decay</strong> until the new chord comes through clearly. Bring the shimmer level down a little if needed.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Chord 1</span><strong>C E G</strong></div><div><span>Chord 2</span><strong>F A C</strong></div></div>
+  <figcaption>Leave two beats between chords. Listen for the first chord’s shimmer underneath the second.</figcaption>
+</figure>
+<aside><strong>Listen as the chords change.</strong> You should hear the F in the second chord clearly as the higher notes fade.</aside>
+
+<h2>Keep a short progression</h2>
+<p>Save the project and export both chords together. Allow a few seconds at the end for the last high notes to fade.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>I can’t pick out the high sound</h3>
+<p>Try just one note. Raise Wet slowly and compare the same note with the shimmer level down and up.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a short tone with a wash of reflections. Your browser generates these tones independently of Plateau · VST3.</figcaption><button class="button button-primary" type="button" data-study="plateau-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/plateau-vst3/">Plateau · VST3 guide →</a>
+  <a href="/guides/plateau-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/plateau-vst3/plate-reverb-on-drums/"><b>Make the reverb end before the next hit&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/plateau-vst3/infinite-ambient-reverb/"><b>Hold the end of a chord&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-live/">Plateau · Max for Live</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

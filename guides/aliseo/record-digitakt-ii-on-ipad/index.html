@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Record Digitakt II on iPad with Aliseo · iPad · bassimat</title>
-<meta name="description" content="Capture a pattern with its first transient intact. Route USB OUT to MAIN."><link rel="canonical" href="https://bassimatte.github.io/guides/aliseo/record-digitakt-ii-on-ipad/">
+<title>Record a pattern on your iPad with Aliseo · iPad · bassimat</title>
+<meta name="description" content="Record a short Digitakt II pattern over USB. Catch the first hit and check the saved recording on the iPad."><link rel="canonical" href="https://bassimatte.github.io/guides/aliseo/record-digitakt-ii-on-ipad/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/aliseo/record-digitakt-ii-on-ipad/"><meta property="og:type" content="website">
-<meta property="og:title" content="Record Digitakt II on iPad with Aliseo · iPad"><meta property="og:description" content="Capture a pattern with its first transient intact. Route USB OUT to MAIN.">
+<meta property="og:title" content="Record a pattern on your iPad with Aliseo · iPad"><meta property="og:description" content="Record a short Digitakt II pattern over USB. Catch the first hit and check the saved recording on the iPad.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Record Digitakt II on iPad with Aliseo · iPad", "url": "https://bassimatte.github.io/guides/aliseo/record-digitakt-ii-on-ipad/", "description": "Capture a pattern with its first transient intact. Route USB OUT to MAIN.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Record a pattern on your iPad with Aliseo · iPad", "url": "https://bassimatte.github.io/guides/aliseo/record-digitakt-ii-on-ipad/", "description": "Record a short Digitakt II pattern over USB. Catch the first hit and check the saved recording on the iPad.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,51 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/aliseo/">Aliseo · iPad</a></small><h1>Record Digitakt II on iPad</h1><p class="lead">Capture a pattern with its first transient intact.</p><nav><a class="button button-primary" href="/aliseo/">View Aliseo</a> <a href="/guides/aliseo/faq/">FAQ</a> <a href="/aliseo/support/">Reference</a></nav><p>iPadOS 17 or later, a Digitakt II and a USB data connection for hardware functions.</p><h2>First connection</h2><p>Connect Digitakt II with a USB data cable. Choose USB Audio/MIDI under Settings → System → USB Config. Tap Refresh in Aliseo and preview one user sample.</p><h2>In practice</h2><ol><li>Route USB OUT to MAIN.</li><li>Choose a writable folder, open Capture Setup and watch a full pass.</li><li>Set the trigger and pre-roll, then record a short take.</li></ol><aside><b>Check the result</b><br>Play the saved take with monitoring off. Check for a clipped opening, a missing first hit or a doubled signal.</aside><p>Save to a writable folder and verify the resulting file before disconnecting. Keep an independent backup before testing a restore.</p><a href="/guides/aliseo/">All Aliseo · iPad exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/filigrana/">Filigrana · Browser</a><a href="/guides/maresono/">Maresono · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/aliseo/">Aliseo · iPad</a> <span>· Exercise 3 of 3</span></small>
+<h1>Record a pattern on your iPad</h1>
+<p class="lead">Record a short Digitakt II pattern over USB. Catch the first hit and check the saved recording on the iPad.</p>
+<nav aria-label="Aliseo · iPad resources">
+  <a class="button button-primary" href="/aliseo/">View Aliseo</a>
+  <a href="/guides/aliseo/faq/">FAQ</a>
+  <a href="/aliseo/support/">Support</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Aliseo on an iPad with iPadOS 17 or later, a Digitakt II and a USB data cable. Choose a pattern with a clear first beat and a writable folder for the recording.</p>
+
+<h2>Check the input</h2>
+<ol>
+  <li>Set <strong>Settings → System → USB Config</strong> to <strong>USB Audio/MIDI</strong> on the Digitakt II. Set <strong>Audio Routing → USB OUT</strong> to <strong>MAIN</strong>.</li>
+  <li>Connect the iPad and allow microphone access for Aliseo. Choose the folder for your take.</li>
+  <li>Open <strong>Capture Setup</strong>. Play the pattern once and watch the meters. Lower the source level if peaks clip.</li>
+</ol>
+
+<h2>Record a short take</h2>
+<ol>
+  <li>Stop the pattern. Set the signal trigger above the idle level but below the first hit. Enable a little pre-roll to keep the sound just before it.</li>
+  <li>Arm the recording in Aliseo, then start the Digitakt pattern.</li>
+  <li>Let it play twice. Stop the pattern, wait for the last sound to fade and stop recording.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Before</span><strong>Arm</strong></div><div><span>First hit</span><strong>Trigger</strong></div><div><span>End</span><strong>Fade</strong></div></div>
+  <figcaption>Pre-roll keeps a short piece of audio from before the trigger fires.</figcaption>
+</figure>
+<aside><strong>Listen to the saved file.</strong> Stop the Digitakt and switch off input monitoring first. Check that the first hit is complete and the last sound fades naturally.</aside>
+
+<h2>Keep the take</h2>
+<p>Name the file after the pattern and tempo. Play it from the saved folder before disconnecting the USB cable.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The meters don’t move</h3>
+<p>Check USB OUT is set to MAIN and confirm microphone access in iPad Settings. Try a direct USB data connection and reopen Capture Setup.</p>
+
+<nav aria-label="More help">
+  <a href="/guides/aliseo/">Aliseo · iPad guide →</a>
+  <a href="/guides/aliseo/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/aliseo/digitakt-ii-sample-transfer/"><b>Send one edited sample back to Digitakt II&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/aliseo/digitakt-ii-project-backup/"><b>Back up a project with its samples&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/filigrana/">Filigrana · Browser</a><a href="/guides/maresono/">Maresono · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

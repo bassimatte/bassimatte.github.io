@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diffusing echoes in Live with Emberfield for Live · Max for Live · bassimat</title>
-<meta name="description" content="Turn a pitched repeat into a soft cloud. Use one short bell strike with a gap after it."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-live/diffusing-echoes-in-live/">
+<title>Soften the echo of a bell with Emberfield · Max for Live · bassimat</title>
+<meta name="description" content="Make the first echo sound like the bell and let the later echoes blur together. Use the display to follow each repeat."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-live/diffusing-echoes-in-live/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/emberfield-live/diffusing-echoes-in-live/"><meta property="og:type" content="website">
-<meta property="og:title" content="Diffusing echoes in Live with Emberfield for Live · Max for Live"><meta property="og:description" content="Turn a pitched repeat into a soft cloud. Use one short bell strike with a gap after it.">
+<meta property="og:title" content="Soften the echo of a bell with Emberfield · Max for Live"><meta property="og:description" content="Make the first echo sound like the bell and let the later echoes blur together. Use the display to follow each repeat.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Diffusing echoes in Live with Emberfield for Live · Max for Live", "url": "https://bassimatte.github.io/guides/emberfield-live/diffusing-echoes-in-live/", "description": "Turn a pitched repeat into a soft cloud. Use one short bell strike with a gap after it.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Soften the echo of a bell with Emberfield · Max for Live", "url": "https://bassimatte.github.io/guides/emberfield-live/diffusing-echoes-in-live/", "description": "Make the first echo sound like the bell and let the later echoes blur together. Use the display to follow each repeat.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></small><h1>Diffusing echoes in Live</h1><p class="lead">Turn a pitched repeat into a soft cloud.</p><nav><a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#emberfield">Get the device</a> <a href="/guides/emberfield-live/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Copy the Emberfield folder to Max for Live in the User Library. Load the device on an audio track and play a single piano note.</p><h2>In practice</h2><ol><li>Use one short bell strike with a gap after it.</li><li>Start with low Diffusion.</li><li>Raise it gradually while leaving Feedback constant and watch the heat map.</li></ol><aside><b>Listen for</b><br>Compare the narrow first repeat with the final smear. Reduce Feedback if the next strike arrives too soon.</aside><figure><figcaption>Listen to upper and lower echoes separating · synthesized in this browser as a listening exercise, not a recording of Emberfield for Live · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="emberfield-live">Play study</button><span role="status"></span></figure><p>Save the Live Set or record the return to a separate audio track. Keep the device folder together so presets find it.</p><a href="/guides/emberfield-live/">All Emberfield for Live · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/emberfield-vst3/">Emberfield · VST3</a><a href="/guides/plateau-live/">Plateau for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/emberfield-live/">Emberfield · Max for Live</a> <span>· Exercise 1 of 2</span></small>
+<h1>Soften the echo of a bell</h1>
+<p class="lead">Make the first echo sound like the bell and let the later echoes blur together. Use the display to follow each repeat.</p>
+<nav aria-label="Emberfield · Max for Live resources">
+  <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#emberfield">View on GitHub</a>
+  <a href="/guides/emberfield-live/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. On a Mac, use a short bell recording with a few seconds of silence after it.</p>
+
+<h2>Hear the bell clearly</h2>
+<ol>
+  <li>Drag <strong>Emberfield</strong> onto the bell’s audio track. Start with <strong>Factory</strong> and leave <strong>Freeze</strong> off.</li>
+  <li>Set <strong>Diffusion</strong> low and adjust <strong>Dry / Wet</strong> until you can hear the first echo clearly.</li>
+  <li>Play one strike. Set <strong>Feedback</strong> so you can hear a few repeats before they fade away.</li>
+</ol>
+
+<h2>Soften the later repeats</h2>
+<ol>
+  <li>Raise <strong>Diffusion</strong> a little and play the same strike again. Leave Feedback where it is.</li>
+  <li>Watch the display. New sounds enter from the right, with higher frequencies near the top.</li>
+  <li>Raise Diffusion once more. Compare the first echo with the last one you can still hear.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Strike</span><strong>Bell</strong></div><div><span>Echo 1</span><strong>Clear</strong></div><div><span>Later</span><strong>Soft</strong></div></div>
+  <figcaption>Diffusion spreads sound into nearby frequencies as the echoes repeat.</figcaption>
+</figure>
+<aside><strong>Listen for the bell’s pitch.</strong> Can you still sing it back after the first echo? The later repeats should gradually lose their sharp edges.</aside>
+
+<h2>Keep the softer take</h2>
+<p>Save the Live Set. Record a few seconds after the last strike on an audio track so you keep the full fade.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The next bell gets buried</h3>
+<p>Reduce Feedback until the repeats fade in time. Keep Diffusion where you liked it and check the whole phrase again.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Listen to upper and lower echoes separating. Your browser generates these tones independently of Emberfield · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="emberfield-live">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/emberfield-live/">Emberfield · Max for Live guide →</a>
+  <a href="/guides/emberfield-live/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/emberfield-live/stereo-delay-movement/"><b>Move an echo between the speakers&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/emberfield-vst3/">Emberfield · VST3</a><a href="/guides/plateau-live/">Plateau · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

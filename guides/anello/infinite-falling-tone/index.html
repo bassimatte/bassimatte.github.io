@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Infinite falling tone with Anello · Max for Live · bassimat</title>
-<meta name="description" content="Build a descent that does not hit the floor. Start with Redshift."><link rel="canonical" href="https://bassimatte.github.io/guides/anello/infinite-falling-tone/">
+<title>Make a tone fall slowly with Anello · Max for Live · bassimat</title>
+<meta name="description" content="Slow down Redshift and record a falling tone. Fade it under a steady drone without pulling the listener away from the low note."><link rel="canonical" href="https://bassimatte.github.io/guides/anello/infinite-falling-tone/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/anello/infinite-falling-tone/"><meta property="og:type" content="website">
-<meta property="og:title" content="Infinite falling tone with Anello · Max for Live"><meta property="og:description" content="Build a descent that does not hit the floor. Start with Redshift.">
+<meta property="og:title" content="Make a tone fall slowly with Anello · Max for Live"><meta property="og:description" content="Slow down Redshift and record a falling tone. Fade it under a steady drone without pulling the listener away from the low note.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Infinite falling tone with Anello · Max for Live", "url": "https://bassimatte.github.io/guides/anello/infinite-falling-tone/", "description": "Build a descent that does not hit the floor. Start with Redshift.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Make a tone fall slowly with Anello · Max for Live", "url": "https://bassimatte.github.io/guides/anello/infinite-falling-tone/", "description": "Slow down Redshift and record a falling tone. Fade it under a steady drone without pulling the listener away from the low note.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,58 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/anello/">Anello · Max for Live</a></small><h1>Infinite falling tone</h1><p class="lead">Build a descent that does not hit the floor.</p><nav><a class="button button-primary" href="/officina/anello/">Get the device</a> <a href="/guides/anello/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Load Open Circle on a MIDI track and hold one note. Switch to Slow Aperture to hear a free-running drone.</p><h2>In practice</h2><ol><li>Start with Redshift.</li><li>Reduce the magnitude of the negative Rate and record eight bars.</li><li>Fade the recording beneath a stationary drone.</li></ol><aside><b>Listen for</b><br>If an individual octave suddenly stands out, compare a wider Span and a gentler Color setting.</aside><figure><figcaption>Follow a rising stack of octave-spaced tones · synthesized in this browser as a listening exercise, not a recording of Anello · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="anello">Play study</button><span role="status"></span></figure><p>Save the Live Set and record the output to audio to keep a particular sweep.</p><a href="/guides/anello/">All Anello · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/anello/">Anello · Max for Live</a> <span>· Exercise 2 of 2</span></small>
+<h1>Make a tone fall slowly</h1>
+<p class="lead">Slow down Redshift and record a falling tone. Fade it under a steady drone without pulling the listener away from the low note.</p>
+<nav aria-label="Anello · Max for Live resources">
+  <a class="button button-primary" href="/officina/anello/">Get the device</a>
+  <a href="/guides/anello/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. Use a second track with a steady drone and an empty audio track for recording.</p>
+
+<h2>Slow the fall</h2>
+<ol>
+  <li>Turn down the volume on a MIDI track and load Anello’s <strong>Redshift</strong> preset. It plays on its own in <strong>Drone</strong> mode.</li>
+  <li>Raise the volume carefully. Listen to the original speed for a few seconds.</li>
+  <li>Move <strong>Rate</strong> towards zero. Try <strong>−1</strong> semitone per second, then <strong>−0.5</strong>. Keep the value negative.</li>
+</ol>
+
+<h2>Record eight bars</h2>
+<ol>
+  <li>On the empty audio track, choose the Anello track under <strong>Audio From</strong>. Set monitoring to <strong>Off</strong> and arm the track.</li>
+  <li>Record eight bars in Arrangement View. Stop recording and mute the original Anello track.</li>
+  <li>Play the recording with your steady drone. Fade the falling sound in over four bars, then back out over the next four.</li>
+</ol>
+<figure class="bar-diagram">
+  <div aria-hidden="true">
+    <div class="bar-ruler"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+    <div class="bar-row"><span>Fade in</span><span>Fade out</span></div><div class="bar-row"><span>Steady drone</span></div>
+  </div>
+  <figcaption>The falling tone is loudest near bar 5. Keep the other drone at a constant level.</figcaption>
+</figure>
+<aside><strong>Follow the steady note.</strong> You should still hear it when the falling sound is loudest. Lower the recorded clip if it takes over.</aside>
+
+<h2>Keep the eight bars</h2>
+<p>Save the Live Set with the recording. Keep the Anello track muted so you can try another speed later.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>One octave jumps out</h3>
+<p>Widen Span a little and move Color closer to the centre. Listen to a new pass before recording again.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Follow a rising stack of octave-spaced tones. Your browser generates these tones independently of Anello · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="anello">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/anello/">Anello · Max for Live guide →</a>
+  <a href="/guides/anello/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/anello/shepard-tone-generator/"><b>Compare a rising tone with a steady note&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

@@ -101,7 +101,17 @@ def main_guide(k,d,faq,example,cards,rights):
 <nav aria-label="Other instruments">{related}</nav>
 """
 
-def bar_diagram(diagram):
+def exercise_diagram(diagram):
+    if 'columns' in diagram:
+        columns=''.join(
+            f'<div><span>{esc(label)}</span><strong>{esc(value)}</strong></div>'
+            for label,value in diagram['columns']
+        )
+        return f"""<figure class="bar-diagram">
+  <div class="exercise-comparison">{columns}</div>
+  <figcaption>{esc(diagram['caption'])}</figcaption>
+</figure>"""
+
     ticks=''.join(f'<span>{n}</span>' for n in range(1,10))
     upper=''
     if 'first' in diagram:
@@ -122,10 +132,19 @@ def guided_exercise(k,d,faq,entry,example):
     position=list(labels).index(slug)+1
     title=labels[slug]
     template=(root/'scripts'/'exercises'/k/(slug+'.html')).read_text()
-    content=template.format(diagram=bar_diagram(entry['diagram']))
+    content=template.format(diagram=exercise_diagram(entry['diagram']), requirements=esc(d['requirements']))
+    assert 'class="bar-diagram"' in content and '<aside>' in content and '<ol>' in content,slug
     others=''.join(f'<a href="{path}{key}/"><b>{esc(name)}&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a>'
                    for key,name in labels.items() if key!=slug)
     related=''.join(link(guide(j),guide_label(j),button=i==0) for i,j in enumerate(d['related']))
+    listening=''
+    if example:
+        summary='Listen to an example' if d.get('audio') else 'Optional listening exercise'
+        listening=f"""<details>
+  <summary>{summary}</summary>
+  {example}
+</details>
+"""
     lesson=f"""<small>{link(path,product)} <span>· Exercise {position} of {len(labels)}</span></small>
 <h1>{esc(title)}</h1>
 <p class="lead">{esc(entry['lead'])}</p>
@@ -134,11 +153,7 @@ def guided_exercise(k,d,faq,entry,example):
 </nav>
 
 {content}
-<details>
-  <summary>Optional listening exercise</summary>
-  {example}
-</details>
-<nav aria-label="More help">
+{listening}<nav aria-label="More help">
   {link(path,product+' guide →')}
   {link(faq,'Frequently asked questions →')}
 </nav>
@@ -192,11 +207,6 @@ for k,d in data.items():
     assert len(d['lessons'])>=2 and len(d['related'])>=2
     action=link(d['url'],{'Browser':'Play online','iPad':'View Aliseo'}.get(d['format'],'Get the device'),button=True)
     top='<small>'+link(path,product)+'</small>'
-    resources=action+' '+link(faq,'FAQ')
-    if d['manual']:
-        resources+=' '+link(d['manual'],'Reference')
-    resources='<nav>'+resources+'</nav>'
-    start='<h2>'+('First connection' if utility else 'First sound')+'</h2><p>'+esc(d['start'])+'</p>'
     rights='<h2>Usage and credits</h2><p>'+esc(d['license'])+'</p>'+link(d['rights'],'Privacy' if utility else 'License or credits')
     related=''.join(link(guide(j),label(j),button=i==0) for i,j in enumerate(d['related']))
     more='<h2>Try next</h2><nav>'+related+'</nav>'
@@ -207,28 +217,16 @@ for k,d in data.items():
             example+=link('https://freesound.org/people/bassimat/sounds/'+('855297' if k=='campana' else '860122')+'/','Listen on Freesound')
         example+='</figure>'
     elif not utility:
-        if isinstance(d['lessons'][0],dict):
-            caption=f'{d["illustration"]}. Your browser generates these tones independently of {guide_label(k)}.'
-        else:
-            caption=f'{d["illustration"]} · synthesized in this browser as a listening exercise, not a recording of {product}.'
+        caption=f'{d["illustration"]}. Your browser generates these tones independently of {guide_label(k)}.'
         example=f'<figure><figcaption>{esc(caption)}</figcaption><button class="button button-primary" type="button" data-study="{k}">Play study</button><span role="status"></span></figure>'
     custom=d['overview']
-    if isinstance(d['lessons'][0],dict):
-        assert [e['slug'] for e in d['lessons']]==list(custom['exerciseLabels']),k
+    assert [e['slug'] for e in d['lessons']]==list(custom['exerciseLabels']),k
     cards=''
     for entry in d['lessons']:
-        slug=entry['slug'] if isinstance(entry,dict) else re.sub('[^a-z0-9]+','-',entry[0].lower()).strip('-')
+        slug=entry['slug']
         href=path+slug+'/'
         cards+=f'<a href="{href}"><b>{esc(custom["exerciseLabels"][slug])} ↗</b></a>'
-        if isinstance(entry,dict):
-            guided_exercise(k,d,faq,entry,example)
-            continue
-        title,goal,steps,test=entry
-        steps=re.split(r'(?<=\.) (?=[A-Z])',steps)
-        assert len(steps)>=2
-        method='<ol>'+''.join('<li>'+esc(step)+'</li>' for step in steps)+'</ol>'
-        lesson=top+f'<h1>{esc(title)}</h1><p class="lead">{esc(goal)}</p>'+resources+'<p>'+esc(d['requirements'])+'</p>'+start+'<h2>In practice</h2>'+method+'<aside><b>'+('Check the result' if utility else 'Listen for')+'</b><br>'+esc(test)+'</aside>'+example+'<p>'+esc(d['save'])+'</p>'+link(path,'All '+product+' exercises')+more
-        page(href,title+' with '+product,goal+' '+steps[0],lesson)
+        guided_exercise(k,d,faq,entry,example)
     if d['further']:
         cards+=''.join(link('/'+k+'/'+slug+'/',slug.replace('-',' ').capitalize()+' ↗') for slug in d['further'])
     if d.get('support'):

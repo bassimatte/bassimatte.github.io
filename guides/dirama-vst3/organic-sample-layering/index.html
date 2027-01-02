@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Organic sample layering with Dirama · VST3 · bassimat</title>
-<meta name="description" content="Make a kalimba sound larger without doubling the attack. Open Radura."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/organic-sample-layering/">
+<title>Balance the sounds in Radura with Dirama · VST3 · bassimat</title>
+<meta name="description" content="Start with the kalimba in Radura. Add the two wooden sounds one at a time, then bring back the stream."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/organic-sample-layering/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/dirama-vst3/organic-sample-layering/"><meta property="og:type" content="website">
-<meta property="og:title" content="Organic sample layering with Dirama · VST3"><meta property="og:description" content="Make a kalimba sound larger without doubling the attack. Open Radura.">
+<meta property="og:title" content="Balance the sounds in Radura with Dirama · VST3"><meta property="og:description" content="Start with the kalimba in Radura. Add the two wooden sounds one at a time, then bring back the stream.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Organic sample layering with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/organic-sample-layering/", "description": "Make a kalimba sound larger without doubling the attack. Open Radura.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Balance the sounds in Radura with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/organic-sample-layering/", "description": "Start with the kalimba in Radura. Add the two wooden sounds one at a time, then bring back the stream.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a></small><h1>Organic sample layering</h1><p class="lead">Make a kalimba sound larger without doubling the attack.</p><nav><a class="button button-primary" href="/officina/dirama-vst3/">Get the device</a> <a href="/guides/dirama-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Load Radura from the Signature presets. Play isolated notes and listen for the kalimba, wooden attacks and forest stream.</p><h2>In practice</h2><ol><li>Open Radura.</li><li>Compare the wooden layers one at a time with the kalimba.</li><li>Lower the most prominent transient and restore the stream last.</li></ol><aside><b>Listen for</b><br>Try a quiet three-note chord. Each strike should stay distinct even as the stream joins the texture.</aside><figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains · synthesized in this browser as a listening exercise, not a recording of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure><p>Save your host session, archive any recordings you imported and bounce a reference pass before moving the project.</p><a href="/guides/dirama-vst3/">All Dirama · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a> <span>· Exercise 1 of 3</span></small>
+<h1>Balance the sounds in Radura</h1>
+<p class="lead">Start with the kalimba in Radura. Add the two wooden sounds one at a time, then bring back the stream.</p>
+<nav aria-label="Dirama · VST3 resources">
+  <a class="button button-primary" href="/officina/dirama-vst3/">Download &amp; install</a>
+  <a href="/guides/dirama-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. You can play the notes on Dirama’s own keyboard.</p>
+
+<h2>Hear the kalimba alone</h2>
+<ol>
+  <li>Load <strong>Dirama VST3</strong> on an instrument track. Choose <strong>Presets → Radura</strong> and select <strong>MIDI</strong>.</li>
+  <li>Click <strong>M</strong> beside slots B, C and D. Leave <strong>A · Kalimba Pluck</strong> playing.</li>
+  <li>Play the same key a few times. Listen for the short click at the start of the note.</li>
+</ol>
+
+<h2>Bring the other sounds back</h2>
+<ol>
+  <li>Unmute <strong>B · Wood Knocks</strong>. Play the note again, then mute B and try <strong>C · Wood Tap</strong> instead.</li>
+  <li>Unmute both wooden sounds. Open <strong>Edit → Map</strong> and lower the gain of whichever one covers the kalimba.</li>
+  <li>Unmute <strong>D · Forest Stream</strong>. Start with its gain low and bring it up until you hear water between notes.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>A</span><strong>Pluck</strong></div><div><span>B + C</span><strong>Wood</strong></div><div><span>D</span><strong>Water</strong></div></div>
+  <figcaption>Keep A playing throughout. Compare B and C separately before adding D.</figcaption>
+</figure>
+<aside><strong>Play a quiet three-note chord.</strong> Listen for the start of each note. The stream should still be there as the wooden sounds fade.</aside>
+
+<h2>Keep your mix</h2>
+<p>Save the DAW project under a new name. Export a short chord as audio so you can compare it with the original Radura preset.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>A layer stays silent</h3>
+<p>Check the M button beside that slot, then look in Edit → Map. Try a key inside the slot’s range before raising its gain.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains. Your browser generates these tones independently of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/dirama-vst3/">Dirama · VST3 guide →</a>
+  <a href="/guides/dirama-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/dirama-vst3/experimental-sample-synthesis/"><b>Play the same sample two ways&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/dirama-vst3/acoustic-textures/"><b>Play a melody over a field recording&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

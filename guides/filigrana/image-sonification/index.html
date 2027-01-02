@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Image sonification with Filigrana · Browser · bassimat</title>
-<meta name="description" content="Compare two visual scores with the same sound. Make two copies of a drawing."><link rel="canonical" href="https://bassimatte.github.io/guides/filigrana/image-sonification/">
+<title>Hear what a zigzag changes with Filigrana · Browser · bassimat</title>
+<meta name="description" content="Put a few sharp turns in the middle of a smooth line. Compare what you hear just as a voice reaches them."><link rel="canonical" href="https://bassimatte.github.io/guides/filigrana/image-sonification/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/filigrana/image-sonification/"><meta property="og:type" content="website">
-<meta property="og:title" content="Image sonification with Filigrana · Browser"><meta property="og:description" content="Compare two visual scores with the same sound. Make two copies of a drawing.">
+<meta property="og:title" content="Hear what a zigzag changes with Filigrana · Browser"><meta property="og:description" content="Put a few sharp turns in the middle of a smooth line. Compare what you hear just as a voice reaches them.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Image sonification with Filigrana · Browser", "url": "https://bassimatte.github.io/guides/filigrana/image-sonification/", "description": "Compare two visual scores with the same sound. Make two copies of a drawing.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Hear what a zigzag changes with Filigrana · Browser", "url": "https://bassimatte.github.io/guides/filigrana/image-sonification/", "description": "Put a few sharp turns in the middle of a smooth line. Compare what you hear just as a voice reaches them.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/filigrana/">Filigrana · Browser</a></small><h1>Image sonification</h1><p class="lead">Compare two visual scores with the same sound.</p><nav><a class="button button-primary" href="/filigrana/">Play online</a> <a href="/guides/filigrana/faq/">FAQ</a> <a href="/filigrana/documentation.html">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Select Floating and a starter drawing. Press Listen. Move the starting point of one voice and replay the opening.</p><h2>In practice</h2><ol><li>Make two copies of a drawing.</li><li>Add a tight zigzag to one.</li><li>Keep the sound preset and starting region consistent and render each version.</li></ol><aside><b>Listen for</b><br>Note when the traveller reaches the altered line. This is a musical interpretation of paths, not a calibrated measurement of pixel values.</aside><figure><figcaption>Calm Trio · follow one voice at a time</figcaption><audio controls preload="none" src="/public/audio/filigrana-sample.mp3"></audio></figure><p>Save the composition for editing. Render WAV or MP3 for audio, or use Video for an MP4 with sound.</p><a href="/guides/filigrana/">All Filigrana · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/filigrana/">Filigrana · Browser</a> <span>· Exercise 2 of 3</span></small>
+<h1>Hear what a zigzag changes</h1>
+<p class="lead">Put a few sharp turns in the middle of a smooth line. Compare what you hear just as a voice reaches them.</p>
+<nav aria-label="Filigrana · Browser resources">
+  <a class="button button-primary" href="/filigrana/">Play online</a>
+  <a href="/guides/filigrana/faq/">FAQ</a>
+  <a href="/filigrana/documentation.html">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open Filigrana in a recent browser with sound enabled. Make two copies of a drawing with one long, smooth line.</p>
+
+<h2>Change one part of the drawing</h2>
+<ol>
+  <li>Leave the first copy alone. On the second, replace a short section near the middle with a connected zigzag.</li>
+  <li>Choose <strong>Upload drawing</strong> and open the smooth version. Select <strong>Sound → Floating</strong>.</li>
+  <li>Put a voice near the start of the line. In <strong>Settings</strong>, note the <strong>Journey seed</strong> so you can use it again.</li>
+</ol>
+
+<h2>Compare the same stretch</h2>
+<ol>
+  <li>Press <strong>Listen</strong> and watch the dot pass the middle. Count the notes you hear there.</li>
+  <li>Save the first composition. Upload the zigzag version and use the same preset, seed and starting area.</li>
+  <li>Press <strong>Restart</strong>. Listen from just before the first corner until the dot reaches the smooth line again.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Drawing A</span><strong>Smooth</strong></div><div><span>Drawing B</span><strong>Zigzag</strong></div></div>
+  <figcaption>The start and end stay the same. Compare only the stretch you changed.</figcaption>
+</figure>
+<aside><strong>Follow one dot.</strong> Listen for a change in pitch or spacing around the corners. The voice may choose a different route if your lines cross.</aside>
+
+<h2>Play the two versions back</h2>
+<p>For each composition, choose <strong>Settings → Render as → Audio · WAV</strong> and the same render length. Press <strong>Render</strong> and compare the two files.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The corners sound the same</h3>
+<p>Open Path preview. If the zigzag looks like one thick mark, space the corners farther apart and upload the new drawing.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Calm Trio · follow one voice at a time</figcaption><audio controls preload="none" src="/public/audio/filigrana-sample.mp3"></audio></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/filigrana/">Filigrana · Browser guide →</a>
+  <a href="/guides/filigrana/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/filigrana/turn-drawings-into-music/"><b>Play a line you drew&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/filigrana/generative-music-in-the-classroom/"><b>Compare two shapes in class&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/genesi/">Genesi · Max for Live</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Experimental echoes with Emberfield · VST3 · bassimat</title>
-<meta name="description" content="Freeze a gap between notes. Play bells through Prism Rain and stop the input."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-vst3/experimental-echoes/">
+<title>Hold the echo of a bell with Emberfield · VST3 · bassimat</title>
+<meta name="description" content="Catch the sound of a bell as its echoes overlap. Try freezing it twice, once close to the strike and once a beat later."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-vst3/experimental-echoes/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/emberfield-vst3/experimental-echoes/"><meta property="og:type" content="website">
-<meta property="og:title" content="Experimental echoes with Emberfield · VST3"><meta property="og:description" content="Freeze a gap between notes. Play bells through Prism Rain and stop the input.">
+<meta property="og:title" content="Hold the echo of a bell with Emberfield · VST3"><meta property="og:description" content="Catch the sound of a bell as its echoes overlap. Try freezing it twice, once close to the strike and once a beat later.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Experimental echoes with Emberfield · VST3", "url": "https://bassimatte.github.io/guides/emberfield-vst3/experimental-echoes/", "description": "Freeze a gap between notes. Play bells through Prism Rain and stop the input.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Hold the echo of a bell with Emberfield · VST3", "url": "https://bassimatte.github.io/guides/emberfield-vst3/experimental-echoes/", "description": "Catch the sound of a bell as its echoes overlap. Try freezing it twice, once close to the strike and once a beat later.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></small><h1>Experimental echoes</h1><p class="lead">Freeze a gap between notes.</p><nav><a class="button button-primary" href="/officina/emberfield-vst3/">Get the device</a> <a href="/guides/emberfield-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Insert Emberfield after a piano or guitar. Load Copper Trails, play one short chord and leave a full bar of silence.</p><h2>In practice</h2><ol><li>Play bells through Prism Rain and stop the input.</li><li>Press Freeze as the first repeats cross.</li><li>Record the wet signal and release Freeze before the next phrase.</li></ol><aside><b>Listen for</b><br>Compare a capture just after the strike with one a beat later. Choose the one that leaves more space for the next note.</aside><figure><figcaption>Listen for high echoes arriving before the bass · synthesized in this browser as a listening exercise, not a recording of Emberfield · VST3.</figcaption><button class="button button-primary" type="button" data-study="emberfield-vst3">Play study</button><span role="status"></span></figure><p>Save a user preset for the curves and bounce a wet return if you need to preserve an exact frozen moment.</p><a href="/guides/emberfield-vst3/">All Emberfield · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/emberfield-vst3/">Emberfield · VST3</a> <span>· Exercise 3 of 3</span></small>
+<h1>Hold the echo of a bell</h1>
+<p class="lead">Catch the sound of a bell as its echoes overlap. Try freezing it twice, once close to the strike and once a beat later.</p>
+<nav aria-label="Emberfield · VST3 resources">
+  <a class="button button-primary" href="/officina/emberfield-vst3/">Download &amp; install</a>
+  <a href="/guides/emberfield-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. Use a bell recording and a spare stereo audio track for recording the effect.</p>
+
+<h2>Prepare a single strike</h2>
+<ol>
+  <li>Place <strong>Emberfield VST3</strong> on the bell track. Choose <strong>Prism Rain</strong> and leave <strong>Freeze</strong> off.</li>
+  <li>Play one strike followed by several beats of silence. Let the DAW keep playing.</li>
+  <li>Route the processed output to the spare audio track and arm it. Turn <strong>Dry / Wet</strong> fully up to record only the echoes.</li>
+</ol>
+
+<h2>Record two moments</h2>
+<ol>
+  <li>Start recording. Press <strong>Freeze</strong> when the first echoes overlap. Let the sound run for two bars.</li>
+  <li>Release Freeze and click <strong>Clear</strong>. Return to the same bell strike.</li>
+  <li>Record again, this time waiting one extra beat before pressing Freeze. Release it after two bars.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Take A</span><strong>Early</strong></div><div><span>Take B</span><strong>Later</strong></div></div>
+  <figcaption>Keep both takes the same length. Change only the point where you press Freeze.</figcaption>
+</figure>
+<aside><strong>Play the next bell over each take.</strong> Which one leaves more room for the new strike? Compare them at the same volume.</aside>
+
+<h2>Keep the held sound</h2>
+<p>Name the recordings Early and Late. Save the DAW project with the audio. A user preset reloads with Freeze off.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Freeze catches silence</h3>
+<p>Check that the bell reaches the effect and that Wet Spectrum shows a signal. Freeze earlier while the echoes are still audible.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Listen for high echoes arriving before the bass. Your browser generates these tones independently of Emberfield · VST3.</figcaption><button class="button button-primary" type="button" data-study="emberfield-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/emberfield-vst3/">Emberfield · VST3 guide →</a>
+  <a href="/guides/emberfield-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/emberfield-vst3/spectral-delay-for-piano/"><b>Make the high notes echo first&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/emberfield-vst3/frequency-dependent-delay/"><b>Make part of a drum hit repeat longer&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-vst3/">Plateau · VST3</a><a href="/guides/emberfield-live/">Emberfield · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

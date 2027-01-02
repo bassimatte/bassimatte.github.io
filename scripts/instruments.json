@@ -14,36 +14,103 @@
     ],
     "rights": "https://github.com/bassimatte/mantice/blob/main/AUDIO-CREDITS.md",
     "lessons": [
-      [
-        "Ambient drone generator",
-        "Build one continuous note around Amber Horizon.",
-        "Mute all but one pitched layer. Bring a second layer in very quietly. Compare the sound with and without that layer over a long breath.",
-        "If you hear two separate melodies, reduce the moving layer until the sustained note feels stable."
-      ],
-      [
-        "Meditation drone",
-        "Make a bed with no obvious downbeat.",
-        "Start with a slow patch. Reduce rhythmic modulation and delay. Let the sound run for a minute and mark the moments that draw attention.",
-        "Tame the single brightest event first. A lower master level alone leaves the contrast in place."
-      ],
-      [
-        "Cinematic drone",
-        "Score a cut without adding a percussion hit.",
-        "Choose a low drone. Record a bright second layer on a separate pass. Fade it in before a picture cut and remove it exactly on the cut in your editor.",
-        "Watch once with your eyes on the picture. The change should register even when the bass stays constant."
-      ],
-      [
-        "Evolving ambient textures",
-        "Morph between two related timbres.",
-        "Save two variations of one patch with different brightness. Use a slow preset journey. Compare the middle of the transition with its endpoints.",
-        "If the middle loses weight, keep a pitched layer similar in both patches."
-      ],
-      [
-        "Dark ambient generator",
-        "Introduce tension with a quiet rough edge.",
-        "Start from a low, simple layer. Add a little FM and reduce the high end. Print a short passage and compare on small speakers.",
-        "Retain enough upper harmonics to hear the note without relying on deep bass."
-      ]
+      {
+        "slug": "ambient-drone-generator",
+        "lead": "Start with the low note in Amber Horizon. Bring in one higher sound, then take it away again.",
+        "diagram": {
+          "columns": [
+            [
+              "First",
+              "Low only"
+            ],
+            [
+              "Then",
+              "Both"
+            ],
+            [
+              "Last",
+              "Low only"
+            ]
+          ],
+          "caption": "Keep F1 Foundation playing while Distant Halo comes in and out."
+        }
+      },
+      {
+        "slug": "meditation-drone",
+        "lead": "Make a drone you can leave playing for a minute without a sudden bright sound pulling your attention away.",
+        "diagram": {
+          "columns": [
+            [
+              "Minute 1",
+              "Listen"
+            ],
+            [
+              "Adjust",
+              "One layer"
+            ],
+            [
+              "Minute 2",
+              "Check"
+            ]
+          ],
+          "caption": "Keep the main volume the same for both minutes."
+        }
+      },
+      {
+        "slug": "cinematic-drone",
+        "lead": "Let a bright sound build just before the picture changes. Cut it off as the next shot begins and keep the bass playing.",
+        "diagram": {
+          "columns": [
+            [
+              "Before",
+              "Fade in"
+            ],
+            [
+              "After",
+              "Off"
+            ]
+          ],
+          "caption": "The bright layer ends at the cut. The low layer continues under both shots."
+        }
+      },
+      {
+        "slug": "evolving-ambient-textures",
+        "lead": "Take a minute to move from one drone to another. Listen for the moment when you can hear both sounds together.",
+        "diagram": {
+          "columns": [
+            [
+              "Start",
+              "Soft"
+            ],
+            [
+              "Middle",
+              "Both"
+            ],
+            [
+              "End",
+              "Bright"
+            ]
+          ],
+          "caption": "At 1 minute the transition starts. At 1 minute 30 seconds you’re halfway through it."
+        }
+      },
+      {
+        "slug": "dark-ambient-generator",
+        "lead": "Add just enough edge to a bass note to hear it on a small speaker.",
+        "diagram": {
+          "columns": [
+            [
+              "Less FM",
+              "Round"
+            ],
+            [
+              "More FM",
+              "Rough"
+            ]
+          ],
+          "caption": "Compare the same note at two FM settings. Match the volume before you decide."
+        }
+      }
     ],
     "answers": [
       [
@@ -105,24 +172,61 @@
     ],
     "rights": "https://github.com/bassimatte/campana/blob/master/LICENSE",
     "lessons": [
-      [
-        "Meditation bells",
-        "Leave a moment of near silence after each bowl.",
-        "Select Tempio. Lower density and listen for the point where a strike disappears. Shorten the ambience if the next strike arrives before that point.",
-        "Count the silent gaps in a 30-second export. Increase spacing until at least one feels deliberate."
-      ],
-      [
-        "Temple bell soundscape",
-        "Place a distant response behind a bronze strike.",
-        "Choose a bronze texture. Keep the attack clear and add delay in Space. Reduce the delayed sound until it feels farther away than the source.",
-        "Compare with delay bypassed. The apparent distance should change without hiding the original pitch."
-      ],
-      [
-        "Generative bell ensemble",
-        "Arrange a duet from two separate performances.",
-        "Set a key and scale, lock a seed and render a sparse pass. Choose Cristallo and a different seed for a second pass. Offset the second file in your editor.",
-        "If too many strikes coincide, move one recording by half the average gap."
-      ]
+      {
+        "slug": "meditation-bells",
+        "lead": "Give each bowl time to ring out. Listen for a short patch of silence before the next strike.",
+        "diagram": {
+          "columns": [
+            [
+              "Strike",
+              "Ring"
+            ],
+            [
+              "Tail",
+              "Fade"
+            ],
+            [
+              "Gap",
+              "Quiet"
+            ]
+          ],
+          "caption": "Wait for the sound to disappear before counting a gap."
+        }
+      },
+      {
+        "slug": "temple-bell-soundscape",
+        "lead": "Use a quiet echo to make a bronze bell sound farther away. Keep the first strike clear.",
+        "diagram": {
+          "columns": [
+            [
+              "First",
+              "Clear"
+            ],
+            [
+              "300 ms",
+              "Quiet"
+            ]
+          ],
+          "caption": "The echo comes about a third of a second after the bell and should be much quieter."
+        }
+      },
+      {
+        "slug": "generative-bell-ensemble",
+        "lead": "Record two different bells and arrange them so one seems to answer the other.",
+        "diagram": {
+          "columns": [
+            [
+              "First",
+              "Tempio"
+            ],
+            [
+              "Reply",
+              "Cristallo"
+            ]
+          ],
+          "caption": "If Tempio strikes every four seconds, try starting the reply two seconds later."
+        }
+      }
     ],
     "answers": [
       [
@@ -186,24 +290,61 @@
     ],
     "rights": "https://github.com/bassimatte/maresono/blob/master/MODEL-RIGHTS.md",
     "lessons": [
-      [
-        "Ocean sounds for focus",
-        "Set a steady background for reading.",
-        "Start with Calma at a low level. Read a paragraph while a wave passes. Reduce intensity if a crest repeatedly interrupts your attention.",
-        "Compare a quiet passage with a crest at the same playback volume before exporting."
-      ],
-      [
-        "Ocean drum synthesis",
-        "Hear the difference between texture and rhythm.",
-        "Alternate Calma and Profondo at matched loudness. Listen first to the grain at the edge of each swell, then to the space between swells.",
-        "Change intensity within one world. Notice which part of the sound still identifies that world."
-      ],
-      [
-        "Procedural water for film",
-        "Make a distant shoreline follow a scene change.",
-        "Export the same duration of Onda Lunga and Tempesta. Align a crest from Tempesta with the scene change. Crossfade the two in an editor.",
-        "Check that the foreground dialogue survives the transition, especially at the loudest crest."
-      ]
+      {
+        "slug": "ocean-sounds-for-focus",
+        "lead": "Find a wave sound you can leave on while you read. Use the same paragraph each time so you can tell what distracts you.",
+        "diagram": {
+          "columns": [
+            [
+              "Lull",
+              "Audible"
+            ],
+            [
+              "Crest",
+              "Gentle"
+            ]
+          ],
+          "caption": "Judge the setting at the loudest part of a wave as well as the quietest."
+        }
+      },
+      {
+        "slug": "ocean-drum-synthesis",
+        "lead": "Compare the small ripples in Calma with the deeper swell in Profondo. Try to recognise each one from the start of a wave.",
+        "diagram": {
+          "columns": [
+            [
+              "Calma",
+              "Ripples"
+            ],
+            [
+              "Profondo",
+              "Rumble"
+            ]
+          ],
+          "caption": "Compare the start of each wave first, then the sound left behind as it fades."
+        }
+      },
+      {
+        "slug": "procedural-water-for-film",
+        "lead": "Let a wave break as the picture cuts from one shot to the next. Keep the dialogue clear through the change.",
+        "diagram": {
+          "columns": [
+            [
+              "Before",
+              "Swell"
+            ],
+            [
+              "Cut",
+              "Crest"
+            ],
+            [
+              "After",
+              "Storm"
+            ]
+          ],
+          "caption": "Line up the loudest part of the wave with the cut. Allow time for it to build."
+        }
+      }
     ],
     "answers": [
       [
@@ -270,24 +411,61 @@
     ],
     "rights": "/filigrana/licenses.html",
     "lessons": [
-      [
-        "Turn drawings into music",
-        "Hear the contour of one continuous line.",
-        "Draw a broad arch on white paper, photograph it straight on and upload it. Choose Floating. Start one traveller near the left end and listen across the curve.",
-        "Reverse the starting end and compare the opening phrase. Keep tuning unchanged for the comparison."
-      ],
-      [
-        "Image sonification",
-        "Compare two visual scores with the same sound.",
-        "Make two copies of a drawing. Add a tight zigzag to one. Keep the sound preset and starting region consistent and render each version.",
-        "Note when the traveller reaches the altered line. This is a musical interpretation of paths, not a calibrated measurement of pixel values."
-      ],
-      [
-        "Generative music in the classroom",
-        "Let students predict a sound before hearing it.",
-        "Draw a circle and a staircase. Ask the group to predict which will repeat a gesture sooner. Play the two drawings with the same settings and watch the travellers.",
-        "Have one student change only a starting point. Ask the others what stayed recognizable."
-      ]
+      {
+        "slug": "turn-drawings-into-music",
+        "lead": "Draw a single arch and follow one voice along it. Then start the voice from the other end.",
+        "diagram": {
+          "columns": [
+            [
+              "Take A",
+              "Left end"
+            ],
+            [
+              "Take B",
+              "Right end"
+            ]
+          ],
+          "caption": "Start the same voice on opposite sides of the arch. Keep the drawing and sound settings the same."
+        }
+      },
+      {
+        "slug": "image-sonification",
+        "lead": "Put a few sharp turns in the middle of a smooth line. Compare what you hear just as a voice reaches them.",
+        "diagram": {
+          "columns": [
+            [
+              "Drawing A",
+              "Smooth"
+            ],
+            [
+              "Drawing B",
+              "Zigzag"
+            ]
+          ],
+          "caption": "The start and end stay the same. Compare only the stretch you changed."
+        }
+      },
+      {
+        "slug": "generative-music-in-the-classroom",
+        "lead": "Ask the class which shape will repeat a musical phrase sooner, a circle or a staircase. Play both and see what everyone hears.",
+        "diagram": {
+          "columns": [
+            [
+              "First",
+              "Circle"
+            ],
+            [
+              "Next",
+              "Stairs"
+            ],
+            [
+              "Again",
+              "New start"
+            ]
+          ],
+          "caption": "Change the shape on the second run. Change only the starting point on the third."
+        }
+      }
     ],
     "answers": [
       [
@@ -351,30 +529,90 @@
     ],
     "rights": "/glorb/licensing/",
     "lessons": [
-      [
-        "Procedural Foley",
-        "Build a set of small impacts for animation.",
-        "Choose Foley and Continuous. Generate several takes, save the clearest and isolate three different attacks in an editor. Leave a short lead-in on each.",
-        "Alternate the three under repeated movements. Avoid a mechanical stamp by matching each attack to the weight of the gesture."
-      ],
-      [
-        "Insect sound generator",
-        "Create a dusk chorus in two distances.",
-        "Generate Insects in Continuous mode twice. Keep one recording close and lower the other. Offset their starts so the calls do not line up.",
-        "Mute the quiet recording. Bring it back until you notice depth without hearing a second foreground chorus."
-      ],
-      [
-        "Weather sound design",
-        "Build a storm around one lightning cue.",
-        "Generate Weather and save a take with a clear burst. Generate Nature separately for a quieter bed. Place the burst after a visual flash in your editor.",
-        "Listen through the transition with the picture hidden. The rain bed should stay continuous."
-      ],
-      [
-        "Glitch generator",
-        "Turn digital stutters into a short drum fill.",
-        "Choose Glitch and Groove. Match the project tempo, generate a take and save the WAV. Cut the last beat into a short fill before a downbeat.",
-        "Leave the first beat of the next bar clean. Compare against an unbroken loop."
-      ]
+      {
+        "slug": "procedural-foley",
+        "lead": "Give three footsteps slightly different sounds so they follow the way someone walks.",
+        "diagram": {
+          "columns": [
+            [
+              "Step 1",
+              "Light"
+            ],
+            [
+              "Step 2",
+              "Firm"
+            ],
+            [
+              "Step 3",
+              "Light"
+            ]
+          ],
+          "caption": "Line up the sound inside each clip with the footfall. The clip itself can start a little earlier."
+        }
+      },
+      {
+        "slug": "insect-sound-generator",
+        "lead": "Make one group of insects sound close and another sound farther away. Use two different recordings and adjust their levels.",
+        "diagram": {
+          "columns": [
+            [
+              "Near",
+              "Clear calls"
+            ],
+            [
+              "Far",
+              "Quiet calls"
+            ]
+          ],
+          "caption": "Keep the louder calls easy to follow. Let the second recording fill the gaps."
+        }
+      },
+      {
+        "slug": "weather-sound-design",
+        "lead": "Place a clap of thunder just after a flash. Keep a quieter rain sound running underneath the whole shot.",
+        "diagram": {
+          "columns": [
+            [
+              "Picture",
+              "Flash"
+            ],
+            [
+              "Wait",
+              "0.5 s"
+            ],
+            [
+              "Sound",
+              "Thunder"
+            ]
+          ],
+          "caption": "Start with half a second between flash and thunder. Leave the rain running through all three stages."
+        }
+      },
+      {
+        "slug": "glitch-generator",
+        "lead": "Replace the last beat of a drum loop with a short burst of glitch. Leave the first hit of the next bar clear.",
+        "diagram": {
+          "columns": [
+            [
+              "1",
+              "Drums"
+            ],
+            [
+              "2",
+              "Drums"
+            ],
+            [
+              "3",
+              "Drums"
+            ],
+            [
+              "4",
+              "Fill"
+            ]
+          ],
+          "caption": "Only beat 4 changes. The next bar starts with the original drum loop."
+        }
+      }
     ],
     "answers": [],
     "url": "/glorb/",
@@ -525,24 +763,61 @@
     ],
     "rights": "/public/officina/dirama-license-v1.1.txt",
     "lessons": [
-      [
-        "Organic sample layering",
-        "Make a kalimba sound larger without doubling the attack.",
-        "Open Radura. Compare the wooden layers one at a time with the kalimba. Lower the most prominent transient and restore the stream last.",
-        "Try a quiet three-note chord. Each strike should stay distinct even as the stream joins the texture."
-      ],
-      [
-        "Experimental sample synthesis",
-        "Use one recording as both source and response.",
-        "Put a short recording you own in two mapped slots and choose Layer. Make the first One Shot and the second Independent with Granular. Start the second slot low.",
-        "Raise the granular slot between notes. Stop when the tail becomes audible without softening the first attack."
-      ],
-      [
-        "Acoustic textures",
-        "Turn a field recording into a playable backdrop.",
-        "Load a steady recording into one slot. Choose Independent and try Macro Windows. Add a short pitched sound in a second slot and trim its silence.",
-        "Hold a chord. Reduce the backdrop if the noise grows disproportionately as more notes are held."
-      ]
+      {
+        "slug": "organic-sample-layering",
+        "lead": "Start with the kalimba in Radura. Add the two wooden sounds one at a time, then bring back the stream.",
+        "diagram": {
+          "columns": [
+            [
+              "A",
+              "Pluck"
+            ],
+            [
+              "B + C",
+              "Wood"
+            ],
+            [
+              "D",
+              "Water"
+            ]
+          ],
+          "caption": "Keep A playing throughout. Compare B and C separately before adding D."
+        }
+      },
+      {
+        "slug": "experimental-sample-synthesis",
+        "lead": "Use one recording for both the sharp start of a note and the soft sound that follows it.",
+        "diagram": {
+          "columns": [
+            [
+              "Slot A",
+              "One Shot"
+            ],
+            [
+              "Slot B",
+              "Granular"
+            ]
+          ],
+          "caption": "Both slots use the same file. A plays the original hit while B plays small pieces of it."
+        }
+      },
+      {
+        "slug": "acoustic-textures",
+        "lead": "Play a short tune with a field recording underneath. Use a chord to check how loud the background gets when you hold more keys.",
+        "diagram": {
+          "columns": [
+            [
+              "Slot A",
+              "Wind"
+            ],
+            [
+              "Slot B",
+              "Melody"
+            ]
+          ],
+          "caption": "Both slots respond to the keyboard. Check the balance with one key and with several keys held."
+        }
+      }
     ],
     "answers": [
       [
@@ -600,24 +875,65 @@
     ],
     "rights": "/public/officina/emberfield-license.txt",
     "lessons": [
-      [
-        "Spectral delay for piano",
-        "Split the attack from the body of a chord.",
-        "Play a clipped piano chord through Copper Trails. Draw a shorter time for the high bands than the bass. Reduce feedback so you can hear the first answer.",
-        "Reverse the slope. The second version should put the weight of the chord ahead of its sparkle."
-      ],
-      [
-        "Frequency dependent delay",
-        "Give a rimshot a long midrange shadow.",
-        "Start with Dub Lantern on a sparse beat. Lower feedback at both extremes while leaving a narrow middle region higher. Watch the spectrogram after the last hit.",
-        "The middle band should outlast the low thump and high click. Reduce feedback if the next bar gets crowded."
-      ],
-      [
-        "Experimental echoes",
-        "Freeze a gap between notes.",
-        "Play bells through Prism Rain and stop the input. Press Freeze as the first repeats cross. Record the wet signal and release Freeze before the next phrase.",
-        "Compare a capture just after the strike with one a beat later. Choose the one that leaves more space for the next note."
-      ]
+      {
+        "slug": "spectral-delay-for-piano",
+        "lead": "Play a piano chord and make its top notes come back first. Reverse the curve to hear the bass lead instead.",
+        "diagram": {
+          "columns": [
+            [
+              "Bass",
+              "Later"
+            ],
+            [
+              "Middle",
+              "Between"
+            ],
+            [
+              "Treble",
+              "First"
+            ]
+          ],
+          "caption": "For the first take, give the bass a longer delay and the treble a shorter one."
+        }
+      },
+      {
+        "slug": "frequency-dependent-delay",
+        "lead": "Let the body of a drum hit repeat after the low thump and the high click have faded.",
+        "diagram": {
+          "columns": [
+            [
+              "Lows",
+              "Short"
+            ],
+            [
+              "Mids",
+              "Long"
+            ],
+            [
+              "Highs",
+              "Short"
+            ]
+          ],
+          "caption": "A small rise in the middle of the Feedback curve gives that band more repeats."
+        }
+      },
+      {
+        "slug": "experimental-echoes",
+        "lead": "Catch the sound of a bell as its echoes overlap. Try freezing it twice, once close to the strike and once a beat later.",
+        "diagram": {
+          "columns": [
+            [
+              "Take A",
+              "Early"
+            ],
+            [
+              "Take B",
+              "Later"
+            ]
+          ],
+          "caption": "Keep both takes the same length. Change only the point where you press Freeze."
+        }
+      }
     ],
     "answers": [
       [
@@ -675,24 +991,61 @@
     ],
     "rights": "/public/officina/Plateau-1.3.0-source.zip",
     "lessons": [
-      [
-        "Plate reverb on drums",
-        "Find a tail that ends before the next backbeat.",
-        "Load Wood Room on a snare. Increase Wet to hear the room, then shorten decay until the space clears before the next hit. Restore a quieter mix.",
-        "Bypass every other bar at matched loudness. The snare should gain depth without losing its edge."
-      ],
-      [
-        "Shimmer reverb",
-        "Add a pitched halo to a sparse chord.",
-        "Begin with Prism / Fifth Light. Play a single interval before a full chord. Raise the return gently and watch the high end of the decay graph.",
-        "Listen against the next chord. If the upper notes clash, shorten the tail or lower the pitched return."
-      ],
-      [
-        "Infinite ambient reverb",
-        "Turn the end of a pad into a sustained layer.",
-        "Choose Cloud / Slow Tide. Play a chord, wait for the attack to fade and turn on Capture. Compare Hold with Evolve on separate passes.",
-        "Record a few bars before releasing Capture. Listen for an obvious repeating seam and try a later capture point if necessary."
-      ]
+      {
+        "slug": "plate-reverb-on-drums",
+        "lead": "Give the snare a little space, then shorten the reverb until you can hear a gap before the next hit.",
+        "diagram": {
+          "columns": [
+            [
+              "Hit 1",
+              "Snare"
+            ],
+            [
+              "Tail",
+              "Fade"
+            ],
+            [
+              "Before 2",
+              "Gap"
+            ]
+          ],
+          "caption": "Let the room fade before the next snare. Shorten Decay to make the gap longer."
+        }
+      },
+      {
+        "slug": "shimmer-reverb",
+        "lead": "Let a higher note appear as a chord fades. Check it against the next chord before you turn it up.",
+        "diagram": {
+          "columns": [
+            [
+              "Chord 1",
+              "C E G"
+            ],
+            [
+              "Chord 2",
+              "F A C"
+            ]
+          ],
+          "caption": "Leave two beats between chords. Listen for the first chord’s shimmer underneath the second."
+        }
+      },
+      {
+        "slug": "infinite-ambient-reverb",
+        "lead": "Keep a chord ringing after you release the keys. Compare a steady held sound with one that changes as it plays.",
+        "diagram": {
+          "columns": [
+            [
+              "Hold",
+              "Repeats"
+            ],
+            [
+              "Evolve",
+              "Changes"
+            ]
+          ],
+          "caption": "Hold repeats a short section of the tail. Evolve changes its tone over time."
+        }
+      }
     ],
     "answers": [
       [
@@ -750,18 +1103,40 @@
     ],
     "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
     "lessons": [
-      [
-        "Physics based MIDI sequencing",
-        "Hear one planet alter the rhythm.",
-        "Select Moonlit Keys and listen for four bars. Drag one planet toward a busy trajectory. Record another four bars without changing Pitch or Spread.",
-        "Compare the spacing of notes in the two clips. Keep the second take if the new accents work against your beat."
-      ],
-      [
-        "Generative melodies in Ableton",
-        "Make a short playable answer to a chord.",
-        "Choose C minor pentatonic and a narrow Spread. Set different pitches on opposing walls. Capture four bars and move them to a piano track.",
-        "Mute Asteroidi before playback. Delete the final note of one phrase to leave room for a reply."
-      ]
+      {
+        "slug": "physics-based-midi-sequencing",
+        "lead": "Move one planet into the path of a group of particles. Compare four bars of piano notes before and after the move.",
+        "diagram": {
+          "columns": [
+            [
+              "Before",
+              "4 bars"
+            ],
+            [
+              "After",
+              "4 bars"
+            ]
+          ],
+          "caption": "Use the same tempo for both clips. Compare the spaces between the notes as well as the number of notes."
+        }
+      },
+      {
+        "slug": "generative-melodies-in-ableton",
+        "lead": "Turn a few wall hits into a four-bar piano part you can edit in Live. Let one wall answer the other an octave lower.",
+        "diagram": {
+          "columns": [
+            [
+              "Left wall",
+              "−12 st"
+            ],
+            [
+              "Right wall",
+              "0 st"
+            ]
+          ],
+          "caption": "A hit on the left plays an octave below its usual pitch. A hit on the right keeps its pitch."
+        }
+      }
     ],
     "answers": [
       [
@@ -818,18 +1193,56 @@
     ],
     "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
     "lessons": [
-      [
-        "Cellular automata music",
-        "Separate the rate of evolution from the beat.",
-        "Load Blinker. Leave Voice A on quarter notes and slow Evolve Every. Change only the generation interval and watch the grid between notes.",
-        "Count how many notes pass before the grid changes. Listen for repeated pitches as the interval lengthens."
-      ],
-      [
-        "Algorithmic MIDI generation",
-        "Make a four-step phrase with a hole in it.",
-        "Open Voice A. Set Rate to 1/8 and Loop Length to 4. Shift-click step three and keep the grid moving. Add Voice B at a slower rate.",
-        "Solo A again. The third step should stay silent even when the pitches around it change."
-      ]
+      {
+        "slug": "cellular-automata-music",
+        "lead": "Keep the synth playing quarter notes while the grid changes at half the speed. Count the notes between changes.",
+        "diagram": {
+          "columns": [
+            [
+              "Beat 1",
+              "Turn"
+            ],
+            [
+              "Beat 2",
+              "Stay"
+            ],
+            [
+              "Beat 3",
+              "Turn"
+            ],
+            [
+              "Beat 4",
+              "Stay"
+            ]
+          ],
+          "caption": "With Evolve Every at 1/2, each grid position lasts for two quarter notes."
+        }
+      },
+      {
+        "slug": "algorithmic-midi-generation",
+        "lead": "Make Genesi play two notes, leave a gap and play one more. The pitches can change while the gap stays in place.",
+        "diagram": {
+          "columns": [
+            [
+              "1",
+              "Note"
+            ],
+            [
+              "2",
+              "Note"
+            ],
+            [
+              "3",
+              "Rest"
+            ],
+            [
+              "4",
+              "Note"
+            ]
+          ],
+          "caption": "At 1/8, the four steps take two beats. The pattern repeats twice in a bar of 4/4."
+        }
+      }
     ],
     "answers": [
       [
@@ -886,18 +1299,26 @@
     ],
     "rights": "https://github.com/bassimatte/officina-m4l/blob/main/Anello/LICENSE",
     "lessons": [
-      [
-        "Shepard tone generator",
-        "Compare continuous ascent with a fixed reference.",
-        "Play Open Circle over a quiet held note from a second instrument. Set Rate to zero, then choose a low positive rate and widen Span.",
-        "Listen for the same pitch relationships returning while the sweep still appears to rise."
-      ],
-      [
-        "Infinite falling tone",
-        "Build a descent that does not hit the floor.",
-        "Start with Redshift. Reduce the magnitude of the negative Rate and record eight bars. Fade the recording beneath a stationary drone.",
-        "If an individual octave suddenly stands out, compare a wider Span and a gentler Color setting."
-      ]
+      {
+        "slug": "shepard-tone-generator",
+        "lead": "Hold one pitch steady and let another rise past it. See if you can hear the two sounds come back into tune.",
+        "diagram": {
+          "drone": "Steady C3",
+          "first": "Rate 0",
+          "second": "Rate +1",
+          "caption": "The lower track holds C3 throughout. Anello begins to rise halfway through the clip."
+        }
+      },
+      {
+        "slug": "infinite-falling-tone",
+        "lead": "Slow down Redshift and record a falling tone. Fade it under a steady drone without pulling the listener away from the low note.",
+        "diagram": {
+          "drone": "Steady drone",
+          "first": "Fade in",
+          "second": "Fade out",
+          "caption": "The falling tone is loudest near bar 5. Keep the other drone at a constant level."
+        }
+      }
     ],
     "answers": [
       [
@@ -954,24 +1375,69 @@
     ],
     "rights": "/aliseo/privacy/",
     "lessons": [
-      [
-        "Digitakt II sample transfer",
-        "Test the connection with one short sound.",
-        "Choose a user sample that you own. Save a local copy, trim it on the iPad and give the edit a distinct filename. Send it to a new destination.",
-        "Refresh the listing and audition the new file on Digitakt II. Check both ends of the sample before moving a larger batch."
-      ],
-      [
-        "Digitakt II project backup",
-        "Check that a project can travel with its sounds.",
-        "Choose a small test project with a recognizable user sample. Back it up with its referenced samples and make a second copy of the package. Check the contents before considering a restore.",
-        "Keep the original intact. Only test recovery to an unused destination after confirming it will not overwrite a working project."
-      ],
-      [
-        "Record Digitakt II on iPad",
-        "Capture a pattern with its first transient intact.",
-        "Route USB OUT to MAIN. Choose a writable folder, open Capture Setup and watch a full pass. Set the trigger and pre-roll, then record a short take.",
-        "Play the saved take with monitoring off. Check for a clipped opening, a missing first hit or a doubled signal."
-      ]
+      {
+        "slug": "digitakt-ii-sample-transfer",
+        "lead": "Trim one user sample on your iPad and send the shorter version back under a new name. Keep the original where it is.",
+        "diagram": {
+          "columns": [
+            [
+              "Digitakt",
+              "Source"
+            ],
+            [
+              "iPad",
+              "Trim"
+            ],
+            [
+              "Digitakt",
+              "New file"
+            ]
+          ],
+          "caption": "Only the copy on the iPad gets trimmed. The edited sample returns to a different folder."
+        }
+      },
+      {
+        "slug": "digitakt-ii-project-backup",
+        "lead": "Save a small Digitakt II project together with the samples it uses. Check the backup before you rely on it.",
+        "diagram": {
+          "columns": [
+            [
+              "Project",
+              "Patterns"
+            ],
+            [
+              "Sounds",
+              "Samples"
+            ],
+            [
+              "Saved",
+              "Backup"
+            ]
+          ],
+          "caption": "The backup covers the project and the samples it uses. Save unrelated recordings separately."
+        }
+      },
+      {
+        "slug": "record-digitakt-ii-on-ipad",
+        "lead": "Record a short Digitakt II pattern over USB. Catch the first hit and check the saved recording on the iPad.",
+        "diagram": {
+          "columns": [
+            [
+              "Before",
+              "Arm"
+            ],
+            [
+              "First hit",
+              "Trigger"
+            ],
+            [
+              "End",
+              "Fade"
+            ]
+          ],
+          "caption": "Pre-roll keeps a short piece of audio from before the trigger fires."
+        }
+      }
     ],
     "answers": [
       [
@@ -1028,18 +1494,44 @@
     ],
     "rights": "https://github.com/bassimatte/officina-m4l/tree/main/Plateau",
     "lessons": [
-      [
-        "Drum reverb in Live",
-        "Let the snare attack arrive before the room.",
-        "Load Drum Bloom on a stereo loop. Increase PreD slowly, then shorten Decay until the next hit has space. Compare with Small Room.",
-        "Listen for one attack followed by a bloom. If it feels like a second drum hit, shorten PreD."
-      ],
-      [
-        "Ambient reverb return",
-        "Send two tracks into one shared space.",
-        "Load Ambient Wash on a return and set Dry to zero. Send a little piano, then a smaller amount of percussion. Darken Tank High gradually.",
-        "Mute both sends and listen to the remaining tail. Shorten it if it covers the next phrase."
-      ]
+      {
+        "slug": "drum-reverb-in-live",
+        "lead": "Give the snare a clear start before the reverb comes in. Use the gap between hits to decide how long the room should ring.",
+        "diagram": {
+          "columns": [
+            [
+              "Start",
+              "Snare"
+            ],
+            [
+              "PreD",
+              "Gap"
+            ],
+            [
+              "Decay",
+              "Tail"
+            ]
+          ],
+          "caption": "PreD delays the start of the reverb. Decay controls how long it lasts."
+        }
+      },
+      {
+        "slug": "ambient-reverb-return",
+        "lead": "Use one return track for piano and percussion. Give the piano a longer wash of sound while the drums stay clear.",
+        "diagram": {
+          "columns": [
+            [
+              "Piano",
+              "More send"
+            ],
+            [
+              "Drums",
+              "Less send"
+            ]
+          ],
+          "caption": "Both sends feed the same Room return. Only the reverb comes back from that track."
+        }
+      }
     ],
     "answers": [
       [
@@ -1096,18 +1588,48 @@
     ],
     "rights": "https://github.com/bassimatte/officina-m4l/blob/main/LICENSE-BASSIMAT.md",
     "lessons": [
-      [
-        "Diffusing echoes in Live",
-        "Turn a pitched repeat into a soft cloud.",
-        "Use one short bell strike with a gap after it. Start with low Diffusion. Raise it gradually while leaving Feedback constant and watch the heat map.",
-        "Compare the narrow first repeat with the final smear. Reduce Feedback if the next strike arrives too soon."
-      ],
-      [
-        "Stereo delay movement",
-        "Pass a quiet echo between the speakers.",
-        "Place the device after a centred pluck. Increase Crossfeed a little at a time and let each phrase finish before changing it. Compare in mono.",
-        "Keep the setting where the repeat moves without making the original attack difficult to locate."
-      ]
+      {
+        "slug": "diffusing-echoes-in-live",
+        "lead": "Make the first echo sound like the bell and let the later echoes blur together. Use the display to follow each repeat.",
+        "diagram": {
+          "columns": [
+            [
+              "Strike",
+              "Bell"
+            ],
+            [
+              "Echo 1",
+              "Clear"
+            ],
+            [
+              "Later",
+              "Soft"
+            ]
+          ],
+          "caption": "Diffusion spreads sound into nearby frequencies as the echoes repeat."
+        }
+      },
+      {
+        "slug": "stereo-delay-movement",
+        "lead": "Keep a short pluck in the centre and make its echoes move between left and right. Check the same sound in mono.",
+        "diagram": {
+          "columns": [
+            [
+              "Source",
+              "Centre"
+            ],
+            [
+              "Spread",
+              "Timing"
+            ],
+            [
+              "Crossfeed",
+              "Motion"
+            ]
+          ],
+          "caption": "Spread separates the timing of the two channels. Crossfeed passes some of each repeat to the other side."
+        }
+      }
     ],
     "answers": [
       [

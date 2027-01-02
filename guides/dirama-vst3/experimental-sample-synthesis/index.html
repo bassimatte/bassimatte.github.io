@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Experimental sample synthesis with Dirama · VST3 · bassimat</title>
-<meta name="description" content="Use one recording as both source and response. Put a short recording you own in two mapped slots and choose Layer."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/experimental-sample-synthesis/">
+<title>Play the same sample two ways with Dirama · VST3 · bassimat</title>
+<meta name="description" content="Use one recording for both the sharp start of a note and the soft sound that follows it."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/experimental-sample-synthesis/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/dirama-vst3/experimental-sample-synthesis/"><meta property="og:type" content="website">
-<meta property="og:title" content="Experimental sample synthesis with Dirama · VST3"><meta property="og:description" content="Use one recording as both source and response. Put a short recording you own in two mapped slots and choose Layer.">
+<meta property="og:title" content="Play the same sample two ways with Dirama · VST3"><meta property="og:description" content="Use one recording for both the sharp start of a note and the soft sound that follows it.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Experimental sample synthesis with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/experimental-sample-synthesis/", "description": "Use one recording as both source and response. Put a short recording you own in two mapped slots and choose Layer.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Play the same sample two ways with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/experimental-sample-synthesis/", "description": "Use one recording for both the sharp start of a note and the soft sound that follows it.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a></small><h1>Experimental sample synthesis</h1><p class="lead">Use one recording as both source and response.</p><nav><a class="button button-primary" href="/officina/dirama-vst3/">Get the device</a> <a href="/guides/dirama-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Load Radura from the Signature presets. Play isolated notes and listen for the kalimba, wooden attacks and forest stream.</p><h2>In practice</h2><ol><li>Put a short recording you own in two mapped slots and choose Layer.</li><li>Make the first One Shot and the second Independent with Granular.</li><li>Start the second slot low.</li></ol><aside><b>Listen for</b><br>Raise the granular slot between notes. Stop when the tail becomes audible without softening the first attack.</aside><figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains · synthesized in this browser as a listening exercise, not a recording of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure><p>Save your host session, archive any recordings you imported and bounce a reference pass before moving the project.</p><a href="/guides/dirama-vst3/">All Dirama · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a> <span>· Exercise 2 of 3</span></small>
+<h1>Play the same sample two ways</h1>
+<p class="lead">Use one recording for both the sharp start of a note and the soft sound that follows it.</p>
+<nav aria-label="Dirama · VST3 resources">
+  <a class="button button-primary" href="/officina/dirama-vst3/">Download &amp; install</a>
+  <a href="/guides/dirama-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. Choose a short recording you own, such as a single pluck or a tap on a glass.</p>
+
+<h2>Load the same file twice</h2>
+<ol>
+  <li>Put <strong>Dirama VST3</strong> on an instrument track. Start with <strong>Radura</strong> in <strong>MIDI</strong> mode and mute slots C and D.</li>
+  <li>Select slot A and use <strong>Load</strong> to open your recording. Repeat in slot B with the same file.</li>
+  <li>Choose <strong>Layer</strong>. In <strong>Edit → Map</strong>, make sure both slots cover the key you want to play. Turn B’s gain down.</li>
+</ol>
+
+<h2>Give each slot a different job</h2>
+<ol>
+  <li>Set slot A to <strong>Independent</strong> and choose <strong>One Shot</strong>. Play a short note.</li>
+  <li>Select B, choose <strong>Independent</strong>, then <strong>Granular</strong>. Hold the same key and slowly raise B’s gain.</li>
+  <li>Mute B for one note and unmute it for the next. Keep the gain of A fixed.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Slot A</span><strong>One Shot</strong></div><div><span>Slot B</span><strong>Granular</strong></div></div>
+  <figcaption>Both slots use the same file. A plays the original hit while B plays small pieces of it.</figcaption>
+</figure>
+<aside><strong>Listen just after the hit.</strong> Aim for a longer sound behind the pluck while keeping the first instant as clear as it was with A alone.</aside>
+
+<h2>Save the pair</h2>
+<p>Save the project and keep the original recording with it. Export a few notes if you want to use the result as audio.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Changing B also changes A</h3>
+<p>Check that both slots use Independent. If the two parts sound like one blurred hit, turn B down and compare again.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains. Your browser generates these tones independently of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/dirama-vst3/">Dirama · VST3 guide →</a>
+  <a href="/guides/dirama-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/dirama-vst3/organic-sample-layering/"><b>Balance the sounds in Radura&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/dirama-vst3/acoustic-textures/"><b>Play a melody over a field recording&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

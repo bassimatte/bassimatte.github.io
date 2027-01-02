@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generative bell ensemble with Campana · Browser · bassimat</title>
-<meta name="description" content="Arrange a duet from two separate performances. Set a key and scale, lock a seed and render a sparse pass."><link rel="canonical" href="https://bassimatte.github.io/guides/campana/generative-bell-ensemble/">
+<title>Make a duet with two bell sounds with Campana · Browser · bassimat</title>
+<meta name="description" content="Record two different bells and arrange them so one seems to answer the other."><link rel="canonical" href="https://bassimatte.github.io/guides/campana/generative-bell-ensemble/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/campana/generative-bell-ensemble/"><meta property="og:type" content="website">
-<meta property="og:title" content="Generative bell ensemble with Campana · Browser"><meta property="og:description" content="Arrange a duet from two separate performances. Set a key and scale, lock a seed and render a sparse pass.">
+<meta property="og:title" content="Make a duet with two bell sounds with Campana · Browser"><meta property="og:description" content="Record two different bells and arrange them so one seems to answer the other.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Generative bell ensemble with Campana · Browser", "url": "https://bassimatte.github.io/guides/campana/generative-bell-ensemble/", "description": "Arrange a duet from two separate performances. Set a key and scale, lock a seed and render a sparse pass.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Make a duet with two bell sounds with Campana · Browser", "url": "https://bassimatte.github.io/guides/campana/generative-bell-ensemble/", "description": "Record two different bells and arrange them so one seems to answer the other.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/campana/">Campana · Browser</a></small><h1>Generative bell ensemble</h1><p class="lead">Arrange a duet from two separate performances.</p><nav><a class="button button-primary" href="/campana/">Play online</a> <a href="/guides/campana/faq/">FAQ</a> <a href="https://github.com/bassimatte/campana#readme">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Select Tempio, press Play and lower density under Rhythm. Compare the first two attacks with Cristallo at the same volume.</p><h2>In practice</h2><ol><li>Set a key and scale, lock a seed and render a sparse pass.</li><li>Choose Cristallo and a different seed for a second pass.</li><li>Offset the second file in your editor.</li></ol><aside><b>Listen for</b><br>If too many strikes coincide, move one recording by half the average gap.</aside><figure><figcaption>Tempio · listen to the space between strikes</figcaption><audio controls preload="none" src="/campana/recipes/tempio.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/855297/">Listen on Freesound</a></figure><p>Export 30 seconds to four minutes of stereo WAV, FLAC or MP3 at 48 kHz. Keep the seed and settings for a repeatable browser take.</p><a href="/guides/campana/">All Campana · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/campana/">Campana · Browser</a> <span>· Exercise 3 of 3</span></small>
+<h1>Make a duet with two bell sounds</h1>
+<p class="lead">Record two different bells and arrange them so one seems to answer the other.</p>
+<nav aria-label="Campana · Browser resources">
+  <a class="button button-primary" href="/campana/">Play online</a>
+  <a href="/guides/campana/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/campana#readme">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open Campana in a recent browser with sound enabled. You’ll need an audio editor that can play two WAV files together.</p>
+
+<h2>Record the first bell</h2>
+<ol>
+  <li>Choose <strong>Tempio</strong> and press <strong>Play</strong>. In <strong>Rhythm</strong>, choose a key and scale and note them down.</li>
+  <li>Lower <strong>Density</strong> until the bell leaves room for an answer. Lock the seed and note the number.</li>
+  <li>Choose <strong>Export</strong>, select a 30-second WAV and download it as Tempio.</li>
+</ol>
+
+<h2>Record the reply</h2>
+<ol>
+  <li>Choose <strong>Cristallo</strong>. Set the same key, scale and tempo again, then choose a different seed.</li>
+  <li>Download a second 30-second WAV. Put the files on separate tracks in your editor.</li>
+  <li>Slide Cristallo to the right until its first strike falls between two Tempio strikes.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>First</span><strong>Tempio</strong></div><div><span>Reply</span><strong>Cristallo</strong></div></div>
+  <figcaption>If Tempio strikes every four seconds, try starting the reply two seconds later.</figcaption>
+</figure>
+<aside><strong>Follow the exchange.</strong> Mute Cristallo for a moment. When it returns, listen for a reply in the gaps.</aside>
+
+<h2>Keep both parts</h2>
+<p>Save the two WAV files and the editor project. Export a stereo mix when you like the timing.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Both bells keep striking together</h3>
+<p>Measure the gap between two Tempio strikes. Move Cristallo by half that gap, or make a sparser second take.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Tempio · listen to the space between strikes</figcaption><audio controls preload="none" src="/campana/recipes/tempio.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/855297/">Listen on Freesound</a></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/campana/">Campana · Browser guide →</a>
+  <a href="/guides/campana/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/campana/meditation-bells/"><b>Let each bowl fade before the next strike&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/campana/temple-bell-soundscape/"><b>Make a bell sound farther away&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice/">Mantice · Browser</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

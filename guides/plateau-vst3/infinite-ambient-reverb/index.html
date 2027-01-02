@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Infinite ambient reverb with Plateau · VST3 · bassimat</title>
-<meta name="description" content="Turn the end of a pad into a sustained layer. Choose Cloud / Slow Tide."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-vst3/infinite-ambient-reverb/">
+<title>Hold the end of a chord with Plateau · VST3 · bassimat</title>
+<meta name="description" content="Keep a chord ringing after you release the keys. Compare a steady held sound with one that changes as it plays."><link rel="canonical" href="https://bassimatte.github.io/guides/plateau-vst3/infinite-ambient-reverb/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/plateau-vst3/infinite-ambient-reverb/"><meta property="og:type" content="website">
-<meta property="og:title" content="Infinite ambient reverb with Plateau · VST3"><meta property="og:description" content="Turn the end of a pad into a sustained layer. Choose Cloud / Slow Tide.">
+<meta property="og:title" content="Hold the end of a chord with Plateau · VST3"><meta property="og:description" content="Keep a chord ringing after you release the keys. Compare a steady held sound with one that changes as it plays.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Infinite ambient reverb with Plateau · VST3", "url": "https://bassimatte.github.io/guides/plateau-vst3/infinite-ambient-reverb/", "description": "Turn the end of a pad into a sustained layer. Choose Cloud / Slow Tide.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Hold the end of a chord with Plateau · VST3", "url": "https://bassimatte.github.io/guides/plateau-vst3/infinite-ambient-reverb/", "description": "Keep a chord ringing after you release the keys. Compare a steady held sound with one that changes as it plays.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/plateau-vst3/">Plateau · VST3</a></small><h1>Infinite ambient reverb</h1><p class="lead">Turn the end of a pad into a sustained layer.</p><nav><a class="button button-primary" href="/officina/plateau-vst3/">Get the device</a> <a href="/guides/plateau-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Insert Plateau on a stereo track. Start with Chamber / Wood Room on percussion or Hall / Silk on keys. Play one note and wait for silence.</p><h2>In practice</h2><ol><li>Choose Cloud / Slow Tide.</li><li>Play a chord, wait for the attack to fade and turn on Capture.</li><li>Compare Hold with Evolve on separate passes.</li></ol><aside><b>Listen for</b><br>Record a few bars before releasing Capture. Listen for an obvious repeating seam and try a later capture point if necessary.</aside><figure><figcaption>Compare a short tone with a wash of reflections · synthesized in this browser as a listening exercise, not a recording of Plateau · VST3.</figcaption><button class="button button-primary" type="button" data-study="plateau-vst3">Play study</button><span role="status"></span></figure><p>Save the host session. Print a separate return with enough time for the tail to decay, especially when using Capture.</p><a href="/guides/plateau-vst3/">All Plateau · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/plateau-live/">Plateau for Live · Max for Live</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/plateau-vst3/">Plateau · VST3</a> <span>· Exercise 3 of 3</span></small>
+<h1>Hold the end of a chord</h1>
+<p class="lead">Keep a chord ringing after you release the keys. Compare a steady held sound with one that changes as it plays.</p>
+<nav aria-label="Plateau · VST3 resources">
+  <a class="button button-primary" href="/officina/plateau-vst3/">Download &amp; install</a>
+  <a href="/guides/plateau-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. Use a piano or synth track and a spare audio track to record Plateau’s output.</p>
+
+<h2>Catch the tail</h2>
+<ol>
+  <li>Place <strong>Plateau VST3</strong> after the instrument, choose <strong>Cloud → Slow Tide</strong> and start with <strong>Output</strong> low.</li>
+  <li>Choose <strong>Hold</strong> as the freeze mode. Leave <strong>Capture</strong> off while you play a chord.</li>
+  <li>Release the keys. When the initial attack has faded but you can still hear the chord, turn on <strong>Capture</strong>.</li>
+</ol>
+
+<h2>Compare two versions</h2>
+<ol>
+  <li>Record four bars of the held sound on the spare track. Turn Capture off.</li>
+  <li>Choose <strong>Evolve</strong> and play the same chord. Try to capture the same part of the fade.</li>
+  <li>Record four bars, then release Capture. Play the two recordings at a similar volume.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Hold</span><strong>Repeats</strong></div><div><span>Evolve</span><strong>Changes</strong></div></div>
+  <figcaption>Hold repeats a short section of the tail. Evolve changes its tone over time.</figcaption>
+</figure>
+<aside><strong>Listen for a pulse.</strong> Can you tell where the held sound starts over? Compare that moment with the same point in the Evolve take.</aside>
+
+<h2>Save the sound you caught</h2>
+<p>Keep both audio takes with your project. Trim the start of the one you like and fade it under the next part of the song.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The attack keeps coming back</h3>
+<p>Release Capture, play the chord again and wait a little longer. Catch the quieter part after the keys have stopped sounding.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a short tone with a wash of reflections. Your browser generates these tones independently of Plateau · VST3.</figcaption><button class="button button-primary" type="button" data-study="plateau-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/plateau-vst3/">Plateau · VST3 guide →</a>
+  <a href="/guides/plateau-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/plateau-vst3/plate-reverb-on-drums/"><b>Make the reverb end before the next hit&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/plateau-vst3/shimmer-reverb/"><b>Add shimmer to a chord&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/plateau-live/">Plateau · Max for Live</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

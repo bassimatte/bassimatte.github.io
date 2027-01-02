@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cinematic drone with Mantice · Browser · bassimat</title>
-<meta name="description" content="Score a cut without adding a percussion hit. Choose a low drone."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice/cinematic-drone/">
+<title>Change the sound at a film cut with Mantice · Browser · bassimat</title>
+<meta name="description" content="Let a bright sound build just before the picture changes. Cut it off as the next shot begins and keep the bass playing."><link rel="canonical" href="https://bassimatte.github.io/guides/mantice/cinematic-drone/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/mantice/cinematic-drone/"><meta property="og:type" content="website">
-<meta property="og:title" content="Cinematic drone with Mantice · Browser"><meta property="og:description" content="Score a cut without adding a percussion hit. Choose a low drone.">
+<meta property="og:title" content="Change the sound at a film cut with Mantice · Browser"><meta property="og:description" content="Let a bright sound build just before the picture changes. Cut it off as the next shot begins and keep the bass playing.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Cinematic drone with Mantice · Browser", "url": "https://bassimatte.github.io/guides/mantice/cinematic-drone/", "description": "Score a cut without adding a percussion hit. Choose a low drone.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Change the sound at a film cut with Mantice · Browser", "url": "https://bassimatte.github.io/guides/mantice/cinematic-drone/", "description": "Let a bright sound build just before the picture changes. Cut it off as the next shot begins and keep the bass playing.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/mantice/">Mantice · Browser</a></small><h1>Cinematic drone</h1><p class="lead">Score a cut without adding a percussion hit.</p><nav><a class="button button-primary" href="/mantice/">Play online</a> <a href="/guides/mantice/faq/">FAQ</a> <a href="https://github.com/bassimatte/mantice#readme">Reference</a></nav><p>A recent browser with audio enabled. Start playback with a click or tap.</p><h2>First sound</h2><p>Select Amber Horizon. Press Play and listen through one swell. Lower one layer, then bring it back until you can just hear it.</p><h2>In practice</h2><ol><li>Choose a low drone.</li><li>Record a bright second layer on a separate pass.</li><li>Fade it in before a picture cut and remove it exactly on the cut in your editor.</li></ol><aside><b>Listen for</b><br>Watch once with your eyes on the picture. The change should register even when the bass stays constant.</aside><figure><figcaption>Expanding drone · follow the slow change in brightness</figcaption><audio controls preload="none" src="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/860122/">Listen on Freesound</a></figure><p>Export a WAV for editing. FLAC, MP3 and OGG availability depends on the build. Keep the patch as well as the render.</p><a href="/guides/mantice/">All Mantice · Browser exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/campana/">Campana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/mantice/">Mantice · Browser</a> <span>· Exercise 3 of 5</span></small>
+<h1>Change the sound at a film cut</h1>
+<p class="lead">Let a bright sound build just before the picture changes. Cut it off as the next shot begins and keep the bass playing.</p>
+<nav aria-label="Mantice · Browser resources">
+  <a class="button button-primary" href="/mantice/">Play online</a>
+  <a href="/guides/mantice/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/mantice#readme">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Open Mantice in a recent browser with sound enabled. You’ll also need a short scene and a video editor with two audio tracks.</p>
+
+<h2>Export the sounds separately</h2>
+<ol>
+  <li>Choose <strong>Amber Horizon</strong> under <strong>Official → Cinematic</strong>. Press <strong>Play</strong> and open <strong>Edit</strong>.</li>
+  <li>Mute all layers except <strong>F1 Foundation</strong>. Export a WAV a little longer than the scene.</li>
+  <li>Mute F1 Foundation and unmute <strong>Distant Halo</strong>. Export a second WAV of the same length.</li>
+</ol>
+
+<h2>Line up the cut</h2>
+<ol>
+  <li>In your editor, put the low drone under both shots. Place the brighter WAV on a separate track.</li>
+  <li>Trim the bright track so it ends on the first frame of the new shot.</li>
+  <li>Fade it in over the last two seconds of the first shot. Leave the low track alone.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Before</span><strong>Fade in</strong></div><div><span>After</span><strong>Off</strong></div></div>
+  <figcaption>The bright layer ends at the cut. The low layer continues under both shots.</figcaption>
+</figure>
+<aside><strong>Watch the picture.</strong> Play the cut with and without the bright track. Does the new shot feel different even though the bass carries on?</aside>
+
+<h2>Keep the two tracks</h2>
+<p>Save the edit with both WAV files. Try a slower fade into the cut before exporting the scene.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>There’s a click at the cut</h3>
+<p>Add a very short fade out to the bright sound, ending on the cut. Check that the low track has no gap.</p>
+
+<details>
+  <summary>Listen to an example</summary>
+  <figure><figcaption>Expanding drone · follow the slow change in brightness</figcaption><audio controls preload="none" src="https://cdn.freesound.org/previews/860/860122_15636277-hq.mp3"></audio><a href="https://freesound.org/people/bassimat/sounds/860122/">Listen on Freesound</a></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/mantice/">Mantice · Browser guide →</a>
+  <a href="/guides/mantice/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/mantice/ambient-drone-generator/"><b>Hear what a second layer adds&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/meditation-drone/"><b>Make a quiet drone for meditation&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/evolving-ambient-textures/"><b>Move slowly between two sounds&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/mantice/dark-ambient-generator/"><b>Give a low drone a rougher sound&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/campana/">Campana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

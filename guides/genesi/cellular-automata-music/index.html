@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cellular automata music with Genesi · Max for Live · bassimat</title>
-<meta name="description" content="Separate the rate of evolution from the beat. Load Blinker."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/cellular-automata-music/">
+<title>Slow down the grid without slowing the beat with Genesi · Max for Live · bassimat</title>
+<meta name="description" content="Keep the synth playing quarter notes while the grid changes at half the speed. Count the notes between changes."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/cellular-automata-music/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/genesi/cellular-automata-music/"><meta property="og:type" content="website">
-<meta property="og:title" content="Cellular automata music with Genesi · Max for Live"><meta property="og:description" content="Separate the rate of evolution from the beat. Load Blinker.">
+<meta property="og:title" content="Slow down the grid without slowing the beat with Genesi · Max for Live"><meta property="og:description" content="Keep the synth playing quarter notes while the grid changes at half the speed. Count the notes between changes.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Cellular automata music with Genesi · Max for Live", "url": "https://bassimatte.github.io/guides/genesi/cellular-automata-music/", "description": "Separate the rate of evolution from the beat. Load Blinker.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Slow down the grid without slowing the beat with Genesi · Max for Live", "url": "https://bassimatte.github.io/guides/genesi/cellular-automata-music/", "description": "Keep the synth playing quarter notes while the grid changes at half the speed. Count the notes between changes.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/genesi/">Genesi · Max for Live</a></small><h1>Cellular automata music</h1><p class="lead">Separate the rate of evolution from the beat.</p><nav><a class="button button-primary" href="/officina/genesi/">Get the device</a> <a href="/guides/genesi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Reference</a></nav><p>Ableton Live 12 with Max for Live.</p><h2>First sound</h2><p>Place Genesi before a synth. Start Live and load Glider from Starting Pattern. Begin with Voice A only.</p><h2>In practice</h2><ol><li>Load Blinker.</li><li>Leave Voice A on quarter notes and slow Evolve Every.</li><li>Change only the generation interval and watch the grid between notes.</li></ol><aside><b>Listen for</b><br>Count how many notes pass before the grid changes. Listen for repeated pitches as the interval lengthens.</aside><figure><figcaption>Hear a rest on step three of each group of four with a sine voice · synthesized in this browser as a listening exercise, not a recording of Genesi · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="genesi">Play study</button><span role="status"></span></figure><p>Record MIDI from the generating track to another MIDI track in Live. Save the Live Set to keep the device settings.</p><a href="/guides/genesi/">All Genesi · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/genesi/">Genesi · Max for Live</a> <span>· Exercise 1 of 2</span></small>
+<h1>Slow down the grid without slowing the beat</h1>
+<p class="lead">Keep the synth playing quarter notes while the grid changes at half the speed. Count the notes between changes.</p>
+<nav aria-label="Genesi · Max for Live resources">
+  <a class="button button-primary" href="/officina/genesi/">Get the device</a>
+  <a href="/guides/genesi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live. Put a synth with a short, clear sound on a MIDI track. Use 4/4 for this example.</p>
+
+<h2>Start with a regular pulse</h2>
+<ol>
+  <li>Place <strong>Genesi.amxd</strong> before the synth. On <strong>Grid</strong>, choose <strong>Conway</strong>, then <strong>Starting Pattern → Blinker</strong> and click <strong>Load</strong>.</li>
+  <li>Leave only <strong>Voice A</strong> on. Set its <strong>Rate</strong> to <strong>1/4</strong>.</li>
+  <li>Set <strong>Evolve Every</strong> to <strong>1/4</strong> and start playback in Live. Watch the line of cells turn.</li>
+</ol>
+
+<h2>Slow down the grid</h2>
+<ol>
+  <li>Leave Voice A at <strong>1/4</strong>. Change <strong>Evolve Every</strong> to <strong>1/2</strong>.</li>
+  <li>Tap with the synth and count two beats each time the line changes direction.</li>
+  <li>Switch Evolve Every back to <strong>1/4</strong>. Keep tapping at the same speed.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Beat 1</span><strong>Turn</strong></div><div><span>Beat 2</span><strong>Stay</strong></div><div><span>Beat 3</span><strong>Turn</strong></div><div><span>Beat 4</span><strong>Stay</strong></div></div>
+  <figcaption>With Evolve Every at 1/2, each grid position lasts for two quarter notes.</figcaption>
+</figure>
+<aside><strong>Watch the cells while you count.</strong> Pitches can change even when the cells stay still. The voice keeps reading the grid between updates.</aside>
+
+<h2>Keep the slower version</h2>
+<p>Save your Live Set with Evolve Every at 1/2. To hear the difference again, change only that setting during playback.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The beat slows down too</h3>
+<p>Check Voice A’s Rate. If the grid won’t move, click Unfreeze and load Blinker again. Make sure Live is playing.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Hear a rest on step three of each group of four with a sine voice. Your browser generates these tones independently of Genesi · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="genesi">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/genesi/">Genesi · Max for Live guide →</a>
+  <a href="/guides/genesi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/genesi/algorithmic-midi-generation/"><b>Mute step three in a four-step loop&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

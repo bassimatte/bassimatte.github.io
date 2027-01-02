@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Acoustic textures with Dirama · VST3 · bassimat</title>
-<meta name="description" content="Turn a field recording into a playable backdrop. Load a steady recording into one slot."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/acoustic-textures/">
+<title>Play a melody over a field recording with Dirama · VST3 · bassimat</title>
+<meta name="description" content="Play a short tune with a field recording underneath. Use a chord to check how loud the background gets when you hold more keys."><link rel="canonical" href="https://bassimatte.github.io/guides/dirama-vst3/acoustic-textures/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/dirama-vst3/acoustic-textures/"><meta property="og:type" content="website">
-<meta property="og:title" content="Acoustic textures with Dirama · VST3"><meta property="og:description" content="Turn a field recording into a playable backdrop. Load a steady recording into one slot.">
+<meta property="og:title" content="Play a melody over a field recording with Dirama · VST3"><meta property="og:description" content="Play a short tune with a field recording underneath. Use a chord to check how loud the background gets when you hold more keys.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Acoustic textures with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/acoustic-textures/", "description": "Turn a field recording into a playable backdrop. Load a steady recording into one slot.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Play a melody over a field recording with Dirama · VST3", "url": "https://bassimatte.github.io/guides/dirama-vst3/acoustic-textures/", "description": "Play a short tune with a field recording underneath. Use a chord to check how loud the background gets when you hold more keys.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,54 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a></small><h1>Acoustic textures</h1><p class="lead">Turn a field recording into a playable backdrop.</p><nav><a class="button button-primary" href="/officina/dirama-vst3/">Get the device</a> <a href="/guides/dirama-vst3/faq/">FAQ</a></nav><p>Apple silicon, macOS 13 or later and a VST3 host.</p><h2>First sound</h2><p>Load Radura from the Signature presets. Play isolated notes and listen for the kalimba, wooden attacks and forest stream.</p><h2>In practice</h2><ol><li>Load a steady recording into one slot.</li><li>Choose Independent and try Macro Windows.</li><li>Add a short pitched sound in a second slot and trim its silence.</li></ol><aside><b>Listen for</b><br>Hold a chord. Reduce the backdrop if the noise grows disproportionately as more notes are held.</aside><figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains · synthesized in this browser as a listening exercise, not a recording of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure><p>Save your host session, archive any recordings you imported and bounce a reference pass before moving the project.</p><a href="/guides/dirama-vst3/">All Dirama · VST3 exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/dirama-vst3/">Dirama · VST3</a> <span>· Exercise 3 of 3</span></small>
+<h1>Play a melody over a field recording</h1>
+<p class="lead">Play a short tune with a field recording underneath. Use a chord to check how loud the background gets when you hold more keys.</p>
+<nav aria-label="Dirama · VST3 resources">
+  <a class="button button-primary" href="/officina/dirama-vst3/">Download &amp; install</a>
+  <a href="/guides/dirama-vst3/faq/">FAQ</a>
+</nav>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon running macOS 13 or later and a DAW that supports VST3 plug-ins. Choose two sounds you can use, such as a recording of wind in trees and a single pitched note.</p>
+
+<h2>Set up the background</h2>
+<ol>
+  <li>Load <strong>Dirama VST3</strong> on an instrument track. Select <strong>MIDI</strong> and <strong>Layer</strong>. Mute slots C and D.</li>
+  <li>Select A and use <strong>Load</strong> to open the field recording. Choose <strong>Independent → Macro Windows</strong>.</li>
+  <li>Hold a key. Find a stretch of the recording with a steady sound and lower A’s gain in <strong>Edit → Map</strong>.</li>
+</ol>
+
+<h2>Add the melody</h2>
+<ol>
+  <li>Load the pitched sound into B. Select <strong>Independent → One Shot</strong>.</li>
+  <li>In <strong>Edit → Map</strong>, trim any silence before the note and give A and B the same key range.</li>
+  <li>Play three notes separately, then hold all three together. Lower A’s gain if the background swells over the chord.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Slot A</span><strong>Wind</strong></div><div><span>Slot B</span><strong>Melody</strong></div></div>
+  <figcaption>Both slots respond to the keyboard. Check the balance with one key and with several keys held.</figcaption>
+</figure>
+<aside><strong>Follow the tune.</strong> You should hear the start of every note, even when the wind builds up under the chord.</aside>
+
+<h2>Keep a take</h2>
+<p>Record a short MIDI phrase and save the project with both source recordings. Export the passage as audio to keep that performance.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The tune starts late</h3>
+<p>Mute A and listen to B on its own. Move the start of the pitched sample closer to the first sound, then bring A back.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Compare a dry pluck with a second pluck over a cloud of grains. Your browser generates these tones independently of Dirama · VST3.</figcaption><button class="button button-primary" type="button" data-study="dirama-vst3">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/dirama-vst3/">Dirama · VST3 guide →</a>
+  <a href="/guides/dirama-vst3/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/dirama-vst3/organic-sample-layering/"><b>Balance the sounds in Radura&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/dirama-vst3/experimental-sample-synthesis/"><b>Play the same sample two ways&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/emberfield-vst3/">Emberfield · VST3</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

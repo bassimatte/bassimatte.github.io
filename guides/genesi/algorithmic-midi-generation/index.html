@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Algorithmic MIDI generation with Genesi · Max for Live · bassimat</title>
-<meta name="description" content="Make a four-step phrase with a hole in it. Open Voice A."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/algorithmic-midi-generation/">
+<title>Mute step three in a four-step loop with Genesi · Max for Live · bassimat</title>
+<meta name="description" content="Make Genesi play two notes, leave a gap and play one more. The pitches can change while the gap stays in place."><link rel="canonical" href="https://bassimatte.github.io/guides/genesi/algorithmic-midi-generation/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/genesi/algorithmic-midi-generation/"><meta property="og:type" content="website">
-<meta property="og:title" content="Algorithmic MIDI generation with Genesi · Max for Live"><meta property="og:description" content="Make a four-step phrase with a hole in it. Open Voice A.">
+<meta property="og:title" content="Mute step three in a four-step loop with Genesi · Max for Live"><meta property="og:description" content="Make Genesi play two notes, leave a gap and play one more. The pitches can change while the gap stays in place.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Algorithmic MIDI generation with Genesi · Max for Live", "url": "https://bassimatte.github.io/guides/genesi/algorithmic-midi-generation/", "description": "Make a four-step phrase with a hole in it. Open Voice A.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Mute step three in a four-step loop with Genesi · Max for Live", "url": "https://bassimatte.github.io/guides/genesi/algorithmic-midi-generation/", "description": "Make Genesi play two notes, leave a gap and play one more. The pitches can change while the gap stays in place.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/genesi/">Genesi · Max for Live</a></small><h1>Algorithmic MIDI generation</h1><p class="lead">Make a four-step phrase with a hole in it.</p><nav><a class="button button-primary" href="/officina/genesi/">Get the device</a> <a href="/guides/genesi/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Reference</a></nav><p>Ableton Live 12 with Max for Live.</p><h2>First sound</h2><p>Place Genesi before a synth. Start Live and load Glider from Starting Pattern. Begin with Voice A only.</p><h2>In practice</h2><ol><li>Open Voice A.</li><li>Set Rate to 1/8 and Loop Length to 4.</li><li>Shift-click step three and keep the grid moving.</li><li>Add Voice B at a slower rate.</li></ol><aside><b>Listen for</b><br>Solo A again. The third step should stay silent even when the pitches around it change.</aside><figure><figcaption>Hear a rest on step three of each group of four with a sine voice · synthesized in this browser as a listening exercise, not a recording of Genesi · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="genesi">Play study</button><span role="status"></span></figure><p>Record MIDI from the generating track to another MIDI track in Live. Save the Live Set to keep the device settings.</p><a href="/guides/genesi/">All Genesi · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/genesi/">Genesi · Max for Live</a> <span>· Exercise 2 of 2</span></small>
+<h1>Mute step three in a four-step loop</h1>
+<p class="lead">Make Genesi play two notes, leave a gap and play one more. The pitches can change while the gap stays in place.</p>
+<nav aria-label="Genesi · Max for Live resources">
+  <a class="button button-primary" href="/officina/genesi/">Get the device</a>
+  <a href="/guides/genesi/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/genesi-tutorial.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live. Use a MIDI track with a short plucked sound so you can hear the rests.</p>
+
+<h2>Set up four steps</h2>
+<ol>
+  <li>Place <strong>Genesi.amxd</strong> before the instrument. Choose <strong>Starting Pattern → Glider</strong> and click <strong>Load</strong>.</li>
+  <li>Turn on <strong>Voice A</strong> and leave the other voices off. Set <strong>Rate</strong> to <strong>1/8</strong> and <strong>Loop Length</strong> to <strong>4</strong>.</li>
+  <li>Start playback in Live. Listen for four even notes before you change the pattern.</li>
+</ol>
+
+<h2>Make a rest</h2>
+<ol>
+  <li>Hold <strong>Shift</strong> and click step <strong>3</strong> once. A dot marks the rest.</li>
+  <li>Count the four steps aloud as the grid changes. Leave space on three.</li>
+  <li>Turn on <strong>Voice B</strong> at <strong>1/4</strong> for a few bars, then switch B off to hear A alone again.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>1</span><strong>Note</strong></div><div><span>2</span><strong>Note</strong></div><div><span>3</span><strong>Rest</strong></div><div><span>4</span><strong>Note</strong></div></div>
+  <figcaption>At 1/8, the four steps take two beats. The pattern repeats twice in a bar of 4/4.</figcaption>
+</figure>
+<aside><strong>Keep counting through the gap.</strong> The fourth note should land in its usual place. The gap takes up a whole step.</aside>
+
+<h2>Keep the rhythm</h2>
+<p>Save the Live Set. To hear the full loop again, Shift-click step 3 a second time.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>Other steps go quiet</h3>
+<p>Turn off the other voices. Check that steps 1, 2 and 4 are active, with Chance at 100% and the condition set to Always. Load Glider if the grid is empty.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Hear a rest on step three of each group of four with a sine voice. Your browser generates these tones independently of Genesi · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="genesi">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/genesi/">Genesi · Max for Live guide →</a>
+  <a href="/guides/genesi/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/genesi/cellular-automata-music/"><b>Slow down the grid without slowing the beat&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a><a href="/guides/filigrana/">Filigrana · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

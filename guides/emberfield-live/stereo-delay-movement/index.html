@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Stereo delay movement with Emberfield for Live · Max for Live · bassimat</title>
-<meta name="description" content="Pass a quiet echo between the speakers. Place the device after a centred pluck."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-live/stereo-delay-movement/">
+<title>Move an echo between the speakers with Emberfield · Max for Live · bassimat</title>
+<meta name="description" content="Keep a short pluck in the centre and make its echoes move between left and right. Check the same sound in mono."><link rel="canonical" href="https://bassimatte.github.io/guides/emberfield-live/stereo-delay-movement/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/emberfield-live/stereo-delay-movement/"><meta property="og:type" content="website">
-<meta property="og:title" content="Stereo delay movement with Emberfield for Live · Max for Live"><meta property="og:description" content="Pass a quiet echo between the speakers. Place the device after a centred pluck.">
+<meta property="og:title" content="Move an echo between the speakers with Emberfield · Max for Live"><meta property="og:description" content="Keep a short pluck in the centre and make its echoes move between left and right. Check the same sound in mono.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Stereo delay movement with Emberfield for Live · Max for Live", "url": "https://bassimatte.github.io/guides/emberfield-live/stereo-delay-movement/", "description": "Pass a quiet echo between the speakers. Place the device after a centred pluck.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Move an echo between the speakers with Emberfield · Max for Live", "url": "https://bassimatte.github.io/guides/emberfield-live/stereo-delay-movement/", "description": "Keep a short pluck in the centre and make its echoes move between left and right. Check the same sound in mono.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,55 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/emberfield-live/">Emberfield for Live · Max for Live</a></small><h1>Stereo delay movement</h1><p class="lead">Pass a quiet echo between the speakers.</p><nav><a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#emberfield">Get the device</a> <a href="/guides/emberfield-live/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Copy the Emberfield folder to Max for Live in the User Library. Load the device on an audio track and play a single piano note.</p><h2>In practice</h2><ol><li>Place the device after a centred pluck.</li><li>Increase Crossfeed a little at a time and let each phrase finish before changing it.</li><li>Compare in mono.</li></ol><aside><b>Listen for</b><br>Keep the setting where the repeat moves without making the original attack difficult to locate.</aside><figure><figcaption>Listen to upper and lower echoes separating · synthesized in this browser as a listening exercise, not a recording of Emberfield for Live · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="emberfield-live">Play study</button><span role="status"></span></figure><p>Save the Live Set or record the return to a separate audio track. Keep the device folder together so presets find it.</p><a href="/guides/emberfield-live/">All Emberfield for Live · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/emberfield-vst3/">Emberfield · VST3</a><a href="/guides/plateau-live/">Plateau for Live · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/emberfield-live/">Emberfield · Max for Live</a> <span>· Exercise 2 of 2</span></small>
+<h1>Move an echo between the speakers</h1>
+<p class="lead">Keep a short pluck in the centre and make its echoes move between left and right. Check the same sound in mono.</p>
+<nav aria-label="Emberfield · Max for Live resources">
+  <a class="button button-primary" href="https://github.com/bassimatte/officina-m4l#emberfield">View on GitHub</a>
+  <a href="/guides/emberfield-live/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/docs/emberfield-guide.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. Use a Mac with stereo headphones or a pair of speakers. Start at a low volume.</p>
+
+<h2>Set up a centred sound</h2>
+<ol>
+  <li>Choose a short plucked instrument and place <strong>Emberfield</strong> after it on the same track.</li>
+  <li>Centre the track pan. Turn <strong>Crossfeed</strong> down and set <strong>Feedback</strong> so you hear three or four repeats.</li>
+  <li>Play one note. Give the sound time to fade before playing again.</li>
+</ol>
+
+<h2>Move the echoes</h2>
+<ol>
+  <li>Raise <strong>Spread</strong> slightly so the left and right repeats arrive at different times.</li>
+  <li>Increase <strong>Crossfeed</strong> in small steps. Play the same note after each change and follow the echoes from side to side.</li>
+  <li>Place Live’s <strong>Utility</strong> after Emberfield. Switch <strong>Mono</strong> on to compare, then switch it off again.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Source</span><strong>Centre</strong></div><div><span>Spread</span><strong>Timing</strong></div><div><span>Crossfeed</span><strong>Motion</strong></div></div>
+  <figcaption>Spread separates the timing of the two channels. Crossfeed passes some of each repeat to the other side.</figcaption>
+</figure>
+<aside><strong>Keep track of the first pluck.</strong> It should still sound centred when the echoes move. In mono, check that you can still hear the rhythm.</aside>
+
+<h2>Save the stereo version</h2>
+<p>Leave Utility’s Mono switch off and save the Live Set. Record the phrase to a stereo audio track if you want to keep the exact repeats.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The echoes stay in the middle</h3>
+<p>Check that the track output is stereo and Utility is out of mono mode. Try more Spread and make sure Feedback allows more than one repeat.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Listen to upper and lower echoes separating. Your browser generates these tones independently of Emberfield · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="emberfield-live">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/emberfield-live/">Emberfield · Max for Live guide →</a>
+  <a href="/guides/emberfield-live/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/emberfield-live/diffusing-echoes-in-live/"><b>Soften the echo of a bell&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/emberfield-vst3/">Emberfield · VST3</a><a href="/guides/plateau-live/">Plateau · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

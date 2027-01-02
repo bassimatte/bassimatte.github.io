@@ -47,3 +47,54 @@
 .guide-library details figure {
   margin-bottom: 0;
 }
+
+.exercise-comparison {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 2px;
+  font: 600 0.9rem/1.5 var(--mono);
+  text-align: center;
+}
+
+.exercise-comparison > div {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 2;
+}
+
+.exercise-comparison span {
+  align-self: end;
+  color: var(--muted);
+  padding: 0 4px 6px;
+}
+
+.exercise-comparison strong {
+  display: grid;
+  align-items: center;
+  padding: 10px 4px;
+  background: rgba(255, 102, 51, 0.12);
+  border-top: 3px solid var(--orange);
+}
+
+.exercise-comparison > div:nth-child(even) strong {
+  background: var(--line);
+  border-color: var(--paper);
+}
+
+@media (max-width: 430px) {
+  .exercise-comparison {
+    font-size: 0.8rem;
+  }
+
+  .exercise-comparison:has(> :nth-child(4)) {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .exercise-comparison span,
+  .exercise-comparison strong {
+    padding-inline: 1px;
+  }
+}

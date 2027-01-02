@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shepard tone generator with Anello · Max for Live · bassimat</title>
-<meta name="description" content="Compare continuous ascent with a fixed reference. Play Open Circle over a quiet held note from a second instrument."><link rel="canonical" href="https://bassimatte.github.io/guides/anello/shepard-tone-generator/">
+<title>Compare a rising tone with a steady note with Anello · Max for Live · bassimat</title>
+<meta name="description" content="Hold one pitch steady and let another rise past it. See if you can hear the two sounds come back into tune."><link rel="canonical" href="https://bassimatte.github.io/guides/anello/shepard-tone-generator/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/anello/shepard-tone-generator/"><meta property="og:type" content="website">
-<meta property="og:title" content="Shepard tone generator with Anello · Max for Live"><meta property="og:description" content="Compare continuous ascent with a fixed reference. Play Open Circle over a quiet held note from a second instrument.">
+<meta property="og:title" content="Compare a rising tone with a steady note with Anello · Max for Live"><meta property="og:description" content="Hold one pitch steady and let another rise past it. See if you can hear the two sounds come back into tune.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Shepard tone generator with Anello · Max for Live", "url": "https://bassimatte.github.io/guides/anello/shepard-tone-generator/", "description": "Compare continuous ascent with a fixed reference. Play Open Circle over a quiet held note from a second instrument.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Compare a rising tone with a steady note with Anello · Max for Live", "url": "https://bassimatte.github.io/guides/anello/shepard-tone-generator/", "description": "Hold one pitch steady and let another rise past it. See if you can hear the two sounds come back into tune.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,58 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/anello/">Anello · Max for Live</a></small><h1>Shepard tone generator</h1><p class="lead">Compare continuous ascent with a fixed reference.</p><nav><a class="button button-primary" href="/officina/anello/">Get the device</a> <a href="/guides/anello/faq/">FAQ</a> <a href="https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md">Reference</a></nav><p>Ableton Live 12 with Max for Live and Max 9.</p><h2>First sound</h2><p>Load Open Circle on a MIDI track and hold one note. Switch to Slow Aperture to hear a free-running drone.</p><h2>In practice</h2><ol><li>Play Open Circle over a quiet held note from a second instrument.</li><li>Set Rate to zero, then choose a low positive rate and widen Span.</li></ol><aside><b>Listen for</b><br>Listen for the same pitch relationships returning while the sweep still appears to rise.</aside><figure><figcaption>Follow a rising stack of octave-spaced tones · synthesized in this browser as a listening exercise, not a recording of Anello · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="anello">Play study</button><span role="status"></span></figure><p>Save the Live Set and record the output to audio to keep a particular sweep.</p><a href="/guides/anello/">All Anello · Max for Live exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/mantice-vst3/">Mantice VST3 · VST3</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/anello/">Anello · Max for Live</a> <span>· Exercise 1 of 2</span></small>
+<h1>Compare a rising tone with a steady note</h1>
+<p class="lead">Hold one pitch steady and let another rise past it. See if you can hear the two sounds come back into tune.</p>
+<nav aria-label="Anello · Max for Live resources">
+  <a class="button button-primary" href="/officina/anello/">Get the device</a>
+  <a href="/guides/anello/faq/">FAQ</a>
+  <a href="https://github.com/bassimatte/officina-m4l/blob/main/Anello/README.md">Technical reference</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Ableton Live 12 with Max for Live and Max 9. Prepare two MIDI tracks. Put a plain, sustained synth sound on the second one.</p>
+
+<h2>Start with two steady tones</h2>
+<ol>
+  <li>Load Anello’s <strong>Open Circle</strong> preset on the first track. Keep <strong>MIDI</strong> mode and set <strong>Rate</strong> to 0. Set Live to 60 BPM for this test.</li>
+  <li>On each track, draw the same eight-bar C3 note. Turn both track volumes down before pressing Play.</li>
+  <li>Bring up the second track just enough to hear the steady note underneath Anello.</li>
+</ol>
+
+<h2>Start the rise</h2>
+<ol>
+  <li>Play the clips from bar 1. Leave Rate at zero for the first four bars.</li>
+  <li>At bar 5, set Anello’s <strong>Rate</strong> to <strong>+1</strong> semitone per second. Keep the second instrument steady.</li>
+  <li>Repeat the pass with a wider <strong>Span</strong>. Let it run long enough to hear how the two sounds meet again.</li>
+</ol>
+<figure class="bar-diagram">
+  <div aria-hidden="true">
+    <div class="bar-ruler"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+    <div class="bar-row"><span>Rate 0</span><span>Rate +1</span></div><div class="bar-row"><span>Steady C3</span></div>
+  </div>
+  <figcaption>The lower track holds C3 throughout. Anello begins to rise halfway through the clip.</figcaption>
+</figure>
+<aside><strong>Listen for the two sounds lining up again.</strong> At +1 semitone per second the sweep covers an octave in 12 seconds.</aside>
+
+<h2>Keep the change</h2>
+<p>Save the Live Set. Record Anello onto an audio track if you want to keep the exact moment you changed Rate.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The sweep restarts too soon</h3>
+<p>Extend both notes for another four bars. Check that Open Circle is in MIDI mode and the clips start together.</p>
+
+<details>
+  <summary>Optional listening exercise</summary>
+  <figure><figcaption>Follow a rising stack of octave-spaced tones. Your browser generates these tones independently of Anello · Max for Live.</figcaption><button class="button button-primary" type="button" data-study="anello">Play study</button><span role="status"></span></figure>
+</details>
+<nav aria-label="More help">
+  <a href="/guides/anello/">Anello · Max for Live guide →</a>
+  <a href="/guides/anello/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/anello/infinite-falling-tone/"><b>Make a tone fall slowly&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/mantice-vst3/">MANTICE VST3</a><a href="/guides/asteroidi/">Asteroidi 2.0 · Max for Live</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>

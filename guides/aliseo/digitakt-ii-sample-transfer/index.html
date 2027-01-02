@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Digitakt II sample transfer with Aliseo · iPad · bassimat</title>
-<meta name="description" content="Test the connection with one short sound. Choose a user sample that you own."><link rel="canonical" href="https://bassimatte.github.io/guides/aliseo/digitakt-ii-sample-transfer/">
+<title>Send one edited sample back to Digitakt II with Aliseo · iPad · bassimat</title>
+<meta name="description" content="Trim one user sample on your iPad and send the shorter version back under a new name. Keep the original where it is."><link rel="canonical" href="https://bassimatte.github.io/guides/aliseo/digitakt-ii-sample-transfer/">
 <meta property="og:url" content="https://bassimatte.github.io/guides/aliseo/digitakt-ii-sample-transfer/"><meta property="og:type" content="website">
-<meta property="og:title" content="Digitakt II sample transfer with Aliseo · iPad"><meta property="og:description" content="Test the connection with one short sound. Choose a user sample that you own.">
+<meta property="og:title" content="Send one edited sample back to Digitakt II with Aliseo · iPad"><meta property="og:description" content="Trim one user sample on your iPad and send the shorter version back under a new name. Keep the original where it is.">
 <link rel="stylesheet" href="/app/globals.css">
 <link rel="stylesheet" href="/guides/library.css?v=site-header">
+<link rel="stylesheet" href="/guides/exercises.css">
 <link rel="stylesheet" href="/public/site-navigation.css?v=portfolio-layout">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Digitakt II sample transfer with Aliseo · iPad", "url": "https://bassimatte.github.io/guides/aliseo/digitakt-ii-sample-transfer/", "description": "Test the connection with one short sound. Choose a user sample that you own.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Send one edited sample back to Digitakt II with Aliseo · iPad", "url": "https://bassimatte.github.io/guides/aliseo/digitakt-ii-sample-transfer/", "description": "Trim one user sample on your iPad and send the shorter version back under a new name. Keep the original where it is.", "author": {"@type": "Person", "name": "Matteo Bassi", "alternateName": "bassimat", "url": "https://bassimatte.github.io/"}}</script>
 <script defer src="/public/analytics.js"></script><script defer src="/guides/listen.js"></script>
 <script src="/public/home-navigation.js?v=site-header" defer></script></head>
 <body>
@@ -39,4 +40,51 @@
   </div>
 </header>
 <div class="guide-library">
-<main id="main"><small><a href="/guides/aliseo/">Aliseo · iPad</a></small><h1>Digitakt II sample transfer</h1><p class="lead">Test the connection with one short sound.</p><nav><a class="button button-primary" href="/aliseo/">View Aliseo</a> <a href="/guides/aliseo/faq/">FAQ</a> <a href="/aliseo/support/">Reference</a></nav><p>iPadOS 17 or later, a Digitakt II and a USB data connection for hardware functions.</p><h2>First connection</h2><p>Connect Digitakt II with a USB data cable. Choose USB Audio/MIDI under Settings → System → USB Config. Tap Refresh in Aliseo and preview one user sample.</p><h2>In practice</h2><ol><li>Choose a user sample that you own.</li><li>Save a local copy, trim it on the iPad and give the edit a distinct filename.</li><li>Send it to a new destination.</li></ol><aside><b>Check the result</b><br>Refresh the listing and audition the new file on Digitakt II. Check both ends of the sample before moving a larger batch.</aside><p>Save to a writable folder and verify the resulting file before disconnecting. Keep an independent backup before testing a restore.</p><a href="/guides/aliseo/">All Aliseo · iPad exercises</a><h2>Try next</h2><nav><a class="button button-primary" href="/guides/filigrana/">Filigrana · Browser</a><a href="/guides/maresono/">Maresono · Browser</a></nav></main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
+<main id="main"><small><a href="/guides/aliseo/">Aliseo · iPad</a> <span>· Exercise 1 of 3</span></small>
+<h1>Send one edited sample back to Digitakt II</h1>
+<p class="lead">Trim one user sample on your iPad and send the shorter version back under a new name. Keep the original where it is.</p>
+<nav aria-label="Aliseo · iPad resources">
+  <a class="button button-primary" href="/aliseo/">View Aliseo</a>
+  <a href="/guides/aliseo/faq/">FAQ</a>
+  <a href="/aliseo/support/">Support</a>
+</nav>
+
+<h2>What you need</h2>
+<p>Aliseo on an iPad with iPadOS 17 or later, a Digitakt II and a USB data cable. Choose a sample you added yourself and a folder on your iPad where you can save files.</p>
+
+<h2>Copy the original</h2>
+<ol>
+  <li>On the Digitakt II, choose <strong>Settings → System → USB Config → USB Audio/MIDI</strong>. Connect the iPad.</li>
+  <li>Open <strong>Samples</strong> in Aliseo and tap <strong>Refresh</strong>. Under <strong>Local</strong>, choose your iPad folder.</li>
+  <li>Drag one sample from <strong>Digitakt Samples</strong> into Local. Wait for the transfer to finish and play the local copy.</li>
+</ol>
+
+<h2>Trim and send the copy</h2>
+<ol>
+  <li>Select the local file. In the waveform, mark the section you want to keep and trim it. Leave a little space before the first hit.</li>
+  <li>Give the edit a new name, such as Kick Short. Play it from beginning to end.</li>
+  <li>Open a new destination folder on the Digitakt side. Drag the edited file there, wait for the transfer and tap <strong>Refresh</strong>.</li>
+</ol>
+<figure class="bar-diagram">
+  <div class="exercise-comparison"><div><span>Digitakt</span><strong>Source</strong></div><div><span>iPad</span><strong>Trim</strong></div><div><span>Digitakt</span><strong>New file</strong></div></div>
+  <figcaption>Only the copy on the iPad gets trimmed. The edited sample returns to a different folder.</figcaption>
+</figure>
+<aside><strong>Check both ends.</strong> Play the new sample on Digitakt II. Listen for a missing attack or a click at the end, then check the original is still there.</aside>
+
+<h2>Keep the edit</h2>
+<p>Keep the iPad copy until you’ve played the new file on the Digitakt. If you hear a click, add a short fade to the local edit before sending another version.</p>
+
+<h2>If something doesn’t work</h2>
+<h3>The sample won’t copy</h3>
+<p>Try a user sample. Digitakt II restricts downloads of Factory samples. If a cloud file is still downloading, let it finish before retrying.</p>
+
+<nav aria-label="More help">
+  <a href="/guides/aliseo/">Aliseo · iPad guide →</a>
+  <a href="/guides/aliseo/faq/">Frequently asked questions →</a>
+</nav>
+
+<h2>Other exercises</h2>
+<div class="grid"><a href="/guides/aliseo/digitakt-ii-project-backup/"><b>Back up a project with its samples&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a><a href="/guides/aliseo/record-digitakt-ii-on-ipad/"><b>Record a pattern on your iPad&nbsp;<span class="exercise-symbol" aria-hidden="true">↗︎</span></b></a></div>
+<h2>Other instruments</h2>
+<nav aria-label="Other instruments"><a class="button button-primary" href="/guides/filigrana/">Filigrana · Browser</a><a href="/guides/maresono/">Maresono · Browser</a></nav>
+</main><footer><a href="/">Matteo Bassi</a><a href="/guides/">All guides</a><a href="/officina/">VST3 catalog</a><a href="/support/">Support</a></footer></div></body></html>
