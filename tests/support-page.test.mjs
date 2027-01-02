@@ -16,23 +16,32 @@ const [english, italian, home, homeItalian, sitemap, staticEnglish, staticItalia
 ]);
 
 test("GitHub Pages publishes the support routes and navigation", () => {
-  assert.match(staticEnglish, /Help keep the sound/);
-  assert.match(staticItalian, /Aiuta il suono a restare/);
+  assert.match(staticEnglish, /<h1>Support my work<\/h1>/);
+  assert.match(staticItalian, /<h1>Sostieni il mio lavoro<\/h1>/);
+  for (const page of [staticEnglish, staticItalian]) {
+    assert.match(page, /portfolio-mobile-menu/);
+    assert.match(page, /home-navigation.js/);
+    assert.equal(page.match(/data-support-checkout="paypal"/g).length, 5);
+  }
   assert.match(staticHome, /href="\/support\/">Support/);
   assert.match(staticHomeItalian, /href="\/it\/support\/">Sostieni/);
   assert.match(staticSitemap, /https:\/\/bassimatte\.github\.io\/support\//);
   assert.match(staticSitemap, /https:\/\/bassimatte\.github\.io\/it\/support\//);
 });
 
-test("support pages keep the instruments free and explain server costs", () => {
-  assert.match(english, /Free stays free/);
-  assert.match(english, /All instruments are free to use/);
-  assert.match(english, /real hosting costs/);
-  assert.match(english, /voluntary support, not a purchase/);
-  assert.match(italian, /Gratuito, sempre/);
-  assert.match(italian, /Tutti gli strumenti sono gratuiti/);
-  assert.match(italian, /costi di hosting reali/);
-  assert.match(italian, /sostegno volontario, non un acquisto/);
+test("both implementations explain voluntary support and hosting costs", () => {
+  for (const page of [english, staticEnglish]) {
+    assert.match(page, /Contributing is optional/);
+    assert.match(page, /every feature for free, without ads/);
+    assert.match(page, /hosting costs/);
+    assert.match(page, /I never see your payment details/);
+  }
+  for (const page of [italian, staticItalian]) {
+    assert.match(page, /Il contributo è facoltativo/);
+    assert.match(page, /tutte le funzioni gratuitamente e senza pubblicità/);
+    assert.match(page, /costi di hosting/);
+    assert.match(page, /Non ricevo i tuoi dati di pagamento/);
+  }
 });
 
 test("support destination is stable, bilingual and discoverable", () => {
@@ -53,13 +62,13 @@ test("support pages offer verified PayPal amounts without handling payment crede
     custom: "LXKTGLVEJRMR8",
   };
   for (const id of Object.values(links)) {
+    assert.ok(staticEnglish.includes(`https://www.paypal.com/ncp/payment/${id}`));
+    assert.ok(staticItalian.includes(`https://www.paypal.com/ncp/payment/${id}`));
     assert.match(english, new RegExp(`paypal\\.com/ncp/payment/${id}`));
     assert.match(italian, new RegExp(`paypal\\.com/ncp/payment/${id}`));
   }
   assert.match(english, /Suggested/);
   assert.match(italian, /Consigliato/);
-  assert.match(english, /Bassimat never receives your payment credentials/);
-  assert.match(italian, /Bassimat non riceve mai i tuoi dati di pagamento/);
   assert.doesNotMatch(english, /client.secret|data-email-link/i);
   assert.doesNotMatch(italian, /client.secret|data-email-link/i);
 });

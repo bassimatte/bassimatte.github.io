@@ -1,112 +1,83 @@
 import type { Metadata } from "next";
+import "@/guides/library.css";
+import "@/public/site-navigation.css";
+import "@/public/support.css";
 
 export const metadata: Metadata = {
-  title: "Support Bassimat — Keep Independent Sound Tools Online",
-  description: "Help cover the hosting costs of Mantice and other free, open-source sound tools by Matteo Bassi.",
+  title: "Support my work · Matteo Bassi",
+  description: "I make these instruments available for free. If you enjoy using them, you can help me cover hosting costs and keep developing them.",
   alternates: {
     canonical: "/support/",
     languages: { en: "/support/", it: "/it/support/", "x-default": "/support/" },
   },
   openGraph: {
-    title: "Support Bassimat",
-    description: "Help keep independent, ad-free sound tools online and free for everyone.",
+    title: "Support my work · Matteo Bassi",
+    description: "I make these instruments available for free. If you enjoy using them, you can help me cover hosting costs and keep developing them.",
     url: "/support/",
   },
 };
 
-const principles = [
-  ["Free stays free", "Supporting the work never unlocks features or changes what other people can use."],
-  ["No advertising", "The instruments remain focused spaces for listening, experimentation and sound design."],
-  ["Real infrastructure", "Contributions help cover the servers that synthesize, stream and render audio online."],
-];
-
-const supportOptions = [
-  { label: "€3", href: "https://www.paypal.com/ncp/payment/XBB3GTVW4A4HJ" },
-  { label: "€5", href: "https://www.paypal.com/ncp/payment/MG75SFMPNTJ2N", recommended: true },
-  { label: "€10", href: "https://www.paypal.com/ncp/payment/2G57DWHR2MTXN" },
-  { label: "€20", href: "https://www.paypal.com/ncp/payment/S25UZZ2UC3JZQ" },
-  { label: "Custom", href: "https://www.paypal.com/ncp/payment/LXKTGLVEJRMR8", custom: true },
-];
-
 export default function SupportPage() {
   return (
-    <>
+    <div lang="en">
+      <script src="/home-navigation.js" defer />
       <a className="skip-link" href="#main">Skip to content</a>
-      <div className="ambient ambient-one" aria-hidden="true" />
-      <div className="ambient ambient-two" aria-hidden="true" />
-
-      <header className="site-header">
+      <header className="site-header portfolio-header">
         <a className="wordmark" href="/" aria-label="Matteo Bassi, home">
-          <span className="wordmark-mark">MB</span>
-          <span className="wordmark-handle">/ bassimat</span>
+          <span className="wordmark-mark">MB</span><span className="wordmark-handle">/ bassimat</span>
         </a>
-        <nav aria-label="Support navigation">
-          <a href="/#instruments">Instruments</a>
-          <a href="/#about">About</a>
-          <a href="/#contact">Contact</a>
+        <nav className="portfolio-desktop-nav" aria-label="Primary navigation">
+          <a href="/#instruments">Browser Instruments</a>
+          <a href="/#officina">VST3 &amp; Max for Live</a>
+          <a href="/#listen">Listen</a>
+          <a href="/#aliseo">Aliseo</a>
         </nav>
-        <div className="language-switcher" aria-label="Language selection"><a className="active" href="/support/" lang="en" aria-current="page">EN</a><i aria-hidden="true">/</i><a href="/it/support/" lang="it">IT</a></div>
+        <details className="portfolio-mobile-menu">
+          <summary>Menu <span aria-hidden="true"></span></summary>
+          <nav className="portfolio-mobile-nav" aria-label="Primary navigation">
+            <a href="/#instruments">Browser Instruments</a>
+            <a href="/#officina">VST3 &amp; Max for Live</a>
+            <a href="/#listen">Listen</a>
+            <a href="/#aliseo">Aliseo</a>
+          </nav>
+        </details>
+        <div className="language-switcher" aria-label="Language selection">
+          <a href="/support/" hrefLang="en" lang="en" aria-label="English" className="active" aria-current="page">EN</a>
+          <i aria-hidden="true">/</i>
+          <a href="/it/support/" hrefLang="it" lang="it" aria-label="Italiano">IT</a>
+        </div>
       </header>
-
-      <main className="support-page" id="main">
-        <section className="support-hero">
-          <p className="eyebrow"><span className="signal-dot" aria-hidden="true" />Independent · free · open source</p>
-          <h1>Help keep the sound<span>alive and online.</span></h1>
-          <p className="support-lead">All instruments are free to use, open source and made without advertising. Their online audio engines still have real hosting costs. If you enjoy using them, please consider supporting their hosting costs.</p>
+      <div className="guide-library">
+        <main id="main">
+          <small>Matteo Bassi / bassimat</small>
+          <h1>Support my work</h1>
+          <p className="lead">I make these instruments available for free. If you enjoy using them, you can help me cover hosting costs and keep developing them.</p>
           <div className="support-payment" aria-labelledby="support-amount-title">
-            <p className="support-payment-label" id="support-amount-title">Choose a one-time amount</p>
-            <div className="support-amounts">
-              {supportOptions.map(option => (
-                <a
-                  className={`support-amount-option${option.recommended ? " recommended" : ""}${option.custom ? " custom" : ""}`}
-                  href={option.href}
-                  key={option.label}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-support-checkout="paypal"
-                  aria-label={`${option.label} support through PayPal; opens secure checkout in a new tab`}
-                >
-                  <strong>{option.label}</strong>
-                  {option.recommended && <span>Suggested</span>}
-                </a>
-              ))}
-            </div>
-            <p className="support-provider-note">Secure checkout is hosted by PayPal. PayPal, cards and eligible wallets are offered according to your device and region. Bassimat never receives your payment credentials.</p>
+              <p className="support-payment-label" id="support-amount-title">Choose a one-time amount</p>
+              <div className="support-amounts">
+                <a className="support-amount-option" href="https://www.paypal.com/ncp/payment/XBB3GTVW4A4HJ" target="_blank" rel="noreferrer" data-support-checkout="paypal" aria-label="€3 support through PayPal; opens secure checkout in a new tab"><strong>€3</strong></a>
+                <a className="support-amount-option recommended" href="https://www.paypal.com/ncp/payment/MG75SFMPNTJ2N" target="_blank" rel="noreferrer" data-support-checkout="paypal" aria-label="€5 support through PayPal; opens secure checkout in a new tab"><strong>€5</strong><span>Suggested</span></a>
+                <a className="support-amount-option" href="https://www.paypal.com/ncp/payment/2G57DWHR2MTXN" target="_blank" rel="noreferrer" data-support-checkout="paypal" aria-label="€10 support through PayPal; opens secure checkout in a new tab"><strong>€10</strong></a>
+                <a className="support-amount-option" href="https://www.paypal.com/ncp/payment/S25UZZ2UC3JZQ" target="_blank" rel="noreferrer" data-support-checkout="paypal" aria-label="€20 support through PayPal; opens secure checkout in a new tab"><strong>€20</strong></a>
+                <a className="support-amount-option custom" href="https://www.paypal.com/ncp/payment/LXKTGLVEJRMR8" target="_blank" rel="noreferrer" data-support-checkout="paypal" aria-label="Custom support through PayPal; opens secure checkout in a new tab"><strong>Custom</strong></a>
+              </div>
+              <p className="support-provider-note">PayPal opens in a new tab. You can pay with PayPal, a card or a digital wallet, depending on your device and country. I never see your payment details.</p>
           </div>
-          <div className="support-actions"><a className="button button-secondary" href="/#instruments">Explore the instruments <span aria-hidden="true">←</span></a></div>
-        </section>
-
-        <section className="support-principles" aria-labelledby="support-principles-title">
-          <div className="support-heading">
-            <p className="section-number">HOW SUPPORT WORKS</p>
-            <h2 id="support-principles-title">Contribution without exclusion.</h2>
-          </div>
-          <div className="support-principle-grid">
-            {principles.map(([title, description], index) => (
-              <article key={title}>
-                <span>0{index + 1}</span>
-                <h3>{title}</h3>
-                <p>{description}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="support-costs" aria-labelledby="support-costs-title">
-          <p className="section-number">WHAT IT COVERS</p>
-          <div>
-            <h2 id="support-costs-title">Servers turn parameters into sound.</h2>
-            <p>When someone streams a drone, auditions a texture or downloads a render, a remote synthesis engine creates that audio for them. Contributions go toward keeping those engines available and maintaining the tools around them.</p>
-            <p>This is voluntary support, not a purchase. Every instrument remains fully usable whether or not you contribute.</p>
-          </div>
-        </section>
-      </main>
-
-      <footer>
-        <div><p className="footer-name">Matteo Bassi <span>/ bassimat</span></p><p>Independent sound tools · freely available</p></div>
-        <div className="footer-links"><a href="/">Home</a><a href="/#contact">Contact</a></div>
-      </footer>
-
-    </>
+          <p>Contributing is optional. You can use every feature for free, without ads. Each project has its own licence.</p>
+          <nav aria-label="Explore">
+            <a href="/#instruments">Explore the instruments</a>
+            <a href="/#about">About me</a>
+            <a href="/#contact">Contact</a>
+          </nav>
+        </main>
+        <footer>
+          <a href="/">Matteo Bassi</a>
+          <a href="/guides/">All guides</a>
+          <a href="/officina/">VST3 catalog</a>
+          <a href="/#contact">Contact</a>
+          <p>© 2026 Matteo Bassi / bassimat. Original site content: all rights reserved unless separately licensed.</p>
+        </footer>
+      </div>
+    </div>
   );
 }
